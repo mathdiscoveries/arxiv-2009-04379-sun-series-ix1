@@ -32,9 +32,9 @@ sources:
   - title: "An Elementary Proof of Zhi-Wei Sun's Type-IX Series (IX1) for 1/pi via Even-Pencil Rotation and Rational Pullbacks"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/arxiv-2009-04379-sun-series-ix1"
+    id: "https://doi.org/10.5281/zenodo.25408801"
     type: paper
-    location: "https://mathdiscoveries.org/results/arxiv-2009-04379-sun-series-ix1"
+    location: "https://doi.org/10.5281/zenodo.25408801"
     relationship: formalizes
     author_endorsement: participated
     note: >-
@@ -42,6 +42,7 @@ sources:
       Conjecture 4.1 (IX1) (arXiv:2009.04379v4) unconditionally in pure-kernel
       Lean 4 across 17 compared theorems. Generated and checked by AI systems.
       No human mathematician has yet refereed the proof.
+      Companion page: https://mathdiscoveries.org/results/arxiv-2009-04379-sun-series-ix1.
   - title: "Some new series for 1/pi motivated by congruences"
     authors:
       - "Zhi-Wei Sun"
