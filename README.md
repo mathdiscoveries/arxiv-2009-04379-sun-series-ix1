@@ -27,7 +27,7 @@ work and are not addressed here.
 ### Main Results (`8` of `17`)
 1. `Arxiv2009_04379.sun_series_IX1` — Sun's Conjecture 4.1 `(IX1)`: `HasSum term (5390 / π)`.
 2. `Arxiv2009_04379.ix_series_period` — Double-cosine period representation: `HasSum term (ixPeriod ixKernel / π^2)`.
-3. `Arxiv2009_04379.ix_addition` — Elliptic spherical-mean law (Hobson coupling specialization): `ixMean m s = 2 * ixK m * ixK s` (`0 < m`, `0 < s`, `m + s < 1`).
+3. `Arxiv2009_04379.ix_addition` — Elliptic spherical-mean law (antecedent: Hobson's coupling specialization; proved via the Legendre ODE and a Wronskian argument): `ixMean m s = 2 * ixK m * ixK s` (`0 < m`, `0 < s`, `m + s < 1`).
 4. `Arxiv2009_04379.ix_rotate` — Double-Landen 3-parameter pencil rotation (`0 < r`, `2r < a`, `|q| < 1/4`).
 5. `Arxiv2009_04379.ix_response` — Tangent-vector period evaluation: `ixPeriod ixKernel = 5390 * ixMixed`.
 6. `Arxiv2009_04379.ix_complement_K` — Singular-modulus-15 first-kind relation: `ixK (1 - ixM) = √15 * ixK ixM`.
@@ -43,7 +43,7 @@ work and are not addressed here.
 14. `Arxiv2009_04379.ix_K_ode` — Legendre ODE `m(1-m) K''(m) + (1-2m) K'(m) = K(m)/4` (`m < 1`).
 15. `Arxiv2009_04379.ix_landen` — Unified Landen / phase-shift integral transformation.
 16. `Arxiv2009_04379.ix_product` — `K · K` factorization of `ixPencil a r 0` on the `q = 0` slice.
-17. `Arxiv2009_04379.ix_transport` — Rational pullback transport lifting `ixPull m n r b c` to exact `ixK` and `ixE` relations.
+17. `Arxiv2009_04379.ix_transport` — General differential transport lifting any `ixPull m n r b c` witness (accepting arbitrary real functions satisfying the endpoint and derivative conditions, with no rationality requirement in `ixPull`) to exact `ixK` and `ixE` relations; the concrete degree-3 and degree-5 rational-map construction (`ix_maps`) and its transport instances (`ix_cubic`, `ix_quintic`) are in `SunSeriesIX1/Proof.lean`.
 
 ## Build & Verify
 

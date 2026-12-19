@@ -25,7 +25,7 @@ structural theorems):
   1. `sun_series_IX1` — Sun's Conjecture 4.1 `(IX1)`:
      `∑_{k=0}^∞ (4290k+367)/3136^k * C(2k,k) * T_k(14,1) * T_k(17,16) = 5390/π`
   2. `ix_series_period` — Double-cosine period identity `HasSum term (ixPeriod ixKernel / π^2)`
-  3. `ix_addition` — Spherical-mean elliptic addition law (elliptic specialization of Hobson's coupling formula) `ixMean m s = 2 * ixK m * ixK s`
+  3. `ix_addition` — Spherical-mean elliptic addition law (antecedent: elliptic specialization of Hobson's coupling formula) `ixMean m s = 2 * ixK m * ixK s`
   4. `ix_rotate` — Double-Landen rotation identity for the 3-parameter pencil `ixPencil a r q`
   5. `ix_response` — Tangent-vector evaluation `ixPeriod ixKernel = 5390 * ixMixed`
   6. `ix_complement_K` — Singular-modulus-15 first-kind relation `ixK (1 - ixM) = √15 * ixK ixM`
@@ -42,7 +42,7 @@ structural theorems):
   14. `ix_K_ode` — Legendre ODE `m(1 - m) K''(m) + (1 - 2m) K'(m) = K(m) / 4`
   15. `ix_landen` — Unified Landen / phase-shift integral transformation
   16. `ix_product` — `K · K` factorization of `ixPencil a r 0` on the `q = 0` slice
-  17. `ix_transport` — Rational pullback transport for `ixK` and `ixE`
+  17. `ix_transport` — General differential transport for `ixK` and `ixE` (concrete degree-3 and degree-5 rational-map construction `ix_maps` and transport instances `ix_cubic`, `ix_quintic` are in `SunSeriesIX1/Proof.lean`)
 
 Complete elliptic integrals `ixK` and `ixE` use the parameter convention `m = k^2`
 (`1 - m * sin^2 t`).
@@ -107,7 +107,11 @@ noncomputable def ixG (m : ℝ) : ℝ :=
 noncomputable def ixJ (m : ℝ) : ℝ :=
   ∫ t in (0 : ℝ)..(π / 2), 3 * Real.sin t ^ 4 / (4 * ixA m t ^ 5)
 
-/-- Rational pullback transport witness from parameter `m` to parameter `n`. -/
+/-- General differential transport witness from parameter `m` to parameter `n`.
+Accepts arbitrary real functions `f, g, d : ℝ → ℝ` satisfying the endpoint and derivative
+conditions, with no rationality requirement in the predicate itself; the concrete degree-3
+and degree-5 rational-map construction (`ix_maps`) and its transport instances (`ix_cubic`,
+`ix_quintic`) are in `SunSeriesIX1/Proof.lean`. -/
 def ixPull (m n r b c : ℝ) : Prop := ∃ f g d : ℝ → ℝ,
   f 0 = 0 ∧ f (π / 2) = π / 2 ∧ g 0 = g (π / 2) ∧ ∀ x ∈ Set.uIcc 0 (π / 2),
     HasDerivAt f (d x) x ∧ 1 / ixA n (f x) * d x = r * (1 / ixA m x) ∧
@@ -148,7 +152,7 @@ theorem sun_series_IX1 : HasSum term (5390 / Real.pi) := by
 theorem ix_series_period : HasSum term (ixPeriod ixKernel / π ^ 2) := by
   sorry
 
-/-- Spherical-mean elliptic addition law (elliptic specialization of Hobson's coupling formula):
+/-- Spherical-mean elliptic addition law (antecedent: elliptic specialization of Hobson's coupling formula):
 for `m > 0`, `s > 0`, `m + s < 1`, `ixMean m s = 2 * ixK m * ixK s`. -/
 theorem ix_addition {m s : ℝ} (hm : 0 < m) (hs : 0 < s) (h : m + s < 1) :
     ixMean m s = 2 * ixK m * ixK s := by
@@ -228,7 +232,10 @@ theorem ix_product {a r m s : ℝ} (hr : 0 < r) (ha : 2 * r < a) (hm : 0 < m)
     ixPencil a r 0 = 2 * ixK m * ixK s := by
   sorry
 
-/-- Pullback transport lifting `ixPull m n r b c` to exact `ixK` and `ixE` identities. -/
+/-- General differential transport lifting any `ixPull m n r b c` witness (with no rationality
+requirement in `ixPull`) to exact `ixK` and `ixE` identities; the concrete degree-3 and
+degree-5 rational-map construction (`ix_maps`) and its transport instances (`ix_cubic`,
+`ix_quintic`) are in `SunSeriesIX1/Proof.lean`. -/
 theorem ix_transport {m n r b c : ℝ} (h : ixPull m n r b c) (hm' : m < 1) (hn' : n < 1) :
     ixK n = r * ixK m ∧ ixE n = b * ixE m - c * ixK m := by
   sorry

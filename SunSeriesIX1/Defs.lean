@@ -86,7 +86,11 @@ noncomputable def ixG (m : ℝ) : ℝ :=
 noncomputable def ixJ (m : ℝ) : ℝ :=
   ∫ t in (0 : ℝ)..(π / 2), 3 * Real.sin t ^ 4 / (4 * ixA m t ^ 5)
 
-/-- Rational pullback transport witness from parameter `m` to parameter `n`. -/
+/-- General differential transport witness from parameter `m` to parameter `n`.
+Accepts arbitrary real functions `f, g, d : ℝ → ℝ` satisfying the endpoint and derivative
+conditions, with no rationality requirement in the predicate itself; the concrete degree-3
+and degree-5 rational-map construction (`ix_maps`) and its transport instances (`ix_cubic`,
+`ix_quintic`) are in `SunSeriesIX1/Proof.lean`. -/
 def ixPull (m n r b c : ℝ) : Prop := ∃ f g d : ℝ → ℝ,
   f 0 = 0 ∧ f (π / 2) = π / 2 ∧ g 0 = g (π / 2) ∧ ∀ x ∈ Set.uIcc 0 (π / 2),
     HasDerivAt f (d x) x ∧ 1 / ixA n (f x) * d x = r * (1 / ixA m x) ∧

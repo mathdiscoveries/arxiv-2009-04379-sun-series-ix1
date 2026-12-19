@@ -196,8 +196,13 @@ automation:
     Generated and checked by AI systems with human oversight by Tyler B. Hughes
     (problem selection, workflow operation, and release curation); AI systems
     authored the Lean 4 + Mathlib formalization and performed the automated
-    statement-fidelity assessment, while mechanical kernel checking ran via the
-    Lean 4 kernel (lake build) and Palomar Comparator workflow. Specific AI
+    statement-fidelity assessment. Local mechanical kernel and specification
+    checks (lake build on Solution.lean, SunSeriesIX1, and SunSeriesIX1.Sanity,
+    plus SunSeriesIX1/Verify.lean) are recorded in SunSeriesIX1/receipt.json
+    (with subsequent comment-only edits recertified against the prior full
+    kernel build); the Palomar Comparator workflow is configured in
+    .github/workflows/palomar-preflight.yml, and no completed Palomar workflow
+    run receipt is bundled for the submitted head. Specific AI
     model identities and versions are unrecorded in the reader export snapshot.
     No human mathematician has yet refereed the proof.
 
@@ -220,11 +225,16 @@ review:
     SunSeriesIX1/fidelity.json maps all 17 compared Lean statements against the
     companion claim inventory (https://mathdiscoveries.org/results/arxiv-2009-04379-sun-series-ix1),
     together with their 18 public specification definitions,
-    7 distinct canonical hypothesis-satisfiability witnesses covering all 9
-    conditional compared targets in SunSeriesIX1/Sanity.lean,
-    and all 41 specification footgun signoffs. Mechanical kernel checking ran
-    via lake build on Solution.lean, SunSeriesIX1, SunSeriesIX1.Sanity, and
-    SunSeriesIX1/Verify.lean (138 explicit library axiom queries; zero sorry,
+    10 witness theorems in SunSeriesIX1/Sanity.lean covering all 12
+    parameterized Comparator targets (7 distinct canonical
+    hypothesis-satisfiability witnesses covering the 9 targets with substantive
+    premises, plus 3 binder-inhabitation witnesses for T_eq_sum,
+    T_17_16_eq_sum_sq, and ix_cos_moment),
+    and all 41 specification footgun signoffs. Local mechanical kernel checking
+    ran via lake build on Solution.lean, SunSeriesIX1, SunSeriesIX1.Sanity, and
+    SunSeriesIX1/Verify.lean (recorded in SunSeriesIX1/receipt.json, with
+    subsequent comment-only edits recertified against the prior full kernel
+    build; 138 explicit library axiom queries; zero sorry,
     zero native_decide, standard axioms only in Solution.lean and the
     implementation library; Challenge.lean intentionally holds 17 Palomar
     Comparator specification sorry placeholders). Independent Palomar
@@ -267,4 +277,4 @@ alignment:
     - name: "ix_product"
       informal: "Exact K * K factorization ixPencil a r 0 = 2 * ixK m * ixK s on the matching q = 0 slice."
     - name: "ix_transport"
-      informal: "Pullback transport lifting ixPull m n r b c (m < 1, n < 1) to exact ixK and ixE relations."
+      informal: "General differential transport lifting any ixPull m n r b c witness (m < 1, n < 1, with no rationality requirement in ixPull) to exact ixK and ixE relations; the concrete degree-3 and degree-5 rational-map construction (ix_maps) and its transport instances (ix_cubic, ix_quintic) are in SunSeriesIX1/Proof.lean."

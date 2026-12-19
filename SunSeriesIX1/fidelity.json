@@ -3,8 +3,7 @@
   "discipline": "pure-math",
   "target": "SunSeriesIX1",
   "spec_module": "Challenge",
-  "sources_sha256": "f8a615213fd59dc3ef3f2cad0f152a3674c79a1b4614cd2ffb769e3664aa35ca",
-  "spec_sha256": "52efcf3cf2c8a180e8588f4b0ce47a5f13c04826ae1d576d43a7226eb4e60dcf",
+  "sources_sha256": "4f6f7713ca4f0a9082d7cb6ad6b06fd075f5e430eb9a988f00dcc052d3193c68",
   "claims": [
     {
       "claim_id": "C01",
@@ -610,5 +609,6 @@
       "kind": "division_operator",
       "justification": "The denominator is a real power of the positive base 3136. At k=0 it equals 1. No integer division occurs."
     }
-  ]
+  ],
+  "shipped_source_files": 6
 }

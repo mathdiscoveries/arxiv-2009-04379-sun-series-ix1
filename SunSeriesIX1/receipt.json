@@ -6,7 +6,7 @@
   "spec_footguns": [
     {
       "file": "Challenge.lean",
-      "line": 188,
+      "line": 192,
       "kind": "division_operator",
       "declaration": "Arxiv2009_04379.T_eq_sum",
       "snippet": "c ^ ((k - m) - (k - m) / 2) * ((k - m).choose ((k - m) / 2) : ℤ)",
@@ -21,7 +21,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 187,
+      "line": 191,
       "kind": "nat_truncating_sub",
       "declaration": "Arxiv2009_04379.T_eq_sum",
       "snippet": "b ^ m * (if 2 ∣ (k - m) then",
@@ -65,7 +65,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 132,
+      "line": 136,
       "kind": "division_operator",
       "declaration": "Arxiv2009_04379.ixDisc",
       "snippet": "(q ^ 2 * Real.cos t ^ 2 + r ^ 2 * Real.sin t ^ 2) * ((1 + Real.cos y) / 2)",
@@ -258,7 +258,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 118,
+      "line": 122,
       "kind": "junk_value_api",
       "declaration": "Arxiv2009_04379.ixMean",
       "api": "Real.sqrt",
@@ -304,7 +304,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 136,
+      "line": 140,
       "kind": "division_operator",
       "declaration": "Arxiv2009_04379.ixOsc",
       "snippet": "(1 / Real.sqrt (V + U + B * Real.cos t + C * Real.sin t) +",
@@ -319,7 +319,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 136,
+      "line": 140,
       "kind": "junk_value_api",
       "declaration": "Arxiv2009_04379.ixOsc",
       "api": "Real.sqrt",
@@ -334,7 +334,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 127,
+      "line": 131,
       "kind": "division_operator",
       "declaration": "Arxiv2009_04379.ixPencil",
       "snippet": "∫ x in (0 : ℝ)..π, ∫ y in (0 : ℝ)..π, 1 / Real.sqrt (ixZ a r q x y)",
@@ -349,7 +349,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 127,
+      "line": 131,
       "kind": "junk_value_api",
       "declaration": "Arxiv2009_04379.ixPencil",
       "api": "Real.sqrt",
@@ -378,7 +378,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 112,
+      "line": 116,
       "kind": "division_operator",
       "declaration": "Arxiv2009_04379.ixPull",
       "snippet": "f 0 = 0 ∧ f (π / 2) = π / 2 ∧ g 0 = g (π / 2) ∧ ∀ x ∈ Set.uIcc 0 (π / 2),",
@@ -393,7 +393,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 123,
+      "line": 127,
       "kind": "division_operator",
       "declaration": "Arxiv2009_04379.ixZ",
       "snippet": "((1 - a) ^ 2 + (r + q) ^ 2 + 2 * (r + q) * (1 - a) * Real.cos y) * ((1 - Real.cos x) / 2)",
@@ -408,7 +408,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 214,
+      "line": 218,
       "kind": "division_operator",
       "declaration": "Arxiv2009_04379.ix_K_ode",
       "snippet": "m * (1 - m) * ixJ m + (1 - 2 * m) * ixG m = ixK m / 4",
@@ -423,7 +423,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 173,
+      "line": 177,
       "kind": "junk_value_api",
       "declaration": "Arxiv2009_04379.ix_complement_E",
       "api": "Real.sqrt",
@@ -438,7 +438,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 168,
+      "line": 172,
       "kind": "junk_value_api",
       "declaration": "Arxiv2009_04379.ix_complement_K",
       "api": "Real.sqrt",
@@ -466,7 +466,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 221,
+      "line": 225,
       "kind": "division_operator",
       "declaration": "Arxiv2009_04379.ix_landen",
       "snippet": "∫ x in (0 : ℝ)..π, 1 / Real.sqrt (V - U * ((1 + Real.cos x) / 2))",
@@ -481,7 +481,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 221,
+      "line": 225,
       "kind": "junk_value_api",
       "declaration": "Arxiv2009_04379.ix_landen",
       "api": "Real.sqrt",
@@ -497,7 +497,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 179,
+      "line": 183,
       "kind": "division_operator",
       "declaration": "Arxiv2009_04379.ix_legendre",
       "snippet": "ixK m * ixE (1 - m) + ixE m * ixK (1 - m) - ixK m * ixK (1 - m) = π / 2",
@@ -512,7 +512,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 226,
+      "line": 230,
       "kind": "division_operator",
       "declaration": "Arxiv2009_04379.ix_product",
       "snippet": "(hs : 0 < s) (h : m + s < 1) (hA : m + s - 2 * m * s = 1 - a ^ 2 + r ^ 2 / 2)",
@@ -527,7 +527,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 227,
+      "line": 231,
       "kind": "junk_value_api",
       "declaration": "Arxiv2009_04379.ix_product",
       "api": "Real.sqrt",
@@ -542,7 +542,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 158,
+      "line": 162,
       "kind": "division_operator",
       "declaration": "Arxiv2009_04379.ix_rotate",
       "snippet": "theorem ix_rotate {a r q : ℝ} (hr : 0 < r) (ha : 2 * r < a) (hq : |q| < 1 / 4) :",
@@ -557,7 +557,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 159,
+      "line": 163,
       "kind": "junk_value_api",
       "declaration": "Arxiv2009_04379.ix_rotate",
       "api": "Real.sqrt",
@@ -573,7 +573,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 148,
+      "line": 152,
       "kind": "division_operator",
       "declaration": "Arxiv2009_04379.ix_series_period",
       "snippet": "theorem ix_series_period : HasSum term (ixPeriod ixKernel / π ^ 2)",
@@ -588,7 +588,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 144,
+      "line": 148,
       "kind": "division_operator",
       "declaration": "Arxiv2009_04379.sun_series_IX1",
       "snippet": "theorem sun_series_IX1 : HasSum term (5390 / Real.pi)",
@@ -638,21 +638,21 @@
   "spec_file": "Challenge.lean",
   "sanity_file": "SunSeriesIX1/Sanity.lean",
   "source_files": 6,
-  "sources_sha256": "f8a615213fd59dc3ef3f2cad0f152a3674c79a1b4614cd2ffb769e3664aa35ca",
+  "sources_sha256": "4f6f7713ca4f0a9082d7cb6ad6b06fd075f5e430eb9a988f00dcc052d3193c68",
   "per_file_sha256": {
     "SunSeriesIX1.lean": "f4f9110ebb7af29ceb874b35844f0cce0366dfdf0278accf66461a260d3aa4ac",
-    "SunSeriesIX1/Defs.lean": "06e569abdc34a7e7d9923ee2a4ce43e34f176b5e067ab2c8ede7fd548aa8eee4",
+    "SunSeriesIX1/Defs.lean": "1e9e5c846a598e73e3e5c91aaab15499538d99898580a8f284f6fecf8e31ff32",
     "SunSeriesIX1/Prelims.lean": "573faaadaffe0a004617bed3a47c035e5f6a36125c9108d8148e37d7b25dba5d",
-    "SunSeriesIX1/Proof.lean": "1c0bd0a2a43184ac5f4a04ee4cca9a3c1f10974a5957fa37e3db33cff5403bf8",
+    "SunSeriesIX1/Proof.lean": "2a70912a0566f5b3b2182d96651a4b6c36d19dbcc3966af66f56a50d34d36e08",
     "SunSeriesIX1/Sanity.lean": "9c77034b022b659d9930550b37f6f6f98a3e202642fbb28c93999924dd3c8738",
     "SunSeriesIX1/Verify.lean": "6e2a553bbcb3f7a21233c88e5fd90df33c3a4df3098fc5ac0e1d650077159c92"
   },
   "inputs_sha256": {
     "SunSeriesIX1/Verify.lean": "6e2a553bbcb3f7a21233c88e5fd90df33c3a4df3098fc5ac0e1d650077159c92",
     "SunSeriesIX1.lean": "f4f9110ebb7af29ceb874b35844f0cce0366dfdf0278accf66461a260d3aa4ac",
-    "SunSeriesIX1/Defs.lean": "06e569abdc34a7e7d9923ee2a4ce43e34f176b5e067ab2c8ede7fd548aa8eee4",
+    "SunSeriesIX1/Defs.lean": "1e9e5c846a598e73e3e5c91aaab15499538d99898580a8f284f6fecf8e31ff32",
     "SunSeriesIX1/Prelims.lean": "573faaadaffe0a004617bed3a47c035e5f6a36125c9108d8148e37d7b25dba5d",
-    "SunSeriesIX1/Proof.lean": "1c0bd0a2a43184ac5f4a04ee4cca9a3c1f10974a5957fa37e3db33cff5403bf8",
+    "SunSeriesIX1/Proof.lean": "2a70912a0566f5b3b2182d96651a4b6c36d19dbcc3966af66f56a50d34d36e08",
     "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
     "lake-manifest.json": "cb4e43276b76d3b9b7d871e92c4d9d2367269a8616ced122e3ce62e4cb1b8a3c"
   },

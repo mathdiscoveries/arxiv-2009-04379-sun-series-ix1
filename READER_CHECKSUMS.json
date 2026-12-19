@@ -12,12 +12,12 @@
     },
     {
       "path": "Challenge.lean",
-      "source_sha256": "52efcf3cf2c8a180e8588f4b0ce47a5f13c04826ae1d576d43a7226eb4e60dcf",
-      "source_lines": 236,
-      "reader_sha256": "52efcf3cf2c8a180e8588f4b0ce47a5f13c04826ae1d576d43a7226eb4e60dcf",
-      "reader_lines": 236,
+      "source_sha256": "abc7a4d863eb2196fab2013d1eb39d7dd41ffbde426d4448d84157808324e55d",
+      "source_lines": 243,
+      "reader_sha256": "abc7a4d863eb2196fab2013d1eb39d7dd41ffbde426d4448d84157808324e55d",
+      "reader_lines": 243,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
-      "dossier_sha256": "5584ccf4d21e3fa014cc37f99cc484be2edb09c5cde83bec366fa7a90bbf42bb",
+      "dossier_sha256": "52efcf3cf2c8a180e8588f4b0ce47a5f13c04826ae1d576d43a7226eb4e60dcf",
       "dossier_code_sha256": "d64ac7d24bc1019c8d927c4ce9fc984ff8238338c83482886440efe30d620009",
       "dossier_doc_slots": [
         [
@@ -210,15 +210,148 @@
           false,
           "decl_doc"
         ]
+      ],
+      "dossier_sha256s": [
+        "52efcf3cf2c8a180e8588f4b0ce47a5f13c04826ae1d576d43a7226eb4e60dcf",
+        "5584ccf4d21e3fa014cc37f99cc484be2edb09c5cde83bec366fa7a90bbf42bb"
       ]
     },
     {
       "path": "README.md",
-      "source_sha256": "dba803bda0aca2a970f39c5fb500f4c4c20c8099b683dcfe1c8e5fbcf4640eca",
+      "source_sha256": "e0657468ec51b3556f728944058e314f4f06ffff2bffeb58beb9ef01f80603e9",
       "source_lines": 71,
-      "reader_sha256": "7a6a8f54ce420046206118e516eb196eb006fbcb278c3574c552ee4a565f8419",
+      "reader_sha256": "1f6ecec60ee42d910ab41be3ff70d12b7c060782820760e3e57ff0b247a4f025",
       "reader_lines": 73,
       "summary": "reader checksum note added"
+    },
+    {
+      "path": "SunSeriesIX1/Defs.lean",
+      "source_sha256": "1e9e5c846a598e73e3e5c91aaab15499538d99898580a8f284f6fecf8e31ff32",
+      "source_lines": 122,
+      "reader_sha256": "1e9e5c846a598e73e3e5c91aaab15499538d99898580a8f284f6fecf8e31ff32",
+      "reader_lines": 122,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "06e569abdc34a7e7d9923ee2a4ce43e34f176b5e067ab2c8ede7fd548aa8eee4",
+      "dossier_code_sha256": "fbe6dccbb5ed2b787e322ea225e1095f0611adadd45bf74132f5cb88007c64f0",
+      "dossier_doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SunSeriesIX1/Proof.lean",
+      "source_sha256": "2a70912a0566f5b3b2182d96651a4b6c36d19dbcc3966af66f56a50d34d36e08",
+      "source_lines": 1566,
+      "reader_sha256": "2a70912a0566f5b3b2182d96651a4b6c36d19dbcc3966af66f56a50d34d36e08",
+      "reader_lines": 1566,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "1c0bd0a2a43184ac5f4a04ee4cca9a3c1f10974a5957fa37e3db33cff5403bf8",
+      "dossier_code_sha256": "5ae1f7f1cff1317c49b3b43fb8ece5d11d985600f4bb674aeaeea6e06dbcb13d",
+      "dossier_doc_slots": [
+        [
+          29,
+          false,
+          "mod_doc"
+        ],
+        [
+          1530,
+          false,
+          "decl_doc"
+        ]
+      ]
     },
     {
       "path": "SunSeriesIX1/fidelity-packet-record.json",
@@ -232,24 +365,24 @@
       "path": "SunSeriesIX1/fidelity.json",
       "source_sha256": "718abbce5e2b96425994d53231ab88dd723cbf0f9d4ae2bd69d787290f7cfebc",
       "source_lines": 642,
-      "reader_sha256": "858a4c85eeac41865c22d063758e836ccb3c122d554874e950350de69e845e7a",
+      "reader_sha256": "23e7e5cb6bab5e0f63ab0a78dbab2f6bf1aa857754fa666771df5d6d2119f1ba",
       "reader_lines": 614,
-      "summary": "standalone reader metadata export"
+      "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
     {
       "path": "SunSeriesIX1/receipt.json",
-      "source_sha256": "6d7f17eef1c563493c732206759ae59d5707b02cdab4f22d578f0a019d42c61e",
-      "source_lines": 3001,
-      "reader_sha256": "bb43baa4d7c424cc45648efbb9952ead4f7558972c959e707c1ddac7f302db49",
+      "source_sha256": "f43b91a10aa124a816ed4b51c61dcfc62765fc650209251c4228481c50edd9ed",
+      "source_lines": 3013,
+      "reader_sha256": "a03e9a53cfc6803661bb14953debf033adc64fb77a18555aaa3e79cabab2c3e7",
       "reader_lines": 2766,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "2a3a425ce41fcd36f1d1175c8814e29441c3d76ca4ea298ffdaf152e49b5df9a",
-      "source_lines": 270,
-      "reader_sha256": "d25ccb496495566b8056a6abe801c67a75ee88f4fd6eb113c32b4f722e2085d9",
-      "reader_lines": 270,
+      "source_sha256": "6af78cbb67e170eb4216a867f9d7bc8f25cc90a8e92a3b956f38efb3aa05922d",
+      "source_lines": 280,
+      "reader_sha256": "cc3de05a0e36470ef388074883d25899fa513ad225e659a727365e4d824f2daa",
+      "reader_lines": 280,
       "summary": "standalone reader metadata export"
     },
     {

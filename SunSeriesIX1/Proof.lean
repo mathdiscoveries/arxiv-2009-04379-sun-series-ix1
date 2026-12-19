@@ -39,11 +39,14 @@ import Mathlib.Tactic.Ring
 # Complete Pure-Kernel Proof of Zhi-Wei Sun's Type-IX Series `(IX1)` (`SunSeriesIX1.Proof`)
 
 Unconditional real-analytic proof of `Arxiv2009_04379.sun_series_IX1` and all
-supporting pillars (double-cosine period, spherical-mean elliptic addition law
-via Hobson's coupling specialization, double-Landen 3-parameter pencil rotation,
-tangent-vector evaluation, degree-3 and degree-5 rational pullback isogenies at
-singular modulus `15`, and Legendre's relation). Zero `sorry`, zero `native_decide`,
-standard axioms only.
+supporting pillars (double-cosine period, spherical-mean elliptic addition law —
+whose antecedent is Hobson's coupling specialization, proved here via the Legendre
+ODE and a Wronskian argument — double-Landen 3-parameter pencil rotation,
+tangent-vector evaluation, general differential transport `ix_transport` (with no
+rationality requirement in `ixPull`) instantiated by the concrete degree-3 and
+degree-5 rational-map construction `ix_maps` and its transport instances `ix_cubic`
+and `ix_quintic` at singular modulus `15`, and Legendre's relation). Zero `sorry`,
+zero `native_decide`, standard axioms only.
 -/
 
 @[expose] public section
