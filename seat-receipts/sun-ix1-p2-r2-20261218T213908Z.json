@@ -1,0 +1,32 @@
+{
+  "complete": true,
+  "deposit": true,
+  "deposited": [],
+  "files": {
+    "findings/arxiv-2009-04379-sun-series-ix1/lean/Challenge.lean": {
+      "after_sha256": "52efcf3cf2c8a180e8588f4b0ce47a5f13c04826ae1d576d43a7226eb4e60dcf",
+      "before_sha256": "52efcf3cf2c8a180e8588f4b0ce47a5f13c04826ae1d576d43a7226eb4e60dcf"
+    },
+    "findings/arxiv-2009-04379-sun-series-ix1/lean/comparator.json": {
+      "after_sha256": "43685c4e9ddb33df78e9a522df01d721775789922f39e62b05d830b2be6de915",
+      "before_sha256": "43685c4e9ddb33df78e9a522df01d721775789922f39e62b05d830b2be6de915"
+    },
+    "findings/arxiv-2009-04379-sun-series-ix1/lean/sources/claims.md": {
+      "after_sha256": "491e624dfeccaa4af3edf030f4b76a39818a86496e0dc3ff8e05df970b3d233a",
+      "before_sha256": "491e624dfeccaa4af3edf030f4b76a39818a86496e0dc3ff8e05df970b3d233a"
+    }
+  },
+  "finished": "2026-12-18T21:45:43Z",
+  "finished_epoch": 1797630343.016521,
+  "paper_sources": {},
+  "role": "auditor",
+  "schema": "seat_provenance/1",
+  "seat_family": "gpt",
+  "started": "2026-12-18T21:39:08Z",
+  "started_epoch": 1797629948.069054,
+  "statement_unchanged": true,
+  "targets": [
+    "findings/arxiv-2009-04379-sun-series-ix1/lean"
+  ],
+  "workdir": "sun-ix1-p2-r2"
+}

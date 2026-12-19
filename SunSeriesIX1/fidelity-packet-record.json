@@ -1,0 +1,373 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "52efcf3cf2c8a180e8588f4b0ce47a5f13c04826ae1d576d43a7226eb4e60dcf",
+    "lake-manifest.json": "cb4e43276b76d3b9b7d871e92c4d9d2367269a8616ced122e3ce62e4cb1b8a3c",
+    "lakefile.toml": "9cc7024029b711a981dafe8e09b62e5c65a2f45b9807208d1d8ed929a373cd81",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "1c2697309192736e6c9daf67eb8e23a4b990d3340311cd2a5cd8a0d3897aafb6",
+  "rec": {
+    "footguns": [
+      {
+        "declaration": "Arxiv2009_04379.T_eq_sum",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "Arxiv2009_04379.T_eq_sum",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "Arxiv2009_04379.ixA",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "Arxiv2009_04379.ixArg",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "Arxiv2009_04379.ixDisc",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "Arxiv2009_04379.ixE",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "Arxiv2009_04379.ixE",
+        "details": [
+          "Real.sqrt",
+          "intervalIntegral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "Arxiv2009_04379.ixG",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "Arxiv2009_04379.ixG",
+        "details": [
+          "intervalIntegral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "Arxiv2009_04379.ixJ",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "Arxiv2009_04379.ixJ",
+        "details": [
+          "intervalIntegral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "Arxiv2009_04379.ixK",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "Arxiv2009_04379.ixK",
+        "details": [
+          "Real.sqrt",
+          "intervalIntegral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "Arxiv2009_04379.ixKernel",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "Arxiv2009_04379.ixKernel",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "Arxiv2009_04379.ixM",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "Arxiv2009_04379.ixM",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "Arxiv2009_04379.ixMean",
+        "details": [
+          "Real.sqrt",
+          "intervalIntegral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "Arxiv2009_04379.ixMixed",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "Arxiv2009_04379.ixMixed",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "Arxiv2009_04379.ixOsc",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "Arxiv2009_04379.ixOsc",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "Arxiv2009_04379.ixPencil",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "Arxiv2009_04379.ixPencil",
+        "details": [
+          "Real.sqrt",
+          "intervalIntegral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "Arxiv2009_04379.ixPeriod",
+        "details": [
+          "intervalIntegral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "Arxiv2009_04379.ixPull",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "Arxiv2009_04379.ixZ",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "Arxiv2009_04379.ix_K_ode",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "Arxiv2009_04379.ix_complement_E",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "Arxiv2009_04379.ix_complement_K",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "Arxiv2009_04379.ix_cos_moment",
+        "details": [
+          "intervalIntegral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "Arxiv2009_04379.ix_landen",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "Arxiv2009_04379.ix_landen",
+        "details": [
+          "Real.sqrt",
+          "intervalIntegral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "Arxiv2009_04379.ix_legendre",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "Arxiv2009_04379.ix_product",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "Arxiv2009_04379.ix_product",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "Arxiv2009_04379.ix_rotate",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "Arxiv2009_04379.ix_rotate",
+        "details": [
+          "Real.sqrt",
+          "intervalIntegral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "Arxiv2009_04379.ix_series_period",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "Arxiv2009_04379.sun_series_IX1",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "Arxiv2009_04379.term",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      }
+    ],
+    "nonvacuity": {
+      "Arxiv2009_04379.T_17_16_eq_sum_sq": "∃ (k : ℕ), True",
+      "Arxiv2009_04379.T_eq_sum": "∃ (k : ℕ) (b : ℤ) (c : ℤ), True",
+      "Arxiv2009_04379.ix_K_ode": "∃ (m : ℝ) (_ : m < 1), True",
+      "Arxiv2009_04379.ix_addition": "∃ (m : ℝ) (s : ℝ) (_ : 0 < m) (_ : 0 < s) (_ : m + s < 1), True",
+      "Arxiv2009_04379.ix_complement_E": "True",
+      "Arxiv2009_04379.ix_complement_K": "True",
+      "Arxiv2009_04379.ix_cos_moment": "∃ (k : ℕ) (b : ℤ) (r : ℤ), True",
+      "Arxiv2009_04379.ix_dG": "∃ (m : ℝ) (_ : m < 1), True",
+      "Arxiv2009_04379.ix_dK": "∃ (m : ℝ) (_ : m < 1), True",
+      "Arxiv2009_04379.ix_landen": "∃ (V : ℝ) (U : ℝ) (B : ℝ) (C : ℝ) (n : ℝ) (_ : 0 ≤ U) (_ : U < V) (_ : B ^ 2 + C ^ 2 = 4 * V * U) (_ : n = 1 ∨ n = 2), True",
+      "Arxiv2009_04379.ix_legendre": "∃ (m : ℝ) (_ : 0 < m) (_ : m < 1), True",
+      "Arxiv2009_04379.ix_product": "∃ (a : ℝ) (r : ℝ) (m : ℝ) (s : ℝ) (_ : 0 < r) (_ : 2 * r < a) (_ : 0 < m) (_ : 0 < s) (_ : m + s < 1) (_ : m + s - 2 * m * s = 1 - a ^ 2 + r ^ 2 / 2) (_ : 2 * √(m * (1 - m) * s * (1 - s)) = r ^ 2 / 2), True",
+      "Arxiv2009_04379.ix_response": "True",
+      "Arxiv2009_04379.ix_rotate": "∃ (a : ℝ) (r : ℝ) (q : ℝ) (_ : 0 < r) (_ : 2 * r < a) (_ : |q| < 1 / 4), True",
+      "Arxiv2009_04379.ix_series_period": "True",
+      "Arxiv2009_04379.ix_transport": "∃ (m : ℝ) (n : ℝ) (r : ℝ) (b : ℝ) (c : ℝ) (_ : Arxiv2009_04379.ixPull m n r b c) (_ : m < 1) (_ : n < 1), True",
+      "Arxiv2009_04379.sun_series_IX1": "True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "Arxiv2009_04379.T_17_16_eq_sum_sq": "721aca3d9e6c578718e5e321f4df7cb68773412d8b6e751e0d7a3d987b42384f",
+      "Arxiv2009_04379.T_eq_sum": "c2f7151e838cc8af04bad954702ab6de4e2c7c82d1a9bacef063e4ce495ab019",
+      "Arxiv2009_04379.ix_K_ode": "98d4d44f016f3e79abf831523d4122694abf585a06c044bf8c72067be925bb18",
+      "Arxiv2009_04379.ix_addition": "d8f338cf26a93a8a3c4cd9217441c79ede6831385429d3568c6d9ec2222c4306",
+      "Arxiv2009_04379.ix_complement_E": "901367ef24cea3af86ac1778383202bf2639d12424b7a55065028b3e7e41b3ee",
+      "Arxiv2009_04379.ix_complement_K": "bc7981b0db934d1aadd32d45e4d7a6760a991193492ef9b176f6973130814d5c",
+      "Arxiv2009_04379.ix_cos_moment": "5f284064cced90b7cff25f39fba2b321e3d13f48352da6a6e120ac95af271016",
+      "Arxiv2009_04379.ix_dG": "55dcd8f48464f91b2b171ef6089f060e47cbb1c159af5bf06cf1f87c2b3fa3bc",
+      "Arxiv2009_04379.ix_dK": "455fd8266e729093438d2e60a16d745d2bebaffedaa6e648cef06b8d2a9b3ff2",
+      "Arxiv2009_04379.ix_landen": "fb5e5834b323f99734528b96797bd5ad89af5eaefe7d08f6858027f82cf3bdb0",
+      "Arxiv2009_04379.ix_legendre": "a1a549f2e88aed3a701ee8fcd872a2b3102fae44727f180fdd2d456bcfe7a682",
+      "Arxiv2009_04379.ix_product": "b8494694e2df2c5aaae4c9bc11e50fcc0fcaf05bb215bf7da767f88d6582d7ce",
+      "Arxiv2009_04379.ix_response": "a5390ed0586a7b8bd0ddb94b56e58484a9278a104f6d5da310e0595b3b1309e0",
+      "Arxiv2009_04379.ix_rotate": "8061a736e3a299d172025e0274031fd4fe7a54ef3d1448356222cd7763b2a924",
+      "Arxiv2009_04379.ix_series_period": "50112e78083cde58a5c007fb6b019aaca6df456b47487e8acde2742471390643",
+      "Arxiv2009_04379.ix_transport": "8359756ffa8d776a6bbbaf7e8cc70dcf6d97259e71abbf315e719c88d8a8e74f",
+      "Arxiv2009_04379.sun_series_IX1": "a824cca815746e1449c958988028b16ca8f618078a06ab84bd62c932561b77e7"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "SunSeriesIX1"
+}

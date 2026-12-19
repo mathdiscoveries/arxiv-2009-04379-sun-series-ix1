@@ -1,0 +1,583 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "Arxiv2009_04379.T",
+      "type": "ℕ → ℤ → ℤ → ℤ",
+      "value": "fun (k : ℕ) (b c : ℤ) => ((Polynomial.X ^ 2 + Polynomial.C b * Polynomial.X + Polynomial.C c) ^ k).coeff k",
+      "value_typed": "fun (k : ℕ) (b c : ℤ) =>\n  (((Polynomial.X ^ 2 + (Polynomial.C : ℤ → Polynomial ℤ) b * Polynomial.X + (Polynomial.C : ℤ → Polynomial ℤ) c) ^\n          k).coeff :\n      ℕ → ℤ)\n    k"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv2009_04379.ixA",
+      "type": "ℝ → ℝ → ℝ",
+      "value": "fun (m x : ℝ) => √(1 - m * Real.sin x ^ 2)"
+    },
+    {
+      "equations": [
+        {
+          "name": "Arxiv2009_04379.ixArg.eq_1",
+          "statement": "∀ (x y : ℝ), Arxiv2009_04379.ixArg x y = (14 + 2 * Real.cos x) * (17 + 8 * Real.cos y) / 784"
+        }
+      ],
+      "kind": "def",
+      "name": "Arxiv2009_04379.ixArg",
+      "type": "ℝ → ℝ → ℝ",
+      "value": "fun (x y : ℝ) => (14 + 2 * Real.cos x) * (17 + 8 * Real.cos y) / 784"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv2009_04379.ixDisc",
+      "type": "ℝ → ℝ → ℝ → ℝ → ℝ → ℝ",
+      "value": "fun (a r q t y : ℝ) =>\n  Real.cos t ^ 2 + a ^ 2 * Real.sin t ^ 2 - (q ^ 2 * Real.cos t ^ 2 + r ^ 2 * Real.sin t ^ 2) * ((1 + Real.cos y) / 2)"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv2009_04379.ixE",
+      "type": "ℝ → ℝ",
+      "value": "fun (m : ℝ) => ∫ (t : ℝ) in 0..Real.pi / 2, √(1 - m * Real.sin t ^ 2)"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv2009_04379.ixG",
+      "type": "ℝ → ℝ",
+      "value": "fun (m : ℝ) => ∫ (t : ℝ) in 0..Real.pi / 2, Real.sin t ^ 2 / (2 * Arxiv2009_04379.ixA m t ^ 3)"
+    },
+    {
+      "equations": [
+        {
+          "name": "Arxiv2009_04379.ixJ.eq_1",
+          "statement": "∀ (m : ℝ), Arxiv2009_04379.ixJ m = ∫ (t : ℝ) in 0..Real.pi / 2, 3 * Real.sin t ^ 4 / (4 * Arxiv2009_04379.ixA m t ^ 5)"
+        }
+      ],
+      "kind": "def",
+      "name": "Arxiv2009_04379.ixJ",
+      "type": "ℝ → ℝ",
+      "value": "fun (m : ℝ) => ∫ (t : ℝ) in 0..Real.pi / 2, 3 * Real.sin t ^ 4 / (4 * Arxiv2009_04379.ixA m t ^ 5)"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv2009_04379.ixK",
+      "type": "ℝ → ℝ",
+      "value": "fun (m : ℝ) => ∫ (t : ℝ) in 0..Real.pi / 2, 1 / √(1 - m * Real.sin t ^ 2)"
+    },
+    {
+      "equations": [
+        {
+          "name": "Arxiv2009_04379.ixKernel.eq_1",
+          "statement": "∀ (z : ℝ), Arxiv2009_04379.ixKernel z = (367 + 1778 * z) / √(1 - z) ^ 3"
+        }
+      ],
+      "kind": "def",
+      "name": "Arxiv2009_04379.ixKernel",
+      "type": "ℝ → ℝ",
+      "value": "fun (z : ℝ) => (367 + 1778 * z) / √(1 - z) ^ 3"
+    },
+    {
+      "equations": [
+        {
+          "name": "Arxiv2009_04379.ixM.eq_1",
+          "statement": "Arxiv2009_04379.ixM = (1 - √(1 - 1 / (28 + 12 * √5) ^ 2)) / 2"
+        }
+      ],
+      "kind": "def",
+      "name": "Arxiv2009_04379.ixM",
+      "type": "ℝ",
+      "value": "(1 - √(1 - 1 / (28 + 12 * √5) ^ 2)) / 2"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv2009_04379.ixMean",
+      "type": "ℝ → ℝ → ℝ",
+      "value": "fun (m s : ℝ) =>\n  ∫ (x : ℝ) in 0..Real.pi, Arxiv2009_04379.ixK (m + s - 2 * m * s + 2 * √(m * (1 - m) * s * (1 - s)) * Real.cos x)"
+    },
+    {
+      "equations": [
+        {
+          "name": "Arxiv2009_04379.ixMixed.eq_1",
+          "statement": "Arxiv2009_04379.ixMixed = 4 * Arxiv2009_04379.ixK Arxiv2009_04379.ixM * (√15 * Arxiv2009_04379.ixE Arxiv2009_04379.ixM - (√15 + √5 + 1) / 2 * Arxiv2009_04379.ixK Arxiv2009_04379.ixM)"
+        }
+      ],
+      "kind": "def",
+      "name": "Arxiv2009_04379.ixMixed",
+      "type": "ℝ",
+      "value": "4 * Arxiv2009_04379.ixK Arxiv2009_04379.ixM *\n  (√15 * Arxiv2009_04379.ixE Arxiv2009_04379.ixM - (√15 + √5 + 1) / 2 * Arxiv2009_04379.ixK Arxiv2009_04379.ixM)"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv2009_04379.ixOsc",
+      "type": "ℝ → ℝ → ℝ → ℝ → ℝ → ℝ",
+      "value": "fun (V U B C t : ℝ) =>\n  (1 / √(V + U + B * Real.cos t + C * Real.sin t) + 1 / √(V + U + B * Real.cos t - C * Real.sin t)) / 2"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv2009_04379.ixPencil",
+      "type": "ℝ → ℝ → ℝ → ℝ",
+      "value": "fun (a r q : ℝ) => ∫ (x : ℝ) (y : ℝ) in 0..Real.pi, 1 / √(Arxiv2009_04379.ixZ a r q x y)"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv2009_04379.ixPeriod",
+      "type": "(ℝ → ℝ) → ℝ",
+      "value": "fun (f : ℝ → ℝ) => ∫ (x : ℝ) (y : ℝ) in 0..Real.pi, f (Arxiv2009_04379.ixArg x y)"
+    },
+    {
+      "equations": [
+        {
+          "name": "Arxiv2009_04379.ixPull.eq_1",
+          "statement": "∀ (m n r b c : ℝ), Arxiv2009_04379.ixPull m n r b c = ∃ (f : ℝ → ℝ) (g : ℝ → ℝ) (d : ℝ → ℝ), f 0 = 0 ∧ f (Real.pi / 2) = Real.pi / 2 ∧ g 0 = g (Real.pi / 2) ∧ ∀ x ∈ Set.uIcc 0 (Real.pi / 2), HasDerivAt f (d x) x ∧ 1 / Arxiv2009_04379.ixA n (f x) * d x = r * (1 / Arxiv2009_04379.ixA m x) ∧ HasDerivAt g (Arxiv2009_04379.ixA n (f x) * d x - (b * Arxiv2009_04379.ixA m x - c * (1 / Arxiv2009_04379.ixA m x))) x"
+        }
+      ],
+      "kind": "def",
+      "name": "Arxiv2009_04379.ixPull",
+      "type": "ℝ → ℝ → ℝ → ℝ → ℝ → Prop",
+      "value": "fun (m n r b c : ℝ) =>\n  ∃ (f : ℝ → ℝ) (g : ℝ → ℝ) (d : ℝ → ℝ),\n    f 0 = 0 ∧\n      f (Real.pi / 2) = Real.pi / 2 ∧\n        g 0 = g (Real.pi / 2) ∧\n          ∀ x ∈ Set.uIcc 0 (Real.pi / 2),\n            HasDerivAt f (d x) x ∧\n              1 / Arxiv2009_04379.ixA n (f x) * d x = r * (1 / Arxiv2009_04379.ixA m x) ∧\n                HasDerivAt g\n                  (Arxiv2009_04379.ixA n (f x) * d x -\n                    (b * Arxiv2009_04379.ixA m x - c * (1 / Arxiv2009_04379.ixA m x)))\n                  x"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv2009_04379.ixZ",
+      "type": "ℝ → ℝ → ℝ → ℝ → ℝ → ℝ",
+      "value": "fun (a r q x y : ℝ) =>\n  4 * (a - r * Real.cos y + q * (a * Real.cos y - r)) +\n    ((1 - a) ^ 2 + (r + q) ^ 2 + 2 * (r + q) * (1 - a) * Real.cos y) * ((1 - Real.cos x) / 2)"
+    },
+    {
+      "cast_targets": [
+        "Int.cast : ℤ → ℝ",
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "equations": [
+        {
+          "cast_targets": [
+            "Int.cast : ℤ → ℝ",
+            "Nat.cast : ℕ → ℝ"
+          ],
+          "name": "Arxiv2009_04379.term.eq_1",
+          "statement": "∀ (k : ℕ), Arxiv2009_04379.term k = (4290 * (↑k : ℝ) + 367) / 3136 ^ k * (↑((2 * k).choose k) : ℝ) * (↑(Arxiv2009_04379.T k 14 1) : ℝ) * (↑(Arxiv2009_04379.T k 17 16) : ℝ)"
+        }
+      ],
+      "kind": "def",
+      "name": "Arxiv2009_04379.term",
+      "type": "ℕ → ℝ",
+      "value": "fun (k : ℕ) =>\n  (4290 * ↑k + 367) / 3136 ^ k * ↑((2 * k).choose k) * ↑(Arxiv2009_04379.T k 14 1) * ↑(Arxiv2009_04379.T k 17 16)",
+      "value_typed": "fun (k : ℕ) =>\n  (4290 * (↑k : ℝ) + 367) / 3136 ^ k * (↑((2 * k).choose k) : ℝ) * (↑(Arxiv2009_04379.T k 14 1) : ℝ) *\n    (↑(Arxiv2009_04379.T k 17 16) : ℝ)"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "Arxiv2009_04379.T_eq_sum",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "Arxiv2009_04379.T_eq_sum",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "Arxiv2009_04379.ixA",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "Arxiv2009_04379.ixArg",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "Arxiv2009_04379.ixDisc",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "Arxiv2009_04379.ixE",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "Arxiv2009_04379.ixE",
+      "details": [
+        "Real.sqrt",
+        "intervalIntegral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "Arxiv2009_04379.ixG",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "Arxiv2009_04379.ixG",
+      "details": [
+        "intervalIntegral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "Arxiv2009_04379.ixJ",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "Arxiv2009_04379.ixJ",
+      "details": [
+        "intervalIntegral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "Arxiv2009_04379.ixK",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "Arxiv2009_04379.ixK",
+      "details": [
+        "Real.sqrt",
+        "intervalIntegral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "Arxiv2009_04379.ixKernel",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "Arxiv2009_04379.ixKernel",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "Arxiv2009_04379.ixM",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "Arxiv2009_04379.ixM",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "Arxiv2009_04379.ixMean",
+      "details": [
+        "Real.sqrt",
+        "intervalIntegral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "Arxiv2009_04379.ixMixed",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "Arxiv2009_04379.ixMixed",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "Arxiv2009_04379.ixOsc",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "Arxiv2009_04379.ixOsc",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "Arxiv2009_04379.ixPencil",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "Arxiv2009_04379.ixPencil",
+      "details": [
+        "Real.sqrt",
+        "intervalIntegral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "Arxiv2009_04379.ixPeriod",
+      "details": [
+        "intervalIntegral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "Arxiv2009_04379.ixPull",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "Arxiv2009_04379.ixZ",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "Arxiv2009_04379.ix_K_ode",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "Arxiv2009_04379.ix_complement_E",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "Arxiv2009_04379.ix_complement_K",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "Arxiv2009_04379.ix_cos_moment",
+      "details": [
+        "intervalIntegral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "Arxiv2009_04379.ix_landen",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "Arxiv2009_04379.ix_landen",
+      "details": [
+        "Real.sqrt",
+        "intervalIntegral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "Arxiv2009_04379.ix_legendre",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "Arxiv2009_04379.ix_product",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "Arxiv2009_04379.ix_product",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "Arxiv2009_04379.ix_rotate",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "Arxiv2009_04379.ix_rotate",
+      "details": [
+        "Real.sqrt",
+        "intervalIntegral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "Arxiv2009_04379.ix_series_period",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "Arxiv2009_04379.sun_series_IX1",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "Arxiv2009_04379.term",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "name": "Arxiv2009_04379.T_17_16_eq_sum_sq",
+      "statement": "∀ (k : ℕ), Arxiv2009_04379.T k 17 16 = ∑ i ∈ Finset.range (k + 1), ↑(k.choose i) ^ 2 * 16 ^ i",
+      "statement_sha256": "721aca3d9e6c578718e5e321f4df7cb68773412d8b6e751e0d7a3d987b42384f",
+      "statement_typed": "∀ (k : ℕ), Arxiv2009_04379.T k 17 16 = ∑ i ∈ Finset.range (k + 1), (↑(k.choose i) : ℤ) ^ 2 * 16 ^ i"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "name": "Arxiv2009_04379.T_eq_sum",
+      "statement": "∀ (k : ℕ) (b c : ℤ), Arxiv2009_04379.T k b c = ∑ m ∈ Finset.range (k + 1), (b ^ m * if 2 ∣ k - m then c ^ (k - m - (k - m) / 2) * ↑((k - m).choose ((k - m) / 2)) else 0) * ↑(k.choose m)",
+      "statement_sha256": "c2f7151e838cc8af04bad954702ab6de4e2c7c82d1a9bacef063e4ce495ab019",
+      "statement_typed": "∀ (k : ℕ) (b c : ℤ), Arxiv2009_04379.T k b c = ∑ m ∈ Finset.range (k + 1), (b ^ m * if 2 ∣ k - m then c ^ (k - m - (k - m) / 2) * (↑((k - m).choose ((k - m) / 2)) : ℤ) else 0) * (↑(k.choose m) : ℤ)"
+    },
+    {
+      "name": "Arxiv2009_04379.ix_K_ode",
+      "statement": "∀ {m : ℝ}, m < 1 → m * (1 - m) * Arxiv2009_04379.ixJ m + (1 - 2 * m) * Arxiv2009_04379.ixG m = Arxiv2009_04379.ixK m / 4",
+      "statement_sha256": "98d4d44f016f3e79abf831523d4122694abf585a06c044bf8c72067be925bb18"
+    },
+    {
+      "name": "Arxiv2009_04379.ix_addition",
+      "statement": "∀ {m s : ℝ}, 0 < m → 0 < s → m + s < 1 → Arxiv2009_04379.ixMean m s = 2 * Arxiv2009_04379.ixK m * Arxiv2009_04379.ixK s",
+      "statement_sha256": "d8f338cf26a93a8a3c4cd9217441c79ede6831385429d3568c6d9ec2222c4306"
+    },
+    {
+      "name": "Arxiv2009_04379.ix_complement_E",
+      "statement": "Arxiv2009_04379.ixE (1 - Arxiv2009_04379.ixM) = √15 * Arxiv2009_04379.ixE Arxiv2009_04379.ixM - (√5 + 1) * Arxiv2009_04379.ixK Arxiv2009_04379.ixM",
+      "statement_sha256": "901367ef24cea3af86ac1778383202bf2639d12424b7a55065028b3e7e41b3ee"
+    },
+    {
+      "name": "Arxiv2009_04379.ix_complement_K",
+      "statement": "Arxiv2009_04379.ixK (1 - Arxiv2009_04379.ixM) = √15 * Arxiv2009_04379.ixK Arxiv2009_04379.ixM",
+      "statement_sha256": "bc7981b0db934d1aadd32d45e4d7a6760a991193492ef9b176f6973130814d5c"
+    },
+    {
+      "cast_targets": [
+        "Int.cast : ℤ → ℝ"
+      ],
+      "name": "Arxiv2009_04379.ix_cos_moment",
+      "statement": "∀ (k : ℕ) (b r : ℤ), ∫ (x : ℝ) in 0..Real.pi, (↑b + 2 * ↑r * Real.cos x) ^ k = Real.pi * ↑(Arxiv2009_04379.T k b (r ^ 2))",
+      "statement_sha256": "5f284064cced90b7cff25f39fba2b321e3d13f48352da6a6e120ac95af271016",
+      "statement_typed": "∀ (k : ℕ) (b r : ℤ), ∫ (x : ℝ) in 0..Real.pi, ((↑b : ℝ) + 2 * (↑r : ℝ) * Real.cos x) ^ k = Real.pi * (↑(Arxiv2009_04379.T k b (r ^ 2)) : ℝ)"
+    },
+    {
+      "name": "Arxiv2009_04379.ix_dG",
+      "statement": "∀ m < 1, HasDerivAt Arxiv2009_04379.ixG (Arxiv2009_04379.ixJ m) m",
+      "statement_sha256": "55dcd8f48464f91b2b171ef6089f060e47cbb1c159af5bf06cf1f87c2b3fa3bc"
+    },
+    {
+      "name": "Arxiv2009_04379.ix_dK",
+      "statement": "∀ m < 1, HasDerivAt Arxiv2009_04379.ixK (Arxiv2009_04379.ixG m) m",
+      "statement_sha256": "455fd8266e729093438d2e60a16d745d2bebaffedaa6e648cef06b8d2a9b3ff2"
+    },
+    {
+      "name": "Arxiv2009_04379.ix_landen",
+      "statement": "∀ {V U B C n : ℝ}, 0 ≤ U → U < V → B ^ 2 + C ^ 2 = 4 * V * U → n = 1 ∨ n = 2 → ∫ (t : ℝ) in 0..Real.pi, Arxiv2009_04379.ixOsc V U B C (n * t) = ∫ (x : ℝ) in 0..Real.pi, 1 / √(V - U * ((1 + Real.cos x) / 2))",
+      "statement_sha256": "fb5e5834b323f99734528b96797bd5ad89af5eaefe7d08f6858027f82cf3bdb0"
+    },
+    {
+      "name": "Arxiv2009_04379.ix_legendre",
+      "statement": "∀ (m : ℝ), 0 < m → m < 1 → Arxiv2009_04379.ixK m * Arxiv2009_04379.ixE (1 - m) + Arxiv2009_04379.ixE m * Arxiv2009_04379.ixK (1 - m) - Arxiv2009_04379.ixK m * Arxiv2009_04379.ixK (1 - m) = Real.pi / 2",
+      "statement_sha256": "a1a549f2e88aed3a701ee8fcd872a2b3102fae44727f180fdd2d456bcfe7a682"
+    },
+    {
+      "name": "Arxiv2009_04379.ix_product",
+      "statement": "∀ {a r m s : ℝ}, 0 < r → 2 * r < a → 0 < m → 0 < s → m + s < 1 → m + s - 2 * m * s = 1 - a ^ 2 + r ^ 2 / 2 → 2 * √(m * (1 - m) * s * (1 - s)) = r ^ 2 / 2 → Arxiv2009_04379.ixPencil a r 0 = 2 * Arxiv2009_04379.ixK m * Arxiv2009_04379.ixK s",
+      "statement_sha256": "b8494694e2df2c5aaae4c9bc11e50fcc0fcaf05bb215bf7da767f88d6582d7ce"
+    },
+    {
+      "name": "Arxiv2009_04379.ix_response",
+      "statement": "Arxiv2009_04379.ixPeriod Arxiv2009_04379.ixKernel = 5390 * Arxiv2009_04379.ixMixed",
+      "statement_sha256": "a5390ed0586a7b8bd0ddb94b56e58484a9278a104f6d5da310e0595b3b1309e0"
+    },
+    {
+      "name": "Arxiv2009_04379.ix_rotate",
+      "statement": "∀ {a r q : ℝ}, 0 < r → 2 * r < a → |q| < 1 / 4 → Arxiv2009_04379.ixPencil a r q = (∫ (t : ℝ) (y : ℝ) in 0..Real.pi, 1 / √(Arxiv2009_04379.ixDisc a r q t y)) / 2",
+      "statement_sha256": "8061a736e3a299d172025e0274031fd4fe7a54ef3d1448356222cd7763b2a924"
+    },
+    {
+      "name": "Arxiv2009_04379.ix_series_period",
+      "statement": "HasSum Arxiv2009_04379.term (Arxiv2009_04379.ixPeriod Arxiv2009_04379.ixKernel / Real.pi ^ 2)",
+      "statement_sha256": "50112e78083cde58a5c007fb6b019aaca6df456b47487e8acde2742471390643"
+    },
+    {
+      "name": "Arxiv2009_04379.ix_transport",
+      "statement": "∀ {m n r b c : ℝ}, Arxiv2009_04379.ixPull m n r b c → m < 1 → n < 1 → Arxiv2009_04379.ixK n = r * Arxiv2009_04379.ixK m ∧ Arxiv2009_04379.ixE n = b * Arxiv2009_04379.ixE m - c * Arxiv2009_04379.ixK m",
+      "statement_sha256": "8359756ffa8d776a6bbbaf7e8cc70dcf6d97259e71abbf315e719c88d8a8e74f"
+    },
+    {
+      "name": "Arxiv2009_04379.sun_series_IX1",
+      "statement": "HasSum Arxiv2009_04379.term (5390 / Real.pi)",
+      "statement_sha256": "a824cca815746e1449c958988028b16ca8f618078a06ab84bd62c932561b77e7"
+    }
+  ]
+}

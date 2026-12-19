@@ -1,0 +1,2766 @@
+{
+  "status": "PASS",
+  "verify_file": "SunSeriesIX1/Verify.lean",
+  "print_axioms_statements": 138,
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge.lean",
+      "line": 188,
+      "kind": "division_operator",
+      "declaration": "Arxiv2009_04379.T_eq_sum",
+      "snippet": "c ^ ((k - m) - (k - m) / 2) * ((k - m).choose ((k - m) / 2) : ℤ)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 187,
+      "kind": "nat_truncating_sub",
+      "declaration": "Arxiv2009_04379.T_eq_sum",
+      "snippet": "b ^ m * (if 2 ∣ (k - m) then",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 100,
+      "kind": "junk_value_api",
+      "declaration": "Arxiv2009_04379.ixA",
+      "api": "Real.sqrt",
+      "snippet": "Real.sqrt (1 - m * Real.sin x ^ 2)",
+      "details": [
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 71,
+      "kind": "division_operator",
+      "declaration": "Arxiv2009_04379.ixArg",
+      "snippet": "(14 + 2 * Real.cos x) * (17 + 8 * Real.cos y) / 784",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 132,
+      "kind": "division_operator",
+      "declaration": "Arxiv2009_04379.ixDisc",
+      "snippet": "(q ^ 2 * Real.cos t ^ 2 + r ^ 2 * Real.sin t ^ 2) * ((1 + Real.cos y) / 2)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 87,
+      "kind": "division_operator",
+      "declaration": "Arxiv2009_04379.ixE",
+      "snippet": "∫ t in (0 : ℝ)..(π / 2), Real.sqrt (1 - m * Real.sin t ^ 2)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 87,
+      "kind": "junk_value_api",
+      "declaration": "Arxiv2009_04379.ixE",
+      "api": "Real.sqrt",
+      "snippet": "∫ t in (0 : ℝ)..(π / 2), Real.sqrt (1 - m * Real.sin t ^ 2)",
+      "details": [
+        "Real.sqrt",
+        "intervalIntegral"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 104,
+      "kind": "division_operator",
+      "declaration": "Arxiv2009_04379.ixG",
+      "snippet": "∫ t in (0 : ℝ)..(π / 2), Real.sin t ^ 2 / (2 * ixA m t ^ 3)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "junk_value_api",
+      "declaration": "Arxiv2009_04379.ixG",
+      "details": [
+        "intervalIntegral"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 108,
+      "kind": "division_operator",
+      "declaration": "Arxiv2009_04379.ixJ",
+      "snippet": "∫ t in (0 : ℝ)..(π / 2), 3 * Real.sin t ^ 4 / (4 * ixA m t ^ 5)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "junk_value_api",
+      "declaration": "Arxiv2009_04379.ixJ",
+      "details": [
+        "intervalIntegral"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 83,
+      "kind": "division_operator",
+      "declaration": "Arxiv2009_04379.ixK",
+      "snippet": "∫ t in (0 : ℝ)..(π / 2), 1 / Real.sqrt (1 - m * Real.sin t ^ 2)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 83,
+      "kind": "junk_value_api",
+      "declaration": "Arxiv2009_04379.ixK",
+      "api": "Real.sqrt",
+      "snippet": "∫ t in (0 : ℝ)..(π / 2), 1 / Real.sqrt (1 - m * Real.sin t ^ 2)",
+      "details": [
+        "Real.sqrt",
+        "intervalIntegral"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 75,
+      "kind": "division_operator",
+      "declaration": "Arxiv2009_04379.ixKernel",
+      "snippet": "(367 + 1778 * z) / (Real.sqrt (1 - z)) ^ 3",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 75,
+      "kind": "junk_value_api",
+      "declaration": "Arxiv2009_04379.ixKernel",
+      "api": "Real.sqrt",
+      "snippet": "(367 + 1778 * z) / (Real.sqrt (1 - z)) ^ 3",
+      "details": [
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 91,
+      "kind": "division_operator",
+      "declaration": "Arxiv2009_04379.ixM",
+      "snippet": "(1 - Real.sqrt (1 - 1 / (28 + 12 * Real.sqrt 5) ^ 2)) / 2",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 91,
+      "kind": "junk_value_api",
+      "declaration": "Arxiv2009_04379.ixM",
+      "api": "Real.sqrt",
+      "snippet": "(1 - Real.sqrt (1 - 1 / (28 + 12 * Real.sqrt 5) ^ 2)) / 2",
+      "details": [
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 118,
+      "kind": "junk_value_api",
+      "declaration": "Arxiv2009_04379.ixMean",
+      "api": "Real.sqrt",
+      "snippet": "∫ x in (0 : ℝ)..π, ixK (m + s - 2 * m * s + 2 * Real.sqrt (m * (1 - m) * s * (1 - s)) * Real.cos x)",
+      "details": [
+        "Real.sqrt",
+        "intervalIntegral"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 96,
+      "kind": "division_operator",
+      "declaration": "Arxiv2009_04379.ixMixed",
+      "snippet": "(Real.sqrt 15 + Real.sqrt 5 + 1) / 2 * ixK ixM)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 95,
+      "kind": "junk_value_api",
+      "declaration": "Arxiv2009_04379.ixMixed",
+      "api": "Real.sqrt",
+      "snippet": "4 * ixK ixM * (Real.sqrt 15 * ixE ixM -",
+      "details": [
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 136,
+      "kind": "division_operator",
+      "declaration": "Arxiv2009_04379.ixOsc",
+      "snippet": "(1 / Real.sqrt (V + U + B * Real.cos t + C * Real.sin t) +",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 136,
+      "kind": "junk_value_api",
+      "declaration": "Arxiv2009_04379.ixOsc",
+      "api": "Real.sqrt",
+      "snippet": "(1 / Real.sqrt (V + U + B * Real.cos t + C * Real.sin t) +",
+      "details": [
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 127,
+      "kind": "division_operator",
+      "declaration": "Arxiv2009_04379.ixPencil",
+      "snippet": "∫ x in (0 : ℝ)..π, ∫ y in (0 : ℝ)..π, 1 / Real.sqrt (ixZ a r q x y)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 127,
+      "kind": "junk_value_api",
+      "declaration": "Arxiv2009_04379.ixPencil",
+      "api": "Real.sqrt",
+      "snippet": "∫ x in (0 : ℝ)..π, ∫ y in (0 : ℝ)..π, 1 / Real.sqrt (ixZ a r q x y)",
+      "details": [
+        "Real.sqrt",
+        "intervalIntegral"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "junk_value_api",
+      "declaration": "Arxiv2009_04379.ixPeriod",
+      "details": [
+        "intervalIntegral"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 112,
+      "kind": "division_operator",
+      "declaration": "Arxiv2009_04379.ixPull",
+      "snippet": "f 0 = 0 ∧ f (π / 2) = π / 2 ∧ g 0 = g (π / 2) ∧ ∀ x ∈ Set.uIcc 0 (π / 2),",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 123,
+      "kind": "division_operator",
+      "declaration": "Arxiv2009_04379.ixZ",
+      "snippet": "((1 - a) ^ 2 + (r + q) ^ 2 + 2 * (r + q) * (1 - a) * Real.cos y) * ((1 - Real.cos x) / 2)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 214,
+      "kind": "division_operator",
+      "declaration": "Arxiv2009_04379.ix_K_ode",
+      "snippet": "m * (1 - m) * ixJ m + (1 - 2 * m) * ixG m = ixK m / 4",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 173,
+      "kind": "junk_value_api",
+      "declaration": "Arxiv2009_04379.ix_complement_E",
+      "api": "Real.sqrt",
+      "snippet": "theorem ix_complement_E : ixE (1 - ixM) = Real.sqrt 15 * ixE ixM - (Real.sqrt 5 + 1) * ixK ixM",
+      "details": [
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 168,
+      "kind": "junk_value_api",
+      "declaration": "Arxiv2009_04379.ix_complement_K",
+      "api": "Real.sqrt",
+      "snippet": "theorem ix_complement_K : ixK (1 - ixM) = Real.sqrt 15 * ixK ixM",
+      "details": [
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "junk_value_api",
+      "declaration": "Arxiv2009_04379.ix_cos_moment",
+      "details": [
+        "intervalIntegral"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 221,
+      "kind": "division_operator",
+      "declaration": "Arxiv2009_04379.ix_landen",
+      "snippet": "∫ x in (0 : ℝ)..π, 1 / Real.sqrt (V - U * ((1 + Real.cos x) / 2))",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 221,
+      "kind": "junk_value_api",
+      "declaration": "Arxiv2009_04379.ix_landen",
+      "api": "Real.sqrt",
+      "snippet": "∫ x in (0 : ℝ)..π, 1 / Real.sqrt (V - U * ((1 + Real.cos x) / 2))",
+      "details": [
+        "Real.sqrt",
+        "intervalIntegral"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 179,
+      "kind": "division_operator",
+      "declaration": "Arxiv2009_04379.ix_legendre",
+      "snippet": "ixK m * ixE (1 - m) + ixE m * ixK (1 - m) - ixK m * ixK (1 - m) = π / 2",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 226,
+      "kind": "division_operator",
+      "declaration": "Arxiv2009_04379.ix_product",
+      "snippet": "(hs : 0 < s) (h : m + s < 1) (hA : m + s - 2 * m * s = 1 - a ^ 2 + r ^ 2 / 2)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 227,
+      "kind": "junk_value_api",
+      "declaration": "Arxiv2009_04379.ix_product",
+      "api": "Real.sqrt",
+      "snippet": "(hB : 2 * Real.sqrt (m * (1 - m) * s * (1 - s)) = r ^ 2 / 2) :",
+      "details": [
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 158,
+      "kind": "division_operator",
+      "declaration": "Arxiv2009_04379.ix_rotate",
+      "snippet": "theorem ix_rotate {a r q : ℝ} (hr : 0 < r) (ha : 2 * r < a) (hq : |q| < 1 / 4) :",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 159,
+      "kind": "junk_value_api",
+      "declaration": "Arxiv2009_04379.ix_rotate",
+      "api": "Real.sqrt",
+      "snippet": "ixPencil a r q = (∫ t in (0 : ℝ)..π, ∫ y in (0 : ℝ)..π, 1 / Real.sqrt (ixDisc a r q t y)) / 2",
+      "details": [
+        "Real.sqrt",
+        "intervalIntegral"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 148,
+      "kind": "division_operator",
+      "declaration": "Arxiv2009_04379.ix_series_period",
+      "snippet": "theorem ix_series_period : HasSum term (ixPeriod ixKernel / π ^ 2)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 144,
+      "kind": "division_operator",
+      "declaration": "Arxiv2009_04379.sun_series_IX1",
+      "snippet": "theorem sun_series_IX1 : HasSum term (5390 / Real.pi)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 66,
+      "kind": "division_operator",
+      "declaration": "Arxiv2009_04379.term",
+      "snippet": "((4290 * (k : ℝ) + 367) / (3136 : ℝ) ^ k) * ((Nat.choose (2 * k) k : ℕ) : ℝ)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 17,
+    "exact_lean_claims": 17,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 17,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "target": "SunSeriesIX1",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "SunSeriesIX1/Sanity.lean",
+  "source_files": 6,
+  "sources_sha256": "f8a615213fd59dc3ef3f2cad0f152a3674c79a1b4614cd2ffb769e3664aa35ca",
+  "per_file_sha256": {
+    "SunSeriesIX1.lean": "f4f9110ebb7af29ceb874b35844f0cce0366dfdf0278accf66461a260d3aa4ac",
+    "SunSeriesIX1/Defs.lean": "06e569abdc34a7e7d9923ee2a4ce43e34f176b5e067ab2c8ede7fd548aa8eee4",
+    "SunSeriesIX1/Prelims.lean": "573faaadaffe0a004617bed3a47c035e5f6a36125c9108d8148e37d7b25dba5d",
+    "SunSeriesIX1/Proof.lean": "1c0bd0a2a43184ac5f4a04ee4cca9a3c1f10974a5957fa37e3db33cff5403bf8",
+    "SunSeriesIX1/Sanity.lean": "9c77034b022b659d9930550b37f6f6f98a3e202642fbb28c93999924dd3c8738",
+    "SunSeriesIX1/Verify.lean": "6e2a553bbcb3f7a21233c88e5fd90df33c3a4df3098fc5ac0e1d650077159c92"
+  },
+  "inputs_sha256": {
+    "SunSeriesIX1/Verify.lean": "6e2a553bbcb3f7a21233c88e5fd90df33c3a4df3098fc5ac0e1d650077159c92",
+    "SunSeriesIX1.lean": "f4f9110ebb7af29ceb874b35844f0cce0366dfdf0278accf66461a260d3aa4ac",
+    "SunSeriesIX1/Defs.lean": "06e569abdc34a7e7d9923ee2a4ce43e34f176b5e067ab2c8ede7fd548aa8eee4",
+    "SunSeriesIX1/Prelims.lean": "573faaadaffe0a004617bed3a47c035e5f6a36125c9108d8148e37d7b25dba5d",
+    "SunSeriesIX1/Proof.lean": "1c0bd0a2a43184ac5f4a04ee4cca9a3c1f10974a5957fa37e3db33cff5403bf8",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "cb4e43276b76d3b9b7d871e92c4d9d2367269a8616ced122e3ce62e4cb1b8a3c"
+  },
+  "per_file_code_signatures": {
+    "SunSeriesIX1.lean": {
+      "code_sha256": "209deaa1d6a18beb7945ef0566f43eb2f7191aeb999ec6df7b30611a1f78005d",
+      "code_lines": 4,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SunSeriesIX1/Defs.lean": {
+      "code_sha256": "fbe6dccbb5ed2b787e322ea225e1095f0611adadd45bf74132f5cb88007c64f0",
+      "code_lines": 56,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SunSeriesIX1/Prelims.lean": {
+      "code_sha256": "5b9ef3486835a7f1ceac8a32c7766322ff4aa03d682dc502be0549150c740b95",
+      "code_lines": 384,
+      "doc_slots": [
+        [
+          15,
+          false,
+          "mod_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "mod_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "mod_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ],
+        [
+          76,
+          false,
+          "decl_doc"
+        ],
+        [
+          103,
+          false,
+          "decl_doc"
+        ],
+        [
+          108,
+          false,
+          "decl_doc"
+        ],
+        [
+          139,
+          false,
+          "decl_doc"
+        ],
+        [
+          151,
+          false,
+          "decl_doc"
+        ],
+        [
+          153,
+          false,
+          "decl_doc"
+        ],
+        [
+          156,
+          false,
+          "mod_doc"
+        ],
+        [
+          172,
+          false,
+          "mod_doc"
+        ],
+        [
+          172,
+          false,
+          "decl_doc"
+        ],
+        [
+          176,
+          false,
+          "decl_doc"
+        ],
+        [
+          191,
+          false,
+          "decl_doc"
+        ],
+        [
+          205,
+          false,
+          "decl_doc"
+        ],
+        [
+          213,
+          false,
+          "decl_doc"
+        ],
+        [
+          228,
+          false,
+          "decl_doc"
+        ],
+        [
+          247,
+          false,
+          "mod_doc"
+        ],
+        [
+          247,
+          false,
+          "decl_doc"
+        ],
+        [
+          248,
+          false,
+          "decl_doc"
+        ],
+        [
+          256,
+          false,
+          "decl_doc"
+        ],
+        [
+          266,
+          false,
+          "decl_doc"
+        ],
+        [
+          277,
+          false,
+          "decl_doc"
+        ],
+        [
+          307,
+          false,
+          "decl_doc"
+        ],
+        [
+          330,
+          false,
+          "mod_doc"
+        ],
+        [
+          330,
+          false,
+          "decl_doc"
+        ],
+        [
+          333,
+          false,
+          "decl_doc"
+        ],
+        [
+          338,
+          false,
+          "decl_doc"
+        ],
+        [
+          347,
+          false,
+          "decl_doc"
+        ],
+        [
+          356,
+          false,
+          "decl_doc"
+        ],
+        [
+          365,
+          false,
+          "decl_doc"
+        ],
+        [
+          373,
+          false,
+          "decl_doc"
+        ],
+        [
+          379,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SunSeriesIX1/Proof.lean": {
+      "code_sha256": "5ae1f7f1cff1317c49b3b43fb8ece5d11d985600f4bb674aeaeea6e06dbcb13d",
+      "code_lines": 1535,
+      "doc_slots": [
+        [
+          29,
+          false,
+          "mod_doc"
+        ],
+        [
+          1530,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SunSeriesIX1/Sanity.lean": {
+      "code_sha256": "3f8cdad7ae385f8966755921d4eae9c04ddb365926de771328b377a56fbc431e",
+      "code_lines": 280,
+      "doc_slots": [
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          16,
+          false,
+          "mod_doc"
+        ],
+        [
+          225,
+          false,
+          "decl_doc"
+        ],
+        [
+          231,
+          false,
+          "decl_doc"
+        ],
+        [
+          243,
+          false,
+          "mod_doc"
+        ],
+        [
+          243,
+          false,
+          "decl_doc"
+        ],
+        [
+          245,
+          false,
+          "decl_doc"
+        ],
+        [
+          247,
+          false,
+          "decl_doc"
+        ],
+        [
+          249,
+          false,
+          "decl_doc"
+        ],
+        [
+          251,
+          false,
+          "decl_doc"
+        ],
+        [
+          254,
+          false,
+          "decl_doc"
+        ],
+        [
+          257,
+          false,
+          "decl_doc"
+        ],
+        [
+          260,
+          false,
+          "decl_doc"
+        ],
+        [
+          264,
+          false,
+          "decl_doc"
+        ],
+        [
+          275,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SunSeriesIX1/Verify.lean": {
+      "code_sha256": "a6e4a32f07f286f0d7cbc2ccbd43f93b7b6263ca59985aefb7ffbd46be8b06ee",
+      "code_lines": 140,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "cb4e43276b76d3b9b7d871e92c4d9d2367269a8616ced122e3ce62e4cb1b8a3c",
+    "lakefile.toml": "9cc7024029b711a981dafe8e09b62e5c65a2f45b9807208d1d8ed929a373cd81"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "SunSeriesIX1.Sanity.check_ixJ_zero_ne_neg_one",
+      "SunSeriesIX1.Sanity.check_ixZ_ne",
+      "SunSeriesIX1.Sanity.sat_ix_addition",
+      "SunSeriesIX1.Sanity.check_ixK_zero_ne",
+      "SunSeriesIX1.Sanity.check_ixJ_zero_nonneg",
+      "SunSeriesIX1.Sanity.check_ixZ_origin",
+      "SunSeriesIX1.Sanity.sat_ix_cos_moment",
+      "SunSeriesIX1.Sanity.check_ixM_pos",
+      "SunSeriesIX1.Sanity.sat_T_eq_sum",
+      "SunSeriesIX1.Sanity.check_ixArg_pi",
+      "SunSeriesIX1.Sanity.sat_ix_landen",
+      "SunSeriesIX1.Sanity.sat_T_17_16_eq_sum_sq",
+      "SunSeriesIX1.Sanity.check_ixPencil_unit_ne",
+      "SunSeriesIX1.Sanity.check_ixOsc_ne",
+      "SunSeriesIX1.Sanity.check_ixE_zero_ne",
+      "SunSeriesIX1.Sanity.sat_ix_rotate",
+      "SunSeriesIX1.Sanity.check_ixPencil_unit",
+      "SunSeriesIX1.Sanity.check_ixMean_zero_ne",
+      "SunSeriesIX1.Sanity.check_ixZ_product_point",
+      "SunSeriesIX1.Sanity.check_ixKernel_zero",
+      "SunSeriesIX1.Sanity.check_ixPeriod_const_one_ne",
+      "SunSeriesIX1.Sanity.check_ixA_zero",
+      "SunSeriesIX1.Sanity.check_ixE_zero",
+      "SunSeriesIX1.Sanity.check_ixOsc_unit",
+      "SunSeriesIX1.Sanity.check_ixPull_not_r_zero",
+      "SunSeriesIX1.Sanity.sat_ix_transport",
+      "SunSeriesIX1.Sanity.check_ixKernel_ne_zero",
+      "SunSeriesIX1.Sanity.check_ixArg_zero",
+      "SunSeriesIX1.Sanity.check_ixMixed_pos",
+      "SunSeriesIX1.Sanity.check_T_zero_ne",
+      "SunSeriesIX1.Sanity.check_term_zero",
+      "SunSeriesIX1.Sanity.check_ixPull_id",
+      "SunSeriesIX1.Sanity.check_ixPeriod_const_one",
+      "SunSeriesIX1.Sanity.sat_ix_deriv_ode",
+      "SunSeriesIX1.Sanity.sat_ix_product",
+      "SunSeriesIX1.Sanity.check_ixMixed_ne_zero",
+      "SunSeriesIX1.Sanity.check_term_zero_ne",
+      "SunSeriesIX1.Sanity.check_ixA_quarter_pi_half",
+      "SunSeriesIX1.Sanity.check_ixG_zero_nonneg",
+      "SunSeriesIX1.Sanity.check_ixK_zero",
+      "SunSeriesIX1.Sanity.check_ixDisc_origin",
+      "SunSeriesIX1.Sanity.check_ixMean_zero",
+      "SunSeriesIX1.Sanity.sat_ix_legendre",
+      "SunSeriesIX1.Sanity.check_ixM_bounds",
+      "SunSeriesIX1.Sanity.check_ixM_ne_zero",
+      "SunSeriesIX1.Sanity.check_T_zero",
+      "SunSeriesIX1.Sanity.check_ixA_distinguishes",
+      "SunSeriesIX1.Sanity.check_ixDisc_ne",
+      "SunSeriesIX1.Sanity.check_ixArg_distinguishes",
+      "SunSeriesIX1.Sanity.check_ixOsc_landen_point",
+      "SunSeriesIX1.Sanity.check_ixG_zero_ne_neg_one"
+    ],
+    "nonvacuous_witnesses": 7,
+    "positive_tests": 23,
+    "negative_tests": 18,
+    "errors": []
+  },
+  "declarations_verified": 138,
+  "axioms_stdout_sha256": "8ffc68a2874a4c78dc3f5a2e7d56f058f78312b4b4f23184d692bba9d4d0eec3",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "Arxiv2009_04379.sanity_T_zero": "∀ (b c : Int), Eq (Arxiv2009_04379.T 0 b c) 1",
+      "Arxiv2009_04379.sanity_term_zero": "Eq (Arxiv2009_04379.term 0) 367",
+      "Arxiv2009_04379.coeff_X_sq_add_C_pow": "∀ (c : Int) (n : Nat),   Eq     (Finsupp.instFunLike.coe       (instHPow.hPow (instHAdd.hAdd (instHPow.hPow Polynomial.X 2) (RingHom.instFunLike.coe Polynomial.C c)) n).coeff n)     (ite (Nat.instDvd.dvd 2 n)       (instHMul.hMul (instHPow.hPow c (instHSub.hSub n (instHDiv.hDiv n 2))) (n.choose (instHDiv.hDiv n 2)).cast) 0)",
+      "Arxiv2009_04379.T_eq_sum": "∀ (k : Nat) (b c : Int),   Eq (Arxiv2009_04379.T k b c)     ((Finset.range (instHAdd.hAdd k 1)).sum fun m =>       instHMul.hMul         (instHMul.hMul (instHPow.hPow b m)           (ite (Nat.instDvd.dvd 2 (instHSub.hSub k m))             (instHMul.hMul (instHPow.hPow c (instHSub.hSub (instHSub.hSub k m) (instHDiv.hDiv (instHSub.hSub k m) 2)))               ((instHSub.hSub k m).choose (instHDiv.hDiv (instHSub.hSub k m) 2)).cast)             0))         (k.choose m).cast)",
+      "Arxiv2009_04379.T_one": "∀ (b c : Int), Eq (Arxiv2009_04379.T 1 b c) b",
+      "Arxiv2009_04379.T_two": "∀ (b c : Int), Eq (Arxiv2009_04379.T 2 b c) (instHAdd.hAdd (instHPow.hPow b 2) (instHMul.hMul 2 c))",
+      "Arxiv2009_04379.natPoly_coeff_le_eval_one": "∀ (p : Polynomial Nat) (k : Nat), instLENat.le (Finsupp.instFunLike.coe p.coeff k) (Polynomial.eval 1 p)",
+      "Arxiv2009_04379.T_natCast": "∀ (k b c : Nat),   Eq (Arxiv2009_04379.T k b.cast c.cast)     (Finsupp.instFunLike.coe         (instHPow.hPow             (instHAdd.hAdd               (instHAdd.hAdd (instHPow.hPow Polynomial.X 2)                 (instHMul.hMul (RingHom.instFunLike.coe Polynomial.C b) Polynomial.X))               (RingHom.instFunLike.coe Polynomial.C c))             k).coeff         k).cast",
+      "Arxiv2009_04379.T_nonneg": "∀ (k b c : Nat), Int.instLEInt.le 0 (Arxiv2009_04379.T k b.cast c.cast)",
+      "Arxiv2009_04379.T_le_pow": "∀ (k b c : Nat),   Int.instLEInt.le (Arxiv2009_04379.T k b.cast c.cast) (instHPow.hPow (instHAdd.hAdd (instHAdd.hAdd 1 b) c).cast k)",
+      "Arxiv2009_04379.T14_nonneg": "∀ (k : Nat), Real.instLE.le 0 (Arxiv2009_04379.T k 14 1).cast",
+      "Arxiv2009_04379.T14_le": "∀ (k : Nat), Real.instLE.le (Arxiv2009_04379.T k 14 1).cast (instHPow.hPow 16 k)",
+      "Arxiv2009_04379.T17_nonneg": "∀ (k : Nat), Real.instLE.le 0 (Arxiv2009_04379.T k 17 16).cast",
+      "Arxiv2009_04379.T17_le": "∀ (k : Nat), Real.instLE.le (Arxiv2009_04379.T k 17 16).cast (instHPow.hPow 34 k)",
+      "Arxiv2009_04379.centralBinom_le_four_pow_real": "∀ (k : Nat), Real.instLE.le ((instHMul.hMul 2 k).choose k).cast (instHPow.hPow 4 k)",
+      "Arxiv2009_04379.term_nonneg": "∀ (k : Nat), Real.instLE.le 0 (Arxiv2009_04379.term k)",
+      "Arxiv2009_04379.term_le": "∀ (k : Nat),   Real.instLE.le (Arxiv2009_04379.term k)     (instHMul.hMul (instHAdd.hAdd (instHMul.hMul 4290 k.cast) 367) (instHPow.hPow (2176 / 3136) k))",
+      "Arxiv2009_04379.summable_dominant": "Summable fun k => instHMul.hMul (instHAdd.hAdd (instHMul.hMul 4290 k.cast) 367) (instHPow.hPow (2176 / 3136) k)",
+      "Arxiv2009_04379.summable_term": "Summable Arxiv2009_04379.term",
+      "Arxiv2009_04379.sun_series_IX1_iff_tsum": "Iff (HasSum Arxiv2009_04379.term (instHDiv.hDiv 5390 Real.pi))   (Eq (tsum fun k => Arxiv2009_04379.term k) (instHDiv.hDiv 5390 Real.pi))",
+      "Arxiv2009_04379.T_17_16_eq_sum_sq": "∀ (k : Nat),   Eq (Arxiv2009_04379.T k 17 16)     ((Finset.range (instHAdd.hAdd k 1)).sum fun i =>       instHMul.hMul (instHPow.hPow (k.choose i).cast 2) (instHPow.hPow 16 i))",
+      "Arxiv2009_04379.ix_delta_positive": "∀ {m : Real},   Real.instLE.le 0 m →     Real.instLT.lt m 1 →       ∀ (x : Real), Real.instLT.lt 0 (instHSub.hSub 1 (instHMul.hMul m (instHPow.hPow (Real.sin x) 2)))",
+      "Arxiv2009_04379.ix_delta_deriv": "∀ {m : Real},   Real.instLE.le 0 m →     Real.instLT.lt m 1 →       ∀ (x : Real),         HasDerivAt           (fun t =>             instHDiv.hDiv (instHMul.hMul (instHMul.hMul m (Real.sin t)) (Real.cos t))               (instHSub.hSub 1 (instHMul.hMul m (instHPow.hPow (Real.sin t) 2))).sqrt)           (instHSub.hSub (instHSub.hSub 1 (instHMul.hMul m (instHPow.hPow (Real.sin x) 2))).sqrt             (instHMul.hMul (instHSub.hSub 1 m)               (instHDiv.hDiv 1                 (instHPow.hPow (instHSub.hSub 1 (instHMul.hMul m (instHPow.hPow (Real.sin x) 2))).sqrt 3))))           x",
+      "Arxiv2009_04379.ix_delta_cube": "∀ {m : Real},   Real.instLE.le 0 m →     Real.instLT.lt m 1 →       Eq         (intervalIntegral           (fun t =>             instHDiv.hDiv 1 (instHPow.hPow (instHSub.hSub 1 (instHMul.hMul m (instHPow.hPow (Real.sin t) 2))).sqrt 3))           0 (instHDiv.hDiv Real.pi 2) Real.measureSpace.volume)         (instHDiv.hDiv           (intervalIntegral (fun t => (instHSub.hSub 1 (instHMul.hMul m (instHPow.hPow (Real.sin t) 2))).sqrt) 0             (instHDiv.hDiv Real.pi 2) Real.measureSpace.volume)           (instHSub.hSub 1 m))",
+      "Arxiv2009_04379.ix_half_turn": "∀ (f : Real → Real),   Eq (intervalIntegral (fun y => f y) 0 Real.pi Real.measureSpace.volume)     (instHMul.hMul 2       (intervalIntegral (fun t => f (instHSub.hSub Real.pi (instHMul.hMul 2 t))) 0 (instHDiv.hDiv Real.pi 2)         Real.measureSpace.volume))",
+      "Arxiv2009_04379.ix_affine_cosine": "∀ {a b : Real},   Real.instLT.lt 0 (instHAdd.hAdd a b) →     ∀ (n : Nat),       Eq         (intervalIntegral           (fun y => instHDiv.hDiv 1 (instHPow.hPow (instHSub.hSub a (instHMul.hMul b (Real.cos y))).sqrt n)) 0 Real.pi           Real.measureSpace.volume)         (instHMul.hMul (instHMul.hMul 2 (instHDiv.hDiv 1 (instHPow.hPow (instHAdd.hAdd a b).sqrt n)))           (intervalIntegral             (fun t =>               instHDiv.hDiv 1                 (instHPow.hPow                   (instHSub.hSub 1                       (instHMul.hMul (instHDiv.hDiv (instHMul.hMul 2 b) (instHAdd.hAdd a b))                         (instHPow.hPow (Real.sin t) 2))).sqrt                   n))             0 (instHDiv.hDiv Real.pi 2) Real.measureSpace.volume))",
+      "Arxiv2009_04379.ix_cosine_pair": "∀ {a b : Real},   Real.instLE.le 0 b →     Real.instLT.lt b a →       And         (Eq           (intervalIntegral (fun y => instHDiv.hDiv 1 (instHSub.hSub a (instHMul.hMul b (Real.cos y))).sqrt) 0 Real.pi             Real.measureSpace.volume)           (instHMul.hMul (instHDiv.hDiv 2 (instHAdd.hAdd a b).sqrt)             (intervalIntegral               (fun t =>                 instHDiv.hDiv 1                   (instHSub.hSub 1                       (instHMul.hMul (instHDiv.hDiv (instHMul.hMul 2 b) (instHAdd.hAdd a b))                         (instHPow.hPow (Real.sin t) 2))).sqrt)               0 (instHDiv.hDiv Real.pi 2) Real.measureSpace.volume)))         (Eq           (intervalIntegral             (fun y => instHDiv.hDiv 1 (instHPow.hPow (instHSub.hSub a (instHMul.hMul b (Real.cos y))).sqrt 3)) 0 Real.pi             Real.measureSpace.volume)           (instHMul.hMul (instHDiv.hDiv 2 (instHMul.hMul (instHSub.hSub a b) (instHAdd.hAdd a b).sqrt))             (intervalIntegral               (fun t =>                 (instHSub.hSub 1                     (instHMul.hMul (instHDiv.hDiv (instHMul.hMul 2 b) (instHAdd.hAdd a b))                       (instHPow.hPow (Real.sin t) 2))).sqrt)               0 (instHDiv.hDiv Real.pi 2) Real.measureSpace.volume)))",
+      "Arxiv2009_04379.tq_mul_coeff": "∀ (b c : Int) (p : Polynomial Int) (j : Nat),   Eq (Finsupp.instFunLike.coe (instHMul.hMul (Arxiv2009_04379.tq b c) p).coeff (instHAdd.hAdd j 2))     (instHAdd.hAdd       (instHAdd.hAdd (Finsupp.instFunLike.coe p.coeff j)         (instHMul.hMul b (Finsupp.instFunLike.coe p.coeff (instHAdd.hAdd j 1))))       (instHMul.hMul c (Finsupp.instFunLike.coe p.coeff (instHAdd.hAdd j 2))))",
+      "Arxiv2009_04379.tq_pow_succ_coeff": "∀ (b c : Int) (K j : Nat),   Eq (Finsupp.instFunLike.coe (instHPow.hPow (Arxiv2009_04379.tq b c) (instHAdd.hAdd K 1)).coeff (instHAdd.hAdd j 2))     (instHAdd.hAdd       (instHAdd.hAdd (Finsupp.instFunLike.coe (instHPow.hPow (Arxiv2009_04379.tq b c) K).coeff j)         (instHMul.hMul b           (Finsupp.instFunLike.coe (instHPow.hPow (Arxiv2009_04379.tq b c) K).coeff (instHAdd.hAdd j 1))))       (instHMul.hMul c (Finsupp.instFunLike.coe (instHPow.hPow (Arxiv2009_04379.tq b c) K).coeff (instHAdd.hAdd j 2))))",
+      "Arxiv2009_04379.tq_derivative": "∀ (b c : Int),   Eq (LinearMap.instFunLike.coe Polynomial.derivative (Arxiv2009_04379.tq b c))     (instHAdd.hAdd (instHMul.hMul (RingHom.instFunLike.coe Polynomial.C 2) Polynomial.X)       (RingHom.instFunLike.coe Polynomial.C b))",
+      "Arxiv2009_04379.tq_pow_derivative": "∀ (b c : Int) (K : Nat),   Eq     (instHMul.hMul (Arxiv2009_04379.tq b c)       (LinearMap.instFunLike.coe Polynomial.derivative (instHPow.hPow (Arxiv2009_04379.tq b c) K)))     (instHMul.hMul       (instHMul.hMul (RingHom.instFunLike.coe Polynomial.C K.cast)         (LinearMap.instFunLike.coe Polynomial.derivative (Arxiv2009_04379.tq b c)))       (instHPow.hPow (Arxiv2009_04379.tq b c) K))",
+      "Arxiv2009_04379.tq_pow_euler": "∀ (b c : Int) (K j : Nat),   Eq     (instHAdd.hAdd       (instHAdd.hAdd (instHMul.hMul j.cast (Finsupp.instFunLike.coe (instHPow.hPow (Arxiv2009_04379.tq b c) K).coeff j))         (instHMul.hMul (instHMul.hMul b (instHAdd.hAdd j.cast 1))           (Finsupp.instFunLike.coe (instHPow.hPow (Arxiv2009_04379.tq b c) K).coeff (instHAdd.hAdd j 1))))       (instHMul.hMul (instHMul.hMul c (instHAdd.hAdd j.cast 2))         (Finsupp.instFunLike.coe (instHPow.hPow (Arxiv2009_04379.tq b c) K).coeff (instHAdd.hAdd j 2))))     (instHMul.hMul K.cast       (instHAdd.hAdd (instHMul.hMul 2 (Finsupp.instFunLike.coe (instHPow.hPow (Arxiv2009_04379.tq b c) K).coeff j))         (instHMul.hMul b           (Finsupp.instFunLike.coe (instHPow.hPow (Arxiv2009_04379.tq b c) K).coeff (instHAdd.hAdd j 1)))))",
+      "Arxiv2009_04379.T_eq_tq": "∀ (k : Nat) (b c : Int),   Eq (Arxiv2009_04379.T k b c) (Finsupp.instFunLike.coe (instHPow.hPow (Arxiv2009_04379.tq b c) k).coeff k)",
+      "Arxiv2009_04379.T_three_term": "∀ (k : Nat) (b c : Int),   Eq (instHMul.hMul (instHAdd.hAdd k.cast 2) (Arxiv2009_04379.T (instHAdd.hAdd k 2) b c))     (instHSub.hSub       (instHMul.hMul (instHMul.hMul (instHAdd.hAdd (instHMul.hMul 2 k.cast) 3) b)         (Arxiv2009_04379.T (instHAdd.hAdd k 1) b c))       (instHMul.hMul (instHMul.hMul (instHAdd.hAdd k.cast 1) (instHSub.hSub (instHPow.hPow b 2) (instHMul.hMul 4 c)))         (Arxiv2009_04379.T k b c)))",
+      "Arxiv2009_04379.ixM_one_sub": "∀ (c : Real),   Eq (instHSub.hSub 1 (instHDiv.hDiv (instHSub.hSub 1 (instHSub.hSub 1 c).sqrt) 2))     (instHDiv.hDiv (instHAdd.hAdd 1 (instHSub.hSub 1 c).sqrt) 2)",
+      "Arxiv2009_04379.ixM_mul_compl": "∀ {c : Real},   Real.instLE.le c 1 →     Eq       (instHMul.hMul (instHMul.hMul 4 (instHDiv.hDiv (instHSub.hSub 1 (instHSub.hSub 1 c).sqrt) 2))         (instHSub.hSub 1 (instHDiv.hDiv (instHSub.hSub 1 (instHSub.hSub 1 c).sqrt) 2)))       c",
+      "Arxiv2009_04379.ixM_mul_compl_value": "Eq   (instHMul.hMul     (instHMul.hMul 4       (instHDiv.hDiv         (instHSub.hSub 1           (instHSub.hSub 1               (instHDiv.hDiv 1 (instHPow.hPow (instHAdd.hAdd 28 (instHMul.hMul 12 (Real.sqrt 5))) 2))).sqrt)         2))     (instHSub.hSub 1       (instHDiv.hDiv         (instHSub.hSub 1           (instHSub.hSub 1               (instHDiv.hDiv 1 (instHPow.hPow (instHAdd.hAdd 28 (instHMul.hMul 12 (Real.sqrt 5))) 2))).sqrt)         2)))   (instHDiv.hDiv 1 (instHPow.hPow (instHAdd.hAdd 28 (instHMul.hMul 12 (Real.sqrt 5))) 2))",
+      "Arxiv2009_04379.ixM_lt_half": "Real.instLT.lt   (instHDiv.hDiv     (instHSub.hSub 1       (instHSub.hSub 1 (instHDiv.hDiv 1 (instHPow.hPow (instHAdd.hAdd 28 (instHMul.hMul 12 (Real.sqrt 5))) 2))).sqrt)     2)   (1 / 2)",
+      "Arxiv2009_04379.ixK_integrand_pos": "∀ {m : Real},   Real.instLT.lt m 1 →     ∀ (t : Real),       Real.instLT.lt 0 (instHDiv.hDiv 1 (instHSub.hSub 1 (instHMul.hMul m (instHPow.hPow (Real.sin t) 2))).sqrt)",
+      "Arxiv2009_04379.ixK_integrand_continuous": "∀ {m : Real},   Real.instLT.lt m 1 →     Continuous fun t => instHDiv.hDiv 1 (instHSub.hSub 1 (instHMul.hMul m (instHPow.hPow (Real.sin t) 2))).sqrt",
+      "Arxiv2009_04379.ixK_pos": "∀ {m : Real},   Real.instLT.lt m 1 →     Real.instLT.lt 0       (intervalIntegral         (fun t => instHDiv.hDiv 1 (instHSub.hSub 1 (instHMul.hMul m (instHPow.hPow (Real.sin t) 2))).sqrt) 0         (instHDiv.hDiv Real.pi 2) Real.measureSpace.volume)",
+      "Arxiv2009_04379.ixK_zero": "Eq   (intervalIntegral (fun t => instHDiv.hDiv 1 (instHSub.hSub 1 (instHMul.hMul 0 (instHPow.hPow (Real.sin t) 2))).sqrt) 0     (instHDiv.hDiv Real.pi 2) Real.measureSpace.volume)   (instHDiv.hDiv Real.pi 2)",
+      "Arxiv2009_04379.ix_even_cos": "∀ (n : Nat),   Eq (intervalIntegral (fun x => instHPow.hPow (Real.cos x) (instHMul.hMul 2 n)) 0 Real.pi Real.measureSpace.volume)     (instHDiv.hDiv (instHMul.hMul Real.pi n.centralBinom.cast) (instHPow.hPow 4 n))",
+      "Arxiv2009_04379.ix_odd_cos": "∀ (n : Nat),   Eq     (intervalIntegral (fun x => instHPow.hPow (Real.cos x) (instHAdd.hAdd (instHMul.hMul 2 n) 1)) 0 Real.pi       Real.measureSpace.volume)     0",
+      "Arxiv2009_04379.ix_pure_moment": "∀ (k : Nat) (r : Int),   Eq     (intervalIntegral (fun x => instHPow.hPow (instHMul.hMul (instHMul.hMul 2 r.cast) (Real.cos x)) k) 0 Real.pi       Real.measureSpace.volume)     (instHMul.hMul Real.pi       (Finsupp.instFunLike.coe           (instHPow.hPow               (instHAdd.hAdd (instHPow.hPow Polynomial.X 2) (RingHom.instFunLike.coe Polynomial.C (instHPow.hPow r 2)))               k).coeff           k).cast)",
+      "Arxiv2009_04379.ix_cos_moment": "∀ (k : Nat) (b r : Int),   Eq     (intervalIntegral       (fun x => instHPow.hPow (instHAdd.hAdd b.cast (instHMul.hMul (instHMul.hMul 2 r.cast) (Real.cos x))) k) 0 Real.pi       Real.measureSpace.volume)     (instHMul.hMul Real.pi (Arxiv2009_04379.T k b (instHPow.hPow r 2)).cast)",
+      "Arxiv2009_04379.ix_square_moment": "∀ (k : Nat),   Eq     (intervalIntegral (fun y => instHPow.hPow (instHAdd.hAdd 17 (instHMul.hMul 8 (Real.cos y))) k) 0 Real.pi       Real.measureSpace.volume)     (instHMul.hMul Real.pi       ((Finset.range (instHAdd.hAdd k 1)).sum fun i =>           instHMul.hMul (instHPow.hPow (k.choose i).cast 2) (instHPow.hPow 16 i)).cast)",
+      "Arxiv2009_04379.ix_separate": "∀ (k : Nat),   Eq (Arxiv2009_04379.ixPeriod fun z => instHMul.hMul (Arxiv2009_04379.ixCoeff k) (instHPow.hPow z k))     (instHMul.hMul (instHPow.hPow Real.pi 2) (Arxiv2009_04379.term k))",
+      "Arxiv2009_04379.ixB_step": "∀ (k : Nat),   Eq (instHMul.hMul (instHAdd.hAdd k.cast 1) (Arxiv2009_04379.ixB (instHAdd.hAdd k 1)))     (instHMul.hMul (instHAdd.hAdd k.cast (1 / 2)) (Arxiv2009_04379.ixB k))",
+      "Arxiv2009_04379.ixB_square": "∀ (n : Nat),   Eq     ((Finset.Nat.instHasAntidiagonal.antidiagonal n).sum fun p =>       instHMul.hMul (Arxiv2009_04379.ixB p.fst) (Arxiv2009_04379.ixB p.snd))     1",
+      "Arxiv2009_04379.ixB_prefix": "∀ (n : Nat),   Eq ((Finset.range (instHAdd.hAdd n 1)).sum fun k => Arxiv2009_04379.ixB k)     (instHMul.hMul (instHAdd.hAdd (instHMul.hMul 2 n.cast) 1) (Arxiv2009_04379.ixB n))",
+      "Arxiv2009_04379.ix_cauchy": "∀ (a b : Nat → Real) (z A B : Real),   HasSum (fun k => instHMul.hMul (a k) (instHPow.hPow z k)) A →     HasSum (fun k => instHMul.hMul (b k) (instHPow.hPow z k)) B →       HasSum         (fun n =>           instHMul.hMul ((Finset.range (instHAdd.hAdd n 1)).sum fun k => instHMul.hMul (a k) (b (instHSub.hSub n k)))             (instHPow.hPow z n))         (instHMul.hMul A B)",
+      "Arxiv2009_04379.ix_binomial": "∀ (z : Real),   Real.instLE.le 0 z →     Real.instLT.lt z 1 →       HasSum (fun k => instHMul.hMul (Arxiv2009_04379.ixCoeff k) (instHPow.hPow z k)) (Arxiv2009_04379.ixKernel z)",
+      "Arxiv2009_04379.ix_arg_bound": "∀ (x y : Real), Real.instLE.le (abs (Arxiv2009_04379.ixArg x y)) (3 / 4)",
+      "Arxiv2009_04379.ix_integrate_once": "∀ (g : Nat → Real → Real) (f : Real → Real) (b : Nat → Real),   Summable b →     (∀ (k : Nat), Continuous (g k)) →       (∀ (k : Nat) (t : Real), Real.instLE.le (Real.norm.norm (g k t)) (b k)) →         (∀ (t : Real), HasSum (fun k => g k t) (f t)) →           HasSum (fun k => intervalIntegral (fun t => g k t) 0 Real.pi Real.measureSpace.volume)             (intervalIntegral (fun t => f t) 0 Real.pi Real.measureSpace.volume)",
+      "Arxiv2009_04379.ix_integrate": "∀ (a : Nat → Real) (f : Real → Real),   (∀ (z : Real),       Real.instLE.le 0 z → Real.instLT.lt z 1 → HasSum (fun k => instHMul.hMul (a k) (instHPow.hPow z k)) (f z)) →     HasSum (fun k => Arxiv2009_04379.ixPeriod fun z => instHMul.hMul (a k) (instHPow.hPow z k))       (Arxiv2009_04379.ixPeriod f)",
+      "Arxiv2009_04379.ix_series_period": "HasSum Arxiv2009_04379.term   (instHDiv.hDiv (Arxiv2009_04379.ixPeriod Arxiv2009_04379.ixKernel) (instHPow.hPow Real.pi 2))",
+      "Arxiv2009_04379.ix_modulus": "And (Real.instLT.lt 0 Arxiv2009_04379.ixM) (Real.instLT.lt Arxiv2009_04379.ixM 1)",
+      "Arxiv2009_04379.ixS_lt": "Real.instLT.lt Arxiv2009_04379.ixS 1",
+      "Arxiv2009_04379.ix_transport": "∀ {m n r b c : Real},   Arxiv2009_04379.ixPull m n r b c →     Real.instLT.lt m 1 →       Real.instLT.lt n 1 →         And (Eq (Arxiv2009_04379.ixK n) (instHMul.hMul r (Arxiv2009_04379.ixK m)))           (Eq (Arxiv2009_04379.ixE n)             (instHSub.hSub (instHMul.hMul b (Arxiv2009_04379.ixE m)) (instHMul.hMul c (Arxiv2009_04379.ixK m))))",
+      "Arxiv2009_04379.ixM_explicit": "Eq Arxiv2009_04379.ixM   (instHDiv.hDiv (instHSub.hSub 16 (instHMul.hMul (Real.sqrt 3) (instHAdd.hAdd 7 (Real.sqrt 5)))) 32)",
+      "Arxiv2009_04379.ix_maps": "And   (Arxiv2009_04379.ixMap Arxiv2009_04379.ixS (instHSub.hSub 1 Arxiv2009_04379.ixM)     (instHDiv.hDiv (instHMul.hMul (Real.sqrt 3) (instHAdd.hAdd 1 (Real.sqrt 5))) 2)     (instHDiv.hDiv (instHMul.hMul (Real.sqrt 3) (instHSub.hSub (Real.sqrt 5) 1)) 2)     (instHSub.hSub 1 (instHDiv.hDiv (Real.sqrt 3) 2)))   (Arxiv2009_04379.ixMap Arxiv2009_04379.ixM Arxiv2009_04379.ixS (instHDiv.hDiv (instHSub.hSub 5 (Real.sqrt 5)) 2)     (instHDiv.hDiv (instHAdd.hAdd 5 (Real.sqrt 5)) 2) (instHAdd.hAdd (Real.sqrt 3) (instHDiv.hDiv (Real.sqrt 5) 2)))",
+      "Arxiv2009_04379.ixVp": "∀ {D : Arxiv2009_04379.ixPoly},   Arxiv2009_04379.ixPos D → ∀ (x : Real), Real.instLT.lt 0 (Arxiv2009_04379.ixV D (instHPow.hPow (Real.sin x) 2))",
+      "Arxiv2009_04379.ixVd": "∀ (D : Arxiv2009_04379.ixPoly) (x : Real),   HasDerivAt (fun y => Arxiv2009_04379.ixV D (instHPow.hPow (Real.sin y) 2))     (instHMul.hMul (Arxiv2009_04379.ixD D (instHPow.hPow (Real.sin x) 2))       (instHMul.hMul (instHMul.hMul 2 (Real.sin x)) (Real.cos x)))     x",
+      "Arxiv2009_04379.ix_half_angle": "∀ {X Y Z : Real → Real} {x a b d : Real},   Real.instLE.le 0 (X x) →     Real.instLT.lt 0 (Z x) →       (∀ (t : Real), Eq (instHAdd.hAdd (instHPow.hPow (X t) 2) (instHPow.hPow (Y t) 2)) (instHPow.hPow (Z t) 2)) →         HasDerivAt X a x →           HasDerivAt Y b x →             HasDerivAt Z d x →               And                 (HasDerivAt (fun t => instHMul.hMul 2 (Real.arctan (instHDiv.hDiv (Y t) (instHAdd.hAdd (Z t) (X t)))))                   (instHDiv.hDiv (instHSub.hSub (instHMul.hMul (X x) b) (instHMul.hMul (Y x) a))                     (instHPow.hPow (Z x) 2))                   x)                 (Eq (Real.sin (instHMul.hMul 2 (Real.arctan (instHDiv.hDiv (Y x) (instHAdd.hAdd (Z x) (X x))))))                   (instHDiv.hDiv (Y x) (Z x)))",
+      "Arxiv2009_04379.ix_angle_lift": "∀ {m n r b c : Real} {P Q D R : Arxiv2009_04379.ixPoly},   Real.instLT.lt m 1 →     Arxiv2009_04379.ixPos Q →       Arxiv2009_04379.ixPos D →         Arxiv2009_04379.ixPos R →           Eq (Arxiv2009_04379.ixV P 1) (Arxiv2009_04379.ixV D 1) →             (∀ (t : Real), Arxiv2009_04379.ixIdent m n r b c P Q D R t) →               Exists fun f =>                 And (Eq (f 0) 0)                   (And (Eq (f (instHDiv.hDiv Real.pi 2)) (instHDiv.hDiv Real.pi 2))                     (∀ (x : Real),                       Set.instMembership.mem (Set.uIcc 0 (instHDiv.hDiv Real.pi 2)) x →                         And (HasDerivAt f (instHMul.hMul r (Arxiv2009_04379.ixScale D R x)) x)                           (Eq (Arxiv2009_04379.ixA n (f x))                             (instHMul.hMul (Arxiv2009_04379.ixA m x) (Arxiv2009_04379.ixScale D R x)))))",
+      "Arxiv2009_04379.ix_correction": "∀ {m n r b c : Real} {P Q D R : Arxiv2009_04379.ixPoly},   Real.instLT.lt m 1 →     Real.instLT.lt 0 r →       Arxiv2009_04379.ixPos D →         (∀ (t : Real), Arxiv2009_04379.ixIdent m n r b c P Q D R t) →           Exists fun g =>             And (Eq (g 0) (g (instHDiv.hDiv Real.pi 2)))               (∀ (x : Real),                 Set.instMembership.mem (Set.uIcc 0 (instHDiv.hDiv Real.pi 2)) x →                   HasDerivAt g                     (instHSub.hSub                       (instHMul.hMul (instHMul.hMul (Arxiv2009_04379.ixA m x) (Arxiv2009_04379.ixScale D R x))                         (instHMul.hMul r (Arxiv2009_04379.ixScale D R x)))                       (instHSub.hSub (instHMul.hMul b (Arxiv2009_04379.ixA m x))                         (instHMul.hMul c (instHDiv.hDiv 1 (Arxiv2009_04379.ixA m x)))))                     x)",
+      "Arxiv2009_04379.ix_pull_of_map": "∀ {m n r b c : Real},   Real.instLT.lt m 1 →     Real.instLT.lt n 1 → Real.instLT.lt 0 r → Arxiv2009_04379.ixMap m n r b c → Arxiv2009_04379.ixPull m n r b c",
+      "Arxiv2009_04379.ix_cubic": "Arxiv2009_04379.ixPull Arxiv2009_04379.ixS (instHSub.hSub 1 Arxiv2009_04379.ixM)   (instHDiv.hDiv (instHMul.hMul (Real.sqrt 3) (instHAdd.hAdd 1 (Real.sqrt 5))) 2)   (instHDiv.hDiv (instHMul.hMul (Real.sqrt 3) (instHSub.hSub (Real.sqrt 5) 1)) 2)   (instHSub.hSub 1 (instHDiv.hDiv (Real.sqrt 3) 2))",
+      "Arxiv2009_04379.ix_quintic": "Arxiv2009_04379.ixPull Arxiv2009_04379.ixM Arxiv2009_04379.ixS (instHDiv.hDiv (instHSub.hSub 5 (Real.sqrt 5)) 2)   (instHDiv.hDiv (instHAdd.hAdd 5 (Real.sqrt 5)) 2) (instHAdd.hAdd (Real.sqrt 3) (instHDiv.hDiv (Real.sqrt 5) 2))",
+      "Arxiv2009_04379.ix_sqrt15": "Eq (Real.sqrt 15) (instHMul.hMul (Real.sqrt 3) (Real.sqrt 5))",
+      "Arxiv2009_04379.ix_complement_K": "Eq (Arxiv2009_04379.ixK (instHSub.hSub 1 Arxiv2009_04379.ixM))   (instHMul.hMul (Real.sqrt 15) (Arxiv2009_04379.ixK Arxiv2009_04379.ixM))",
+      "Arxiv2009_04379.ix_complement_E": "Eq (Arxiv2009_04379.ixE (instHSub.hSub 1 Arxiv2009_04379.ixM))   (instHSub.hSub (instHMul.hMul (Real.sqrt 15) (Arxiv2009_04379.ixE Arxiv2009_04379.ixM))     (instHMul.hMul (instHAdd.hAdd (Real.sqrt 5) 1) (Arxiv2009_04379.ixK Arxiv2009_04379.ixM)))",
+      "Arxiv2009_04379.ix_bailey_parameters": "And   (Eq     (instHSub.hSub (instHAdd.hAdd Arxiv2009_04379.ixM Arxiv2009_04379.ixS)       (instHMul.hMul (instHMul.hMul 2 Arxiv2009_04379.ixM) Arxiv2009_04379.ixS))     (97 / 128))   (And     (Eq       (instHMul.hMul 2         (instHMul.hMul             (instHMul.hMul (instHMul.hMul Arxiv2009_04379.ixM (instHSub.hSub 1 Arxiv2009_04379.ixM))               Arxiv2009_04379.ixS)             (instHSub.hSub 1 Arxiv2009_04379.ixS)).sqrt)       (1 / 128))     (Eq (instHMul.hMul (Real.sqrt 3) (instHSub.hSub Arxiv2009_04379.ixS Arxiv2009_04379.ixM)) (21 / 16)))",
+      "Arxiv2009_04379.ix_compact_diff": "∀ {H A : Type} [inst : NormedAddCommGroup H] [inst_1 : NormedSpace Real H] [ProperSpace H]   [inst_3 : NormedAddCommGroup A] [inst_4 : NormedSpace Real A] [inst_5 : MeasureTheory.MeasureSpace A] [BorelSpace A]   [MeasureTheory.IsLocallyFiniteMeasure inst_5.volume] {p : H} {s k : Set A},   IsCompact k →     Set.instLE.le s k →       ∀ (F : H → A → Real),         Filter.Eventually (fun x => ∀ (a : A), ContDiffAt Real 1 (Function.uncurry F) { fst := x, snd := a }) (nhds p) →           Exists fun D =>             And (HasFDerivAt (fun x => MeasureTheory.integral (inst_5.volume.restrict s) fun a => F x a) D p)               (∀ (v : H),                 Eq (ContinuousLinearMap.funLike.coe D v)                   (MeasureTheory.integral (inst_5.volume.restrict s) fun a =>                     ContinuousLinearMap.funLike.coe (fderiv Real (fun x => F x a) p) v))",
+      "Arxiv2009_04379.ix_int_diff": "∀ {p b : Real},   Real.instLE.le 0 b →     ∀ (F : Real → Real → Real) (g : Real → Real),       Filter.Eventually (fun x => ∀ (a : Real), ContDiffAt Real 1 (Function.uncurry F) { fst := x, snd := a })           (nhds p) →         (∀ (a : Real), HasDerivAt (fun x => F x a) (g a) p) →           HasDerivAt (fun x => intervalIntegral (fun a => F x a) 0 b Real.measureSpace.volume)             (intervalIntegral (fun a => g a) 0 b Real.measureSpace.volume) p",
+      "Arxiv2009_04379.ix_int_cont": "∀ {s : Set Real} (b : Real) (F : Real → Real → Real),   (∀ (x : Real), Set.instMembership.mem s x → ∀ (t : Real), ContinuousAt (Function.uncurry F) { fst := x, snd := t }) →     ContinuousOn (fun x => intervalIntegral (fun t => F x t) 0 b Real.measureSpace.volume) s",
+      "Arxiv2009_04379.ix_smooth": "∀ {f g : Real → Real},   (∀ (x : Real), Real.instLT.lt x 1 → HasDerivAt f (g x) x) →     ContinuousOn g (Set.Iio 1) → ∀ {x : Real}, Real.instLT.lt x 1 → ContDiffAt Real 1 f x",
+      "Arxiv2009_04379.ix_pos": "∀ {m : Real}, Real.instLT.lt m 1 → ∀ (t : Real), Real.instLT.lt 0 (Arxiv2009_04379.ixA m t)",
+      "Arxiv2009_04379.ix_A_smooth": "∀ {m : Real},   Real.instLT.lt m 1 → ∀ (t : Real), ContDiffAt Real 1 (Function.uncurry Arxiv2009_04379.ixA) { fst := m, snd := t }",
+      "Arxiv2009_04379.ix_A_der": "∀ {m : Real},   Real.instLT.lt m 1 →     ∀ (t : Real),       HasDerivAt (fun x => Arxiv2009_04379.ixA x t)         (instHDiv.hDiv (Real.instNeg.neg (instHPow.hPow (Real.sin t) 2)) (instHMul.hMul 2 (Arxiv2009_04379.ixA m t))) m",
+      "Arxiv2009_04379.ix_dK": "∀ (m : Real), Real.instLT.lt m 1 → HasDerivAt Arxiv2009_04379.ixK (Arxiv2009_04379.ixG m) m",
+      "Arxiv2009_04379.ix_dG": "∀ (m : Real), Real.instLT.lt m 1 → HasDerivAt Arxiv2009_04379.ixG (Arxiv2009_04379.ixJ m) m",
+      "Arxiv2009_04379.ix_K_smooth": "∀ {m : Real}, Real.instLT.lt m 1 → ContDiffAt Real 1 Arxiv2009_04379.ixK m",
+      "Arxiv2009_04379.ix_J_cont": "ContinuousOn Arxiv2009_04379.ixJ (Set.Iio 1)",
+      "Arxiv2009_04379.ix_G_smooth": "∀ {m : Real}, Real.instLT.lt m 1 → ContDiffAt Real 1 Arxiv2009_04379.ixG m",
+      "Arxiv2009_04379.ix_K_ode": "∀ {m : Real},   Real.instLT.lt m 1 →     Eq       (instHAdd.hAdd (instHMul.hMul (instHMul.hMul m (instHSub.hSub 1 m)) (Arxiv2009_04379.ixJ m))         (instHMul.hMul (instHSub.hSub 1 (instHMul.hMul 2 m)) (Arxiv2009_04379.ixG m)))       (instHDiv.hDiv (Arxiv2009_04379.ixK m) 4)",
+      "Arxiv2009_04379.ix_rad_sq": "∀ {s t : Real},   Real.instLE.le 0 t →     Real.instLE.le 0 s →       Real.instLT.lt (instHAdd.hAdd t s) 1 →         Eq (instHPow.hPow (Arxiv2009_04379.ixRad s t) 2)           (instHMul.hMul (instHMul.hMul (instHMul.hMul t (instHSub.hSub 1 t)) s) (instHSub.hSub 1 s))",
+      "Arxiv2009_04379.ix_lat_lt": "∀ {s t : Real},   Real.instLE.le 0 t →     Real.instLE.le 0 s →       Real.instLT.lt (instHAdd.hAdd t s) 1 → ∀ (x : Real), Real.instLT.lt (Arxiv2009_04379.ixLat s t x) 1",
+      "Arxiv2009_04379.ix_rad_smooth": "∀ {s t : Real},   Real.instLT.lt 0 t →     Real.instLE.le 0 s → Real.instLT.lt (instHAdd.hAdd t s) 1 → ContDiffAt Real 1 (Arxiv2009_04379.ixRad s) t",
+      "Arxiv2009_04379.ix_rad_der": "∀ {s t : Real},   Real.instLT.lt 0 t →     Real.instLE.le 0 s →       Real.instLT.lt (instHAdd.hAdd t s) 1 →         HasDerivAt (Arxiv2009_04379.ixRad s)           (instHDiv.hDiv (instHMul.hMul (instHSub.hSub 1 (instHMul.hMul 2 t)) (Arxiv2009_04379.ixRad s t))             (instHMul.hMul 2 (instHMul.hMul t (instHSub.hSub 1 t))))           t",
+      "Arxiv2009_04379.ix_sphere": "∀ {s t : Real},   Real.instLT.lt 0 t →     Real.instLE.le 0 s →       Real.instLT.lt (instHAdd.hAdd t s) 1 →         ∀ (x : Real),           And             (HasDerivAt (fun y => Arxiv2009_04379.ixLat s y x)               (instHDiv.hDiv (Arxiv2009_04379.ixVel s t x) (instHMul.hMul t (instHSub.hSub 1 t))) t)             (And               (HasDerivAt (fun y => Arxiv2009_04379.ixVel s y x)                 (instHAdd.hAdd (instHSub.hSub 1 (instHMul.hMul 2 (Arxiv2009_04379.ixLat s t x)))                   (instHMul.hMul                     (instHDiv.hDiv (Arxiv2009_04379.ixRad s t) (instHMul.hMul 2 (instHMul.hMul t (instHSub.hSub 1 t))))                     (Real.cos x)))                 t)               (Eq (instHDiv.hDiv (instHPow.hPow (Arxiv2009_04379.ixVel s t x) 2) (instHMul.hMul t (instHSub.hSub 1 t)))                 (instHSub.hSub                   (instHMul.hMul (Arxiv2009_04379.ixLat s t x) (instHSub.hSub 1 (Arxiv2009_04379.ixLat s t x)))                   (instHMul.hMul (instHMul.hMul s (instHSub.hSub 1 s)) (instHPow.hPow (Real.sin x) 2)))))",
+      "Arxiv2009_04379.ix_longitude_zero": "∀ {s t : Real},   Real.instLT.lt 0 t →     Real.instLE.le 0 s →       Real.instLT.lt (instHAdd.hAdd t s) 1 →         And (Continuous (Arxiv2009_04379.ixLongitude s t))           (Eq (intervalIntegral (fun x => Arxiv2009_04379.ixLongitude s t x) 0 Real.pi Real.measureSpace.volume) 0)",
+      "Arxiv2009_04379.ix_flux_der": "∀ {s t : Real},   Real.instLT.lt 0 t →     Real.instLE.le 0 s →       Real.instLT.lt (instHAdd.hAdd t s) 1 →         ∀ (x : Real),           HasDerivAt (fun y => Arxiv2009_04379.ixMeanFlux s y x)             (instHAdd.hAdd (instHDiv.hDiv (Arxiv2009_04379.ixK (Arxiv2009_04379.ixLat s t x)) 4)               (Arxiv2009_04379.ixLongitude s t x))             t",
+      "Arxiv2009_04379.ix_mean_ode": "∀ {m s : Real},   Real.instLT.lt 0 m →     Real.instLE.le 0 s →       Real.instLT.lt (instHAdd.hAdd m s) 1 → Arxiv2009_04379.ixLegendreSol (fun t => Arxiv2009_04379.ixMean t s) m",
+      "Arxiv2009_04379.ix_const": "∀ {f : Real → Real} {b : Real},   Real.instLT.lt 0 b →     ContinuousOn f (Set.Icc 0 b) →       (∀ (x : Real), Set.instMembership.mem (Set.Ioo 0 b) x → HasDerivAt f 0 x) → Eq (f b) (f 0)",
+      "Arxiv2009_04379.ix_ratio": "∀ {f g : Real → Real} {b : Real},   Real.instLT.lt 0 b →     Arxiv2009_04379.ixLegendreSol f b →       Arxiv2009_04379.ixLegendreSol g b →         (∀ (x : Real), Set.instMembership.mem (Set.Icc 0 b) x → Ne (g x) 0) →           Eq (instHDiv.hDiv (f b) (g b)) (instHDiv.hDiv (f 0) (g 0))",
+      "Arxiv2009_04379.ix_addition": "∀ {m s : Real},   Real.instLT.lt 0 m →     Real.instLT.lt 0 s →       Real.instLT.lt (instHAdd.hAdd m s) 1 →         Eq (Arxiv2009_04379.ixMean m s)           (instHMul.hMul (instHMul.hMul 2 (Arxiv2009_04379.ixK m)) (Arxiv2009_04379.ixK s))",
+      "Arxiv2009_04379.ix_K_diff": "∀ {m : Real},   Real.instLT.lt 0 m →     Real.instLT.lt m 1 →       HasDerivAt Arxiv2009_04379.ixK         (instHDiv.hDiv           (instHSub.hSub             (intervalIntegral               (fun t =>                 instHDiv.hDiv 1                   (instHPow.hPow (instHSub.hSub 1 (instHMul.hMul m (instHPow.hPow (Real.sin t) 2))).sqrt 3))               0 (instHDiv.hDiv Real.pi 2) Real.measureSpace.volume)             (Arxiv2009_04379.ixK m))           (instHMul.hMul 2 m))         m",
+      "Arxiv2009_04379.ix_K_flow": "∀ {m : Real},   Real.instLT.lt 0 m →     Real.instLT.lt m 1 →       HasDerivAt Arxiv2009_04379.ixK         (instHDiv.hDiv           (instHSub.hSub (Arxiv2009_04379.ixE m) (instHMul.hMul (instHSub.hSub 1 m) (Arxiv2009_04379.ixK m)))           (instHMul.hMul (instHMul.hMul 2 m) (instHSub.hSub 1 m)))         m",
+      "Arxiv2009_04379.ix_line_diff": "∀ {m : Real},   Real.instLT.lt 0 m →     Real.instLT.lt m 1 →       ∀ (u : Real),         HasDerivAt (fun t => Arxiv2009_04379.ixK (Arxiv2009_04379.ixLine m u t)) (Arxiv2009_04379.ixDk m u) 0",
+      "Arxiv2009_04379.ix_cm_value": "Eq   (instHSub.hSub     (instHMul.hMul (2989 / 4)       (instHMul.hMul (instHMul.hMul 2 (Arxiv2009_04379.ixK Arxiv2009_04379.ixM))         (Arxiv2009_04379.ixK Arxiv2009_04379.ixS)))     (instHMul.hMul (1029 / 64) Arxiv2009_04379.ixSlope))   (instHMul.hMul 5390 Arxiv2009_04379.ixMixed)",
+      "Arxiv2009_04379.ix_start": "And (Eq (Arxiv2009_04379.ixC 0) (97 / 128))   (And (Eq (Arxiv2009_04379.ixBend 0) (1 / 128))     (And (Eq (Arxiv2009_04379.ixAxis 0) (1 / 2)) (Eq (Arxiv2009_04379.ixRadius 0) (1 / 8))))",
+      "Arxiv2009_04379.ix_tangent": "And   (Eq     (instHAdd.hAdd       (instHMul.hMul         (instHMul.hMul (instHMul.hMul Arxiv2009_04379.ixU₁ Arxiv2009_04379.ixM) (instHSub.hSub 1 Arxiv2009_04379.ixM))         (instHSub.hSub 1 (instHMul.hMul 2 Arxiv2009_04379.ixS)))       (instHMul.hMul         (instHMul.hMul (instHMul.hMul Arxiv2009_04379.ixU₂ Arxiv2009_04379.ixS) (instHSub.hSub 1 Arxiv2009_04379.ixS))         (instHSub.hSub 1 (instHMul.hMul 2 Arxiv2009_04379.ixM))))     (-505 / 4))   (Eq     (instHAdd.hAdd (instHMul.hMul Arxiv2009_04379.ixU₁ (instHSub.hSub 1 (instHMul.hMul 2 Arxiv2009_04379.ixM)))       (instHMul.hMul Arxiv2009_04379.ixU₂ (instHSub.hSub 1 (instHMul.hMul 2 Arxiv2009_04379.ixS))))     (-1600))",
+      "Arxiv2009_04379.ix_curve_diff": "And (HasDerivAt Arxiv2009_04379.ixAxis 120 0) (HasDerivAt Arxiv2009_04379.ixRadius (-50) 0)",
+      "Arxiv2009_04379.ix_det": "∀ {a r q : Real},   Real.instLT.lt 0 r →     Real.instLT.lt (instHMul.hMul 2 r) a →       Real.instLT.lt (abs q) (1 / 4) →         ∀ (y : Real),           Real.instLT.lt 0             (instHAdd.hAdd (instHSub.hSub a (instHMul.hMul r (Real.cos y)))               (instHMul.hMul q (instHSub.hSub (instHMul.hMul a (Real.cos y)) r)))",
+      "Arxiv2009_04379.ix_N_pos": "∀ {a r q : Real},   Real.instLT.lt 0 r →     Real.instLT.lt (instHMul.hMul 2 r) a →       Real.instLT.lt (abs q) (1 / 4) → ∀ (y t : Real), Real.instLT.lt 0 (Arxiv2009_04379.ixN a r q y t)",
+      "Arxiv2009_04379.ix_Z_pos": "∀ {a r q : Real},   Real.instLT.lt 0 r →     Real.instLT.lt (instHMul.hMul 2 r) a →       Real.instLT.lt (abs q) (1 / 4) → ∀ (x y : Real), Real.instLT.lt 0 (Arxiv2009_04379.ixZ a r q x y)",
+      "Arxiv2009_04379.ix_phase": "∀ (f : Real → Real),   Continuous f →     Function.Periodic f (instHMul.hMul 2 Real.pi) →       (∀ (t : Real), Eq (f (Real.instNeg.neg t)) (f t)) →         ∀ (d n : Real),           Or (Eq n 1) (Eq n 2) →             Eq               (intervalIntegral                 (fun t =>                   instHDiv.hDiv                     (instHAdd.hAdd (f (instHSub.hSub (instHMul.hMul n t) d))                       (f (instHSub.hSub (Real.instNeg.neg (instHMul.hMul n t)) d)))                     2)                 0 Real.pi Real.measureSpace.volume)               (intervalIntegral (fun t => f t) 0 Real.pi Real.measureSpace.volume)",
+      "Arxiv2009_04379.ix_change_angle": "∀ {a b : Real},   Real.instLE.le 0 b →     Real.instLT.lt b a →       Eq         (intervalIntegral           (fun t =>             instHDiv.hDiv 1               (instHAdd.hAdd (instHAdd.hAdd (instHPow.hPow a 2) (instHPow.hPow b 2))                   (instHMul.hMul (instHMul.hMul (instHMul.hMul 2 a) b) (Real.cos t))).sqrt)           0 Real.pi Real.measureSpace.volume)         (intervalIntegral           (fun t =>             instHDiv.hDiv 1               (instHSub.hSub (instHPow.hPow a 2)                   (instHMul.hMul (instHPow.hPow b 2) (instHPow.hPow (Real.sin t) 2))).sqrt)           0 Real.pi Real.measureSpace.volume)",
+      "Arxiv2009_04379.ix_landen": "∀ {V U B C n : Real},   Real.instLE.le 0 U →     Real.instLT.lt U V →       Eq (instHAdd.hAdd (instHPow.hPow B 2) (instHPow.hPow C 2)) (instHMul.hMul (instHMul.hMul 4 V) U) →         Or (Eq n 1) (Eq n 2) →           Eq             (intervalIntegral (fun t => Arxiv2009_04379.ixOsc V U B C (instHMul.hMul n t)) 0 Real.pi               Real.measureSpace.volume)             (intervalIntegral               (fun x =>                 instHDiv.hDiv 1                   (instHSub.hSub V (instHMul.hMul U (instHDiv.hDiv (instHAdd.hAdd 1 (Real.cos x)) 2))).sqrt)               0 Real.pi Real.measureSpace.volume)",
+      "Arxiv2009_04379.ix_matrix": "∀ (a b c d : Real),   Real.instLT.lt 0 (instHSub.hSub (instHMul.hMul a d) (instHMul.hMul b c)) →     Eq       (intervalIntegral         (fun t =>           instHDiv.hDiv             (instHAdd.hAdd               (instHDiv.hDiv 1                 (instHAdd.hAdd                     (instHPow.hPow (instHAdd.hAdd (instHMul.hMul a (Real.cos t)) (instHMul.hMul b (Real.sin t))) 2)                     (instHPow.hPow (instHAdd.hAdd (instHMul.hMul c (Real.cos t)) (instHMul.hMul d (Real.sin t)))                       2)).sqrt)               (instHDiv.hDiv 1                 (instHAdd.hAdd                     (instHPow.hPow                       (instHAdd.hAdd (instHMul.hMul a (Real.cos t)) (instHMul.hMul (Real.instNeg.neg b) (Real.sin t)))                       2)                     (instHPow.hPow                       (instHAdd.hAdd (instHMul.hMul (Real.instNeg.neg c) (Real.cos t)) (instHMul.hMul d (Real.sin t)))                       2)).sqrt))             2)         0 Real.pi Real.measureSpace.volume)       (intervalIntegral         (fun x =>           instHDiv.hDiv 1             (instHAdd.hAdd (instHSub.hSub (instHMul.hMul a d) (instHMul.hMul b c))                 (instHMul.hMul                   (instHDiv.hDiv                     (instHAdd.hAdd (instHPow.hPow (instHSub.hSub a d) 2) (instHPow.hPow (instHAdd.hAdd b c) 2)) 4)                   (instHDiv.hDiv (instHSub.hSub 1 (Real.cos x)) 2))).sqrt)         0 Real.pi Real.measureSpace.volume)",
+      "Arxiv2009_04379.ix_ellipse": "∀ {a r q : Real},   Real.instLT.lt 0 r →     Real.instLT.lt (instHMul.hMul 2 r) a →       Real.instLT.lt (abs q) (1 / 4) →         ∀ (y : Real),           Eq             (intervalIntegral (fun x => instHDiv.hDiv 1 (Arxiv2009_04379.ixZ a r q x y).sqrt) 0 Real.pi               Real.measureSpace.volume)             (instHDiv.hDiv               (intervalIntegral (fun t => Arxiv2009_04379.ixR a r q y t) 0 Real.pi Real.measureSpace.volume) 2)",
+      "Arxiv2009_04379.ix_circle": "∀ {a r q : Real},   Real.instLT.lt 0 r →     Real.instLT.lt (instHMul.hMul 2 r) a →       Real.instLT.lt (abs q) (1 / 4) →         ∀ (t : Real),           Eq (intervalIntegral (fun y => Arxiv2009_04379.ixR a r q y t) 0 Real.pi Real.measureSpace.volume)             (intervalIntegral (fun y => instHDiv.hDiv 1 (Arxiv2009_04379.ixDisc a r q t y).sqrt) 0 Real.pi               Real.measureSpace.volume)",
+      "Arxiv2009_04379.ix_swap": "∀ (f : Real → Real → Real),   Continuous (Function.uncurry f) →     Eq       (intervalIntegral (fun x => intervalIntegral (fun y => f x y) 0 Real.pi Real.measureSpace.volume) 0 Real.pi         Real.measureSpace.volume)       (intervalIntegral (fun y => intervalIntegral (fun x => f x y) 0 Real.pi Real.measureSpace.volume) 0 Real.pi         Real.measureSpace.volume)",
+      "Arxiv2009_04379.ix_rotate": "∀ {a r q : Real},   Real.instLT.lt 0 r →     Real.instLT.lt (instHMul.hMul 2 r) a →       Real.instLT.lt (abs q) (1 / 4) →         Eq (Arxiv2009_04379.ixPencil a r q)           (instHDiv.hDiv             (intervalIntegral               (fun t =>                 intervalIntegral (fun y => instHDiv.hDiv 1 (Arxiv2009_04379.ixDisc a r q t y).sqrt) 0 Real.pi                   Real.measureSpace.volume)               0 Real.pi Real.measureSpace.volume)             2)",
+      "Arxiv2009_04379.ix_product": "∀ {a r m s : Real},   Real.instLT.lt 0 r →     Real.instLT.lt (instHMul.hMul 2 r) a →       Real.instLT.lt 0 m →         Real.instLT.lt 0 s →           Real.instLT.lt (instHAdd.hAdd m s) 1 →             Eq (instHSub.hSub (instHAdd.hAdd m s) (instHMul.hMul (instHMul.hMul 2 m) s))                 (instHAdd.hAdd (instHSub.hSub 1 (instHPow.hPow a 2)) (instHDiv.hDiv (instHPow.hPow r 2) 2)) →               Eq                   (instHMul.hMul 2                     (instHMul.hMul (instHMul.hMul (instHMul.hMul m (instHSub.hSub 1 m)) s) (instHSub.hSub 1 s)).sqrt)                   (instHDiv.hDiv (instHPow.hPow r 2) 2) →                 Eq (Arxiv2009_04379.ixPencil a r 0)                   (instHMul.hMul (instHMul.hMul 2 (Arxiv2009_04379.ixK m)) (Arxiv2009_04379.ixK s))",
+      "Arxiv2009_04379.ix_interior": "And (Real.instLT.lt 0 Arxiv2009_04379.ixS) (Real.instLT.lt (instHAdd.hAdd Arxiv2009_04379.ixM Arxiv2009_04379.ixS) 1)",
+      "Arxiv2009_04379.ix_along": "(nhds 0).EventuallyEq (fun t => Arxiv2009_04379.ixPencil (Arxiv2009_04379.ixAxis t) (Arxiv2009_04379.ixRadius t) 0)   fun t =>   instHMul.hMul (instHMul.hMul 2 (Arxiv2009_04379.ixK (Arxiv2009_04379.ixL t)))     (Arxiv2009_04379.ixK (Arxiv2009_04379.ixH t))",
+      "Arxiv2009_04379.ix_at_zero": "Eq (Arxiv2009_04379.ixPencil (1 / 2) (1 / 8) 0)   (instHMul.hMul (instHMul.hMul 2 (Arxiv2009_04379.ixK Arxiv2009_04379.ixM)) (Arxiv2009_04379.ixK Arxiv2009_04379.ixS))",
+      "Arxiv2009_04379.ix_slope_eq": "HasDerivAt (fun t => Arxiv2009_04379.ixPencil (Arxiv2009_04379.ixAxis t) (Arxiv2009_04379.ixRadius t) 0)   Arxiv2009_04379.ixSlope 0",
+      "Arxiv2009_04379.ix_square_integral": "∀ (f : Prod Real Real → Real),   Continuous f →     Eq       (MeasureTheory.integral         (MeasureTheory.Measure.prod.measureSpace.volume.restrict           (Set.instSProd.sprod (Set.Ioc 0 Real.pi) (Set.Ioc 0 Real.pi)))         fun z => f z)       (intervalIntegral         (fun x => intervalIntegral (fun y => f { fst := x, snd := y }) 0 Real.pi Real.measureSpace.volume) 0 Real.pi         Real.measureSpace.volume)",
+      "Arxiv2009_04379.ix_local": "∀ {p : Arxiv2009_04379.ixPoint},   Real.instLT.lt 0 p.snd.snd.fst →     Real.instLT.lt (instHMul.hMul 2 p.snd.snd.fst) p.snd.fst →       Real.instLT.lt (abs p.snd.snd.snd) (1 / 4) →         ∀ (z : Prod Real Real), ContDiffAt Real 1 (Function.uncurry Arxiv2009_04379.ixIntegrand) { fst := p, snd := z }",
+      "Arxiv2009_04379.ix_direction": "∀ (k a r : Real),   Real.instLT.lt 0 r →     Real.instLT.lt (instHMul.hMul 2 r) a →       ∀ (l u v w x y : Real),         Eq           (ContinuousLinearMap.funLike.coe             (fderiv Real (fun p => Arxiv2009_04379.ixIntegrand p { fst := x, snd := y })               { fst := k, snd := { fst := a, snd := { fst := r, snd := 0 } } })             { fst := l, snd := { fst := u, snd := { fst := v, snd := w } } })           (instHDiv.hDiv             (instHSub.hSub (instHMul.hMul l (Arxiv2009_04379.ixZ a r 0 x y))               (instHMul.hMul k (Arxiv2009_04379.ixSpeed a r u v w x y)))             (instHPow.hPow (Arxiv2009_04379.ixZ a r 0 x y).sqrt 3))",
+      "Arxiv2009_04379.ix_differential": "∀ (k a r : Real),   Real.instLT.lt 0 r →     Real.instLT.lt (instHMul.hMul 2 r) a →       Exists fun D =>         And (HasFDerivAt Arxiv2009_04379.ixWeighted D { fst := k, snd := { fst := a, snd := { fst := r, snd := 0 } } })           (∀ (l u v w : Real),             Eq (ContinuousLinearMap.funLike.coe D { fst := l, snd := { fst := u, snd := { fst := v, snd := w } } })               (intervalIntegral                 (fun x =>                   intervalIntegral                     (fun y =>                       instHDiv.hDiv                         (instHSub.hSub (instHMul.hMul l (Arxiv2009_04379.ixZ a r 0 x y))                           (instHMul.hMul k (Arxiv2009_04379.ixSpeed a r u v w x y)))                         (instHPow.hPow (Arxiv2009_04379.ixZ a r 0 x y).sqrt 3))                     0 Real.pi Real.measureSpace.volume)                 0 Real.pi Real.measureSpace.volume))",
+      "Arxiv2009_04379.ix_even_deriv": "∀ {D : ContinuousLinearMap (RingHom.id Real) Arxiv2009_04379.ixPoint Real} {k : Real},   HasFDerivAt Arxiv2009_04379.ixWeighted D { fst := k, snd := { fst := 1 / 2, snd := { fst := 1 / 8, snd := 0 } } } →     Eq (ContinuousLinearMap.funLike.coe D { fst := 0, snd := { fst := 0, snd := { fst := 0, snd := 20 } } }) 0",
+      "Arxiv2009_04379.ix_numerator": "∀ (x y : Real),   Eq (Arxiv2009_04379.ixKernel (Arxiv2009_04379.ixArg x y))     (instHDiv.hDiv       (instHSub.hSub (instHMul.hMul (2989 / 4) (Arxiv2009_04379.ixZ (1 / 2) (1 / 8) 0 x y))         (instHMul.hMul (-1029 / 64) (Arxiv2009_04379.ixSpeed (1 / 2) (1 / 8) 120 (-50) 20 x y)))       (instHPow.hPow (Arxiv2009_04379.ixZ (1 / 2) (1 / 8) 0 x y).sqrt 3))",
+      "Arxiv2009_04379.ix_response": "Eq (Arxiv2009_04379.ixPeriod Arxiv2009_04379.ixKernel) (instHMul.hMul 5390 Arxiv2009_04379.ixMixed)",
+      "Arxiv2009_04379.ixA_pos": "∀ {m : Real}, Real.instLT.lt 0 m → Real.instLT.lt m 1 → ∀ (x : Real), Real.instLT.lt 0 (Arxiv2009_04379.ixA m x)",
+      "Arxiv2009_04379.ix_sine": "∀ {x : Real}, Set.instMembership.mem (Set.Ioc 0 (instHDiv.hDiv Real.pi 2)) x → Real.instLT.lt 0 (Real.sin x)",
+      "Arxiv2009_04379.ix_flux_pair": "∀ {m x y : Real},   Real.instLT.lt 0 m →     Real.instLT.lt m 1 →       Real.instLT.lt 0 (Real.sin x) →         Real.instLT.lt 0 (Real.sin y) →           Eq             (instHAdd.hAdd (Arxiv2009_04379.ixFlux m { fst := x, snd := y })               (Arxiv2009_04379.ixFlux (instHSub.hSub 1 m) { fst := y, snd := x }))             (instHSub.hSub               (instHSub.hSub                 (instHAdd.hAdd                   (instHMul.hMul (instHDiv.hDiv 1 (Arxiv2009_04379.ixA m x))                     (Arxiv2009_04379.ixA (instHSub.hSub 1 m) y))                   (instHMul.hMul (Arxiv2009_04379.ixA m x)                     (instHDiv.hDiv 1 (Arxiv2009_04379.ixA (instHSub.hSub 1 m) y))))                 (instHMul.hMul (instHDiv.hDiv 1 (Arxiv2009_04379.ixA m x))                   (instHDiv.hDiv 1 (Arxiv2009_04379.ixA (instHSub.hSub 1 m) y))))               (instHMul.hMul (instHDiv.hDiv Real.pi 2) (instHMul.hMul (Real.sin x) (Real.sin y))))",
+      "Arxiv2009_04379.ix_flux_integrable": "∀ {m : Real},   Real.instLT.lt 0 m →     Real.instLT.lt m 1 →       MeasureTheory.Integrable (Arxiv2009_04379.ixFlux m)         ((Real.measureSpace.volume.restrict (Set.Ioc 0 (instHDiv.hDiv Real.pi 2))).prod           (Real.measureSpace.volume.restrict (Set.Ioc 0 (instHDiv.hDiv Real.pi 2))))",
+      "Arxiv2009_04379.ix_flux_deriv": "∀ {m y : Real},   Real.instLT.lt 0 m →     Real.instLT.lt m 1 →       Real.instLT.lt 0 (Real.sin y) →         ∀ (x : Real),           HasDerivAt (fun t => instHMul.hMul (instHMul.hMul (Real.cos t) (Real.sin y)) (Arxiv2009_04379.ixAngle m t y))             (Arxiv2009_04379.ixFlux m { fst := x, snd := y }) x",
+      "Arxiv2009_04379.ix_flux_zero": "∀ {m : Real},   Real.instLT.lt 0 m →     Real.instLT.lt m 1 →       Eq         (MeasureTheory.integral           ((Real.measureSpace.volume.restrict (Set.Ioc 0 (instHDiv.hDiv Real.pi 2))).prod             (Real.measureSpace.volume.restrict (Set.Ioc 0 (instHDiv.hDiv Real.pi 2))))           fun p => Arxiv2009_04379.ixFlux m p)         0",
+      "Arxiv2009_04379.ix_legendre": "∀ (m : Real),   Real.instLT.lt 0 m →     Real.instLT.lt m 1 →       Eq         (instHSub.hSub           (instHAdd.hAdd (instHMul.hMul (Arxiv2009_04379.ixK m) (Arxiv2009_04379.ixE (instHSub.hSub 1 m)))             (instHMul.hMul (Arxiv2009_04379.ixE m) (Arxiv2009_04379.ixK (instHSub.hSub 1 m))))           (instHMul.hMul (Arxiv2009_04379.ixK m) (Arxiv2009_04379.ixK (instHSub.hSub 1 m))))         (instHDiv.hDiv Real.pi 2)",
+      "Arxiv2009_04379.ix_mixed_value": "Eq Arxiv2009_04379.ixMixed Real.pi",
+      "Arxiv2009_04379.ix_period_value": "Eq (Arxiv2009_04379.ixPeriod Arxiv2009_04379.ixKernel) (instHMul.hMul 5390 Real.pi)",
+      "Arxiv2009_04379.sun_series_IX1": "HasSum Arxiv2009_04379.term (instHDiv.hDiv 5390 Real.pi)"
+    },
+    "verify_axiom_queries_count": 138,
+    "trusted_definition_surface": [
+      "Arxiv2009_04379.T (SunSeriesIX1.Defs)",
+      "Arxiv2009_04379.ixA (SunSeriesIX1.Defs)",
+      "Arxiv2009_04379.ixAngle (SunSeriesIX1.Proof)",
+      "Arxiv2009_04379.ixArg (SunSeriesIX1.Defs)",
+      "Arxiv2009_04379.ixArg._proof_1 (SunSeriesIX1.Defs)",
+      "Arxiv2009_04379.ixArg._proof_2 (SunSeriesIX1.Defs)",
+      "Arxiv2009_04379.ixArg._proof_3 (SunSeriesIX1.Defs)",
+      "Arxiv2009_04379.ixArg._proof_4 (SunSeriesIX1.Defs)",
+      "Arxiv2009_04379.ixArg._proof_5 (SunSeriesIX1.Defs)",
+      "Arxiv2009_04379.ixAxis (SunSeriesIX1.Proof)",
+      "Arxiv2009_04379.ixB (SunSeriesIX1.Proof)",
+      "Arxiv2009_04379.ixBend (SunSeriesIX1.Proof)",
+      "Arxiv2009_04379.ixC (SunSeriesIX1.Proof)",
+      "Arxiv2009_04379.ixCoeff (SunSeriesIX1.Proof)",
+      "Arxiv2009_04379.ixCoeff._proof_1 (SunSeriesIX1.Proof)",
+      "Arxiv2009_04379.ixCoeff._proof_2 (SunSeriesIX1.Proof)",
+      "Arxiv2009_04379.ixCoeff._proof_3 (SunSeriesIX1.Proof)",
+      "Arxiv2009_04379.ixD (SunSeriesIX1.Proof)",
+      "Arxiv2009_04379.ixD._proof_1 (SunSeriesIX1.Proof)",
+      "Arxiv2009_04379.ixDisc (SunSeriesIX1.Defs)",
+      "Arxiv2009_04379.ixDk (SunSeriesIX1.Proof)",
+      "Arxiv2009_04379.ixE (SunSeriesIX1.Defs)",
+      "Arxiv2009_04379.ixFlux (SunSeriesIX1.Proof)",
+      "Arxiv2009_04379.ixG (SunSeriesIX1.Defs)",
+      "Arxiv2009_04379.ixH (SunSeriesIX1.Proof)",
+      "Arxiv2009_04379.ixIdent (SunSeriesIX1.Proof)",
+      "Arxiv2009_04379.ixIntegrand (SunSeriesIX1.Proof)",
+      "Arxiv2009_04379.ixJ (SunSeriesIX1.Defs)",
+      "Arxiv2009_04379.ixJ._proof_1 (SunSeriesIX1.Defs)",
+      "Arxiv2009_04379.ixK (SunSeriesIX1.Defs)",
+      "Arxiv2009_04379.ixKernel (SunSeriesIX1.Defs)",
+      "Arxiv2009_04379.ixKernel._proof_1 (SunSeriesIX1.Defs)",
+      "Arxiv2009_04379.ixL (SunSeriesIX1.Proof)",
+      "Arxiv2009_04379.ixLat (SunSeriesIX1.Proof)",
+      "Arxiv2009_04379.ixLegendreSol (SunSeriesIX1.Proof)",
+      "Arxiv2009_04379.ixLegendreSol._proof_1 (SunSeriesIX1.Proof)",
+      "Arxiv2009_04379.ixLine (SunSeriesIX1.Proof)",
+      "Arxiv2009_04379.ixLongitude (SunSeriesIX1.Proof)",
+      "Arxiv2009_04379.ixM (SunSeriesIX1.Defs)",
+      "Arxiv2009_04379.ixM._proof_1 (SunSeriesIX1.Defs)",
+      "Arxiv2009_04379.ixM._proof_2 (SunSeriesIX1.Defs)",
+      "Arxiv2009_04379.ixM._proof_3 (SunSeriesIX1.Defs)",
+      "Arxiv2009_04379.ixMap (SunSeriesIX1.Proof)",
+      "Arxiv2009_04379.ixMean (SunSeriesIX1.Defs)",
+      "Arxiv2009_04379.ixMeanFlux (SunSeriesIX1.Proof)",
+      "Arxiv2009_04379.ixMixed (SunSeriesIX1.Defs)",
+      "Arxiv2009_04379.ixMixed._proof_1 (SunSeriesIX1.Defs)",
+      "Arxiv2009_04379.ixMixed._proof_2 (SunSeriesIX1.Defs)",
+      "Arxiv2009_04379.ixN (SunSeriesIX1.Proof)",
+      "Arxiv2009_04379.ixOsc (SunSeriesIX1.Defs)",
+      "Arxiv2009_04379.ixPencil (SunSeriesIX1.Defs)",
+      "Arxiv2009_04379.ixPeriod (SunSeriesIX1.Defs)",
+      "Arxiv2009_04379.ixPoint (SunSeriesIX1.Proof)",
+      "Arxiv2009_04379.ixPoly (SunSeriesIX1.Proof)",
+      "Arxiv2009_04379.ixPos (SunSeriesIX1.Proof)",
+      "Arxiv2009_04379.ixPull (SunSeriesIX1.Defs)",
+      "Arxiv2009_04379.ixPull._proof_1 (SunSeriesIX1.Defs)",
+      "Arxiv2009_04379.ixR (SunSeriesIX1.Proof)",
+      "Arxiv2009_04379.ixRad (SunSeriesIX1.Proof)",
+      "Arxiv2009_04379.ixRadius (SunSeriesIX1.Proof)",
+      "Arxiv2009_04379.ixS (SunSeriesIX1.Proof)",
+      "Arxiv2009_04379.ixS._proof_1 (SunSeriesIX1.Proof)",
+      "Arxiv2009_04379.ixS._proof_2 (SunSeriesIX1.Proof)",
+      "Arxiv2009_04379.ixS._proof_3 (SunSeriesIX1.Proof)",
+      "Arxiv2009_04379.ixS._proof_4 (SunSeriesIX1.Proof)",
+      "Arxiv2009_04379.ixS._proof_5 (SunSeriesIX1.Proof)",
+      "Arxiv2009_04379.ixScale (SunSeriesIX1.Proof)",
+      "Arxiv2009_04379.ixSlope (SunSeriesIX1.Proof)",
+      "Arxiv2009_04379.ixSpeed (SunSeriesIX1.Proof)",
+      "Arxiv2009_04379.ixU₁ (SunSeriesIX1.Proof)",
+      "Arxiv2009_04379.ixU₁._proof_1 (SunSeriesIX1.Proof)",
+      "Arxiv2009_04379.ixU₁._proof_2 (SunSeriesIX1.Proof)",
+      "Arxiv2009_04379.ixU₂ (SunSeriesIX1.Proof)",
+      "Arxiv2009_04379.ixV (SunSeriesIX1.Proof)",
+      "Arxiv2009_04379.ixVel (SunSeriesIX1.Proof)",
+      "Arxiv2009_04379.ixWeighted (SunSeriesIX1.Proof)",
+      "Arxiv2009_04379.ixZ (SunSeriesIX1.Defs)",
+      "Arxiv2009_04379.term (SunSeriesIX1.Defs)",
+      "Arxiv2009_04379.term._proof_1 (SunSeriesIX1.Defs)",
+      "Arxiv2009_04379.term._proof_2 (SunSeriesIX1.Defs)",
+      "Arxiv2009_04379.term._proof_3 (SunSeriesIX1.Defs)",
+      "Arxiv2009_04379.tq (SunSeriesIX1.Prelims)"
+    ],
+    "custom_definition_count": 82,
+    "spec_comparator_checked": 35,
+    "spec_comparator_theorems_checked": 17,
+    "spec_comparator_definitions_checked": 18,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "Arxiv2009_04379.sun_series_IX1": "HasSum Arxiv2009_04379.term (5390 / Real.pi)",
+      "Arxiv2009_04379.ix_series_period": "HasSum Arxiv2009_04379.term (Arxiv2009_04379.ixPeriod Arxiv2009_04379.ixKernel / Real.pi ^ 2)",
+      "Arxiv2009_04379.ix_addition": "∀ {m s : ℝ}, 0 < m → 0 < s → m + s < 1 → Arxiv2009_04379.ixMean m s = 2 * Arxiv2009_04379.ixK m * Arxiv2009_04379.ixK s",
+      "Arxiv2009_04379.ix_rotate": "∀ {a r q : ℝ}, 0 < r → 2 * r < a → |q| < 1 / 4 → Arxiv2009_04379.ixPencil a r q = (∫ (t : ℝ) (y : ℝ) in 0..Real.pi, 1 / √(Arxiv2009_04379.ixDisc a r q t y)) / 2",
+      "Arxiv2009_04379.ix_response": "Arxiv2009_04379.ixPeriod Arxiv2009_04379.ixKernel = 5390 * Arxiv2009_04379.ixMixed",
+      "Arxiv2009_04379.ix_complement_K": "Arxiv2009_04379.ixK (1 - Arxiv2009_04379.ixM) = √15 * Arxiv2009_04379.ixK Arxiv2009_04379.ixM",
+      "Arxiv2009_04379.ix_complement_E": "Arxiv2009_04379.ixE (1 - Arxiv2009_04379.ixM) = √15 * Arxiv2009_04379.ixE Arxiv2009_04379.ixM - (√5 + 1) * Arxiv2009_04379.ixK Arxiv2009_04379.ixM",
+      "Arxiv2009_04379.ix_legendre": "∀ (m : ℝ), 0 < m → m < 1 → Arxiv2009_04379.ixK m * Arxiv2009_04379.ixE (1 - m) + Arxiv2009_04379.ixE m * Arxiv2009_04379.ixK (1 - m) - Arxiv2009_04379.ixK m * Arxiv2009_04379.ixK (1 - m) = Real.pi / 2",
+      "Arxiv2009_04379.T_eq_sum": "∀ (k : ℕ) (b c : ℤ), Arxiv2009_04379.T k b c = ∑ m ∈ Finset.range (k + 1), (b ^ m * if 2 ∣ k - m then c ^ (k - m - (k - m) / 2) * ↑((k - m).choose ((k - m) / 2)) else 0) * ↑(k.choose m)",
+      "Arxiv2009_04379.T_17_16_eq_sum_sq": "∀ (k : ℕ), Arxiv2009_04379.T k 17 16 = ∑ i ∈ Finset.range (k + 1), ↑(k.choose i) ^ 2 * 16 ^ i",
+      "Arxiv2009_04379.ix_cos_moment": "∀ (k : ℕ) (b r : ℤ), ∫ (x : ℝ) in 0..Real.pi, (↑b + 2 * ↑r * Real.cos x) ^ k = Real.pi * ↑(Arxiv2009_04379.T k b (r ^ 2))",
+      "Arxiv2009_04379.ix_dK": "∀ m < 1, HasDerivAt Arxiv2009_04379.ixK (Arxiv2009_04379.ixG m) m",
+      "Arxiv2009_04379.ix_dG": "∀ m < 1, HasDerivAt Arxiv2009_04379.ixG (Arxiv2009_04379.ixJ m) m",
+      "Arxiv2009_04379.ix_K_ode": "∀ {m : ℝ}, m < 1 → m * (1 - m) * Arxiv2009_04379.ixJ m + (1 - 2 * m) * Arxiv2009_04379.ixG m = Arxiv2009_04379.ixK m / 4",
+      "Arxiv2009_04379.ix_landen": "∀ {V U B C n : ℝ}, 0 ≤ U → U < V → B ^ 2 + C ^ 2 = 4 * V * U → n = 1 ∨ n = 2 → ∫ (t : ℝ) in 0..Real.pi, Arxiv2009_04379.ixOsc V U B C (n * t) = ∫ (x : ℝ) in 0..Real.pi, 1 / √(V - U * ((1 + Real.cos x) / 2))",
+      "Arxiv2009_04379.ix_product": "∀ {a r m s : ℝ}, 0 < r → 2 * r < a → 0 < m → 0 < s → m + s < 1 → m + s - 2 * m * s = 1 - a ^ 2 + r ^ 2 / 2 → 2 * √(m * (1 - m) * s * (1 - s)) = r ^ 2 / 2 → Arxiv2009_04379.ixPencil a r 0 = 2 * Arxiv2009_04379.ixK m * Arxiv2009_04379.ixK s",
+      "Arxiv2009_04379.ix_transport": "∀ {m n r b c : ℝ}, Arxiv2009_04379.ixPull m n r b c → m < 1 → n < 1 → Arxiv2009_04379.ixK n = r * Arxiv2009_04379.ixK m ∧ Arxiv2009_04379.ixE n = b * Arxiv2009_04379.ixE m - c * Arxiv2009_04379.ixK m"
+    },
+    "statement_sha256": {
+      "Arxiv2009_04379.sun_series_IX1": "a824cca815746e1449c958988028b16ca8f618078a06ab84bd62c932561b77e7",
+      "Arxiv2009_04379.ix_series_period": "50112e78083cde58a5c007fb6b019aaca6df456b47487e8acde2742471390643",
+      "Arxiv2009_04379.ix_addition": "d8f338cf26a93a8a3c4cd9217441c79ede6831385429d3568c6d9ec2222c4306",
+      "Arxiv2009_04379.ix_rotate": "8061a736e3a299d172025e0274031fd4fe7a54ef3d1448356222cd7763b2a924",
+      "Arxiv2009_04379.ix_response": "a5390ed0586a7b8bd0ddb94b56e58484a9278a104f6d5da310e0595b3b1309e0",
+      "Arxiv2009_04379.ix_complement_K": "bc7981b0db934d1aadd32d45e4d7a6760a991193492ef9b176f6973130814d5c",
+      "Arxiv2009_04379.ix_complement_E": "901367ef24cea3af86ac1778383202bf2639d12424b7a55065028b3e7e41b3ee",
+      "Arxiv2009_04379.ix_legendre": "a1a549f2e88aed3a701ee8fcd872a2b3102fae44727f180fdd2d456bcfe7a682",
+      "Arxiv2009_04379.T_eq_sum": "c2f7151e838cc8af04bad954702ab6de4e2c7c82d1a9bacef063e4ce495ab019",
+      "Arxiv2009_04379.T_17_16_eq_sum_sq": "721aca3d9e6c578718e5e321f4df7cb68773412d8b6e751e0d7a3d987b42384f",
+      "Arxiv2009_04379.ix_cos_moment": "5f284064cced90b7cff25f39fba2b321e3d13f48352da6a6e120ac95af271016",
+      "Arxiv2009_04379.ix_dK": "455fd8266e729093438d2e60a16d745d2bebaffedaa6e648cef06b8d2a9b3ff2",
+      "Arxiv2009_04379.ix_dG": "55dcd8f48464f91b2b171ef6089f060e47cbb1c159af5bf06cf1f87c2b3fa3bc",
+      "Arxiv2009_04379.ix_K_ode": "98d4d44f016f3e79abf831523d4122694abf585a06c044bf8c72067be925bb18",
+      "Arxiv2009_04379.ix_landen": "fb5e5834b323f99734528b96797bd5ad89af5eaefe7d08f6858027f82cf3bdb0",
+      "Arxiv2009_04379.ix_product": "b8494694e2df2c5aaae4c9bc11e50fcc0fcaf05bb215bf7da767f88d6582d7ce",
+      "Arxiv2009_04379.ix_transport": "8359756ffa8d776a6bbbaf7e8cc70dcf6d97259e71abbf315e719c88d8a8e74f"
+    },
+    "binders": {
+      "Arxiv2009_04379.sun_series_IX1": 0,
+      "Arxiv2009_04379.ix_series_period": 0,
+      "Arxiv2009_04379.ix_addition": 5,
+      "Arxiv2009_04379.ix_rotate": 6,
+      "Arxiv2009_04379.ix_response": 0,
+      "Arxiv2009_04379.ix_complement_K": 0,
+      "Arxiv2009_04379.ix_complement_E": 0,
+      "Arxiv2009_04379.ix_legendre": 3,
+      "Arxiv2009_04379.T_eq_sum": 3,
+      "Arxiv2009_04379.T_17_16_eq_sum_sq": 1,
+      "Arxiv2009_04379.ix_cos_moment": 3,
+      "Arxiv2009_04379.ix_dK": 2,
+      "Arxiv2009_04379.ix_dG": 2,
+      "Arxiv2009_04379.ix_K_ode": 2,
+      "Arxiv2009_04379.ix_landen": 9,
+      "Arxiv2009_04379.ix_product": 11,
+      "Arxiv2009_04379.ix_transport": 8
+    },
+    "witness_coverage": {
+      "Arxiv2009_04379.sun_series_IX1": "inapplicable",
+      "Arxiv2009_04379.ix_series_period": "inapplicable",
+      "Arxiv2009_04379.ix_addition": "required",
+      "Arxiv2009_04379.ix_rotate": "required",
+      "Arxiv2009_04379.ix_response": "inapplicable",
+      "Arxiv2009_04379.ix_complement_K": "inapplicable",
+      "Arxiv2009_04379.ix_complement_E": "inapplicable",
+      "Arxiv2009_04379.ix_legendre": "required",
+      "Arxiv2009_04379.T_eq_sum": "inapplicable",
+      "Arxiv2009_04379.T_17_16_eq_sum_sq": "inapplicable",
+      "Arxiv2009_04379.ix_cos_moment": "inapplicable",
+      "Arxiv2009_04379.ix_dK": "required",
+      "Arxiv2009_04379.ix_dG": "required",
+      "Arxiv2009_04379.ix_K_ode": "required",
+      "Arxiv2009_04379.ix_landen": "required",
+      "Arxiv2009_04379.ix_product": "required",
+      "Arxiv2009_04379.ix_transport": "required"
+    },
+    "nonvacuity": {
+      "Arxiv2009_04379.sun_series_IX1": "True",
+      "Arxiv2009_04379.ix_series_period": "True",
+      "Arxiv2009_04379.ix_addition": "∃ (m : ℝ) (s : ℝ) (_ : 0 < m) (_ : 0 < s) (_ : m + s < 1), True",
+      "Arxiv2009_04379.ix_rotate": "∃ (a : ℝ) (r : ℝ) (q : ℝ) (_ : 0 < r) (_ : 2 * r < a) (_ : |q| < 1 / 4), True",
+      "Arxiv2009_04379.ix_response": "True",
+      "Arxiv2009_04379.ix_complement_K": "True",
+      "Arxiv2009_04379.ix_complement_E": "True",
+      "Arxiv2009_04379.ix_legendre": "∃ (m : ℝ) (_ : 0 < m) (_ : m < 1), True",
+      "Arxiv2009_04379.T_eq_sum": "∃ (k : ℕ) (b : ℤ) (c : ℤ), True",
+      "Arxiv2009_04379.T_17_16_eq_sum_sq": "∃ (k : ℕ), True",
+      "Arxiv2009_04379.ix_cos_moment": "∃ (k : ℕ) (b : ℤ) (r : ℤ), True",
+      "Arxiv2009_04379.ix_dK": "∃ (m : ℝ) (_ : m < 1), True",
+      "Arxiv2009_04379.ix_dG": "∃ (m : ℝ) (_ : m < 1), True",
+      "Arxiv2009_04379.ix_K_ode": "∃ (m : ℝ) (_ : m < 1), True",
+      "Arxiv2009_04379.ix_landen": "∃ (V : ℝ) (U : ℝ) (B : ℝ) (C : ℝ) (n : ℝ) (_ : 0 ≤ U) (_ : U < V) (_ : B ^ 2 + C ^ 2 = 4 * V * U) (_ : n = 1 ∨ n = 2), True",
+      "Arxiv2009_04379.ix_product": "∃ (a : ℝ) (r : ℝ) (m : ℝ) (s : ℝ) (_ : 0 < r) (_ : 2 * r < a) (_ : 0 < m) (_ : 0 < s) (_ : m + s < 1) (_ : m + s - 2 * m * s = 1 - a ^ 2 + r ^ 2 / 2) (_ : 2 * √(m * (1 - m) * s * (1 - s)) = r ^ 2 / 2), True",
+      "Arxiv2009_04379.ix_transport": "∃ (m : ℝ) (n : ℝ) (r : ℝ) (b : ℝ) (c : ℝ) (_ : Arxiv2009_04379.ixPull m n r b c) (_ : m < 1) (_ : n < 1), True"
+    },
+    "witnesses": {
+      "Arxiv2009_04379.T_17_16_eq_sum_sq": [],
+      "Arxiv2009_04379.T_eq_sum": [],
+      "Arxiv2009_04379.ix_K_ode": [
+        "SunSeriesIX1.Sanity.sat_ix_deriv_ode"
+      ],
+      "Arxiv2009_04379.ix_addition": [
+        "SunSeriesIX1.Sanity.sat_ix_addition"
+      ],
+      "Arxiv2009_04379.ix_complement_E": [],
+      "Arxiv2009_04379.ix_complement_K": [],
+      "Arxiv2009_04379.ix_cos_moment": [],
+      "Arxiv2009_04379.ix_dG": [
+        "SunSeriesIX1.Sanity.sat_ix_deriv_ode"
+      ],
+      "Arxiv2009_04379.ix_dK": [
+        "SunSeriesIX1.Sanity.sat_ix_deriv_ode"
+      ],
+      "Arxiv2009_04379.ix_landen": [
+        "SunSeriesIX1.Sanity.sat_ix_landen"
+      ],
+      "Arxiv2009_04379.ix_legendre": [
+        "SunSeriesIX1.Sanity.sat_ix_legendre"
+      ],
+      "Arxiv2009_04379.ix_product": [
+        "SunSeriesIX1.Sanity.sat_ix_product"
+      ],
+      "Arxiv2009_04379.ix_response": [],
+      "Arxiv2009_04379.ix_rotate": [
+        "SunSeriesIX1.Sanity.sat_ix_rotate"
+      ],
+      "Arxiv2009_04379.ix_series_period": [],
+      "Arxiv2009_04379.ix_transport": [
+        "SunSeriesIX1.Sanity.sat_ix_transport"
+      ],
+      "Arxiv2009_04379.sun_series_IX1": []
+    },
+    "surface": [
+      "Arxiv2009_04379.term",
+      "Arxiv2009_04379.T",
+      "Arxiv2009_04379.ixKernel",
+      "Arxiv2009_04379.ixPeriod",
+      "Arxiv2009_04379.ixArg",
+      "Arxiv2009_04379.ixK",
+      "Arxiv2009_04379.ixMean",
+      "Arxiv2009_04379.ixDisc",
+      "Arxiv2009_04379.ixPencil",
+      "Arxiv2009_04379.ixZ",
+      "Arxiv2009_04379.ixMixed",
+      "Arxiv2009_04379.ixE",
+      "Arxiv2009_04379.ixM",
+      "Arxiv2009_04379.ixG",
+      "Arxiv2009_04379.ixA",
+      "Arxiv2009_04379.ixJ",
+      "Arxiv2009_04379.ixOsc",
+      "Arxiv2009_04379.ixPull"
+    ],
+    "domain_model_surface": [
+      "Arxiv2009_04379.term",
+      "Arxiv2009_04379.T",
+      "Arxiv2009_04379.ixKernel",
+      "Arxiv2009_04379.ixPeriod",
+      "Arxiv2009_04379.ixArg",
+      "Arxiv2009_04379.ixK",
+      "Arxiv2009_04379.ixMean",
+      "Arxiv2009_04379.ixDisc",
+      "Arxiv2009_04379.ixPencil",
+      "Arxiv2009_04379.ixZ",
+      "Arxiv2009_04379.ixMixed",
+      "Arxiv2009_04379.ixE",
+      "Arxiv2009_04379.ixM",
+      "Arxiv2009_04379.ixG",
+      "Arxiv2009_04379.ixA",
+      "Arxiv2009_04379.ixJ",
+      "Arxiv2009_04379.ixOsc",
+      "Arxiv2009_04379.ixPull"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "Arxiv2009_04379.T_eq_sum",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "Arxiv2009_04379.T_eq_sum",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "Arxiv2009_04379.ixA",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "Arxiv2009_04379.ixArg",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "Arxiv2009_04379.ixDisc",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "Arxiv2009_04379.ixE",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "Arxiv2009_04379.ixE",
+        "details": [
+          "Real.sqrt",
+          "intervalIntegral"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "Arxiv2009_04379.ixG",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "Arxiv2009_04379.ixG",
+        "details": [
+          "intervalIntegral"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "Arxiv2009_04379.ixJ",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "Arxiv2009_04379.ixJ",
+        "details": [
+          "intervalIntegral"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "Arxiv2009_04379.ixK",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "Arxiv2009_04379.ixK",
+        "details": [
+          "Real.sqrt",
+          "intervalIntegral"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "Arxiv2009_04379.ixKernel",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "Arxiv2009_04379.ixKernel",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "Arxiv2009_04379.ixM",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "Arxiv2009_04379.ixM",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "Arxiv2009_04379.ixMean",
+        "details": [
+          "Real.sqrt",
+          "intervalIntegral"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "Arxiv2009_04379.ixMixed",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "Arxiv2009_04379.ixMixed",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "Arxiv2009_04379.ixOsc",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "Arxiv2009_04379.ixOsc",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "Arxiv2009_04379.ixPencil",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "Arxiv2009_04379.ixPencil",
+        "details": [
+          "Real.sqrt",
+          "intervalIntegral"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "Arxiv2009_04379.ixPeriod",
+        "details": [
+          "intervalIntegral"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "Arxiv2009_04379.ixPull",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "Arxiv2009_04379.ixZ",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "Arxiv2009_04379.ix_K_ode",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "Arxiv2009_04379.ix_complement_E",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "Arxiv2009_04379.ix_complement_K",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "Arxiv2009_04379.ix_cos_moment",
+        "details": [
+          "intervalIntegral"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "Arxiv2009_04379.ix_landen",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "Arxiv2009_04379.ix_landen",
+        "details": [
+          "Real.sqrt",
+          "intervalIntegral"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "Arxiv2009_04379.ix_legendre",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "Arxiv2009_04379.ix_product",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "Arxiv2009_04379.ix_product",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "Arxiv2009_04379.ix_rotate",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "Arxiv2009_04379.ix_rotate",
+        "details": [
+          "Real.sqrt",
+          "intervalIntegral"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "Arxiv2009_04379.ix_series_period",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "Arxiv2009_04379.sun_series_IX1",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "Arxiv2009_04379.term",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Arxiv2009_04379.ixJ"
+        ],
+        "name": "SunSeriesIX1.Sanity.check_ixJ_zero_ne_neg_one",
+        "statement": "Arxiv2009_04379.ixJ 0 ≠ -1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Arxiv2009_04379.ixZ"
+        ],
+        "name": "SunSeriesIX1.Sanity.check_ixZ_ne",
+        "statement": "Arxiv2009_04379.ixZ 1 0 0 0 0 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "SunSeriesIX1.Sanity.sat_ix_addition",
+        "statement": "∃ (m : ℝ) (s : ℝ) (_ : 0 < m) (_ : 0 < s) (_ : m + s < 1), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Arxiv2009_04379.ixK"
+        ],
+        "name": "SunSeriesIX1.Sanity.check_ixK_zero_ne",
+        "statement": "Arxiv2009_04379.ixK 0 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv2009_04379.ixJ"
+        ],
+        "name": "SunSeriesIX1.Sanity.check_ixJ_zero_nonneg",
+        "statement": "0 ≤ Arxiv2009_04379.ixJ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv2009_04379.ixZ"
+        ],
+        "name": "SunSeriesIX1.Sanity.check_ixZ_origin",
+        "statement": "Arxiv2009_04379.ixZ 1 0 0 0 0 = 4"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "SunSeriesIX1.Sanity.sat_ix_cos_moment",
+        "statement": "∃ (_k : ℕ) (_b : ℤ) (_r : ℤ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv2009_04379.ixM"
+        ],
+        "name": "SunSeriesIX1.Sanity.check_ixM_pos",
+        "statement": "0 < Arxiv2009_04379.ixM"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "SunSeriesIX1.Sanity.sat_T_eq_sum",
+        "statement": "∃ (_k : ℕ) (_b : ℤ) (_c : ℤ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv2009_04379.ixArg"
+        ],
+        "name": "SunSeriesIX1.Sanity.check_ixArg_pi",
+        "statement": "Arxiv2009_04379.ixArg Real.pi Real.pi = 27 / 196"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "SunSeriesIX1.Sanity.sat_ix_landen",
+        "statement": "∃ (V : ℝ) (U : ℝ) (B : ℝ) (C : ℝ) (n : ℝ) (_ : 0 ≤ U) (_ : U < V) (_ : B ^ 2 + C ^ 2 = 4 * V * U) (_ : n = 1 ∨ n = 2), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "SunSeriesIX1.Sanity.sat_T_17_16_eq_sum_sq",
+        "statement": "∃ (_k : ℕ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Arxiv2009_04379.ixPencil"
+        ],
+        "name": "SunSeriesIX1.Sanity.check_ixPencil_unit_ne",
+        "statement": "Arxiv2009_04379.ixPencil 1 0 0 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Arxiv2009_04379.ixOsc"
+        ],
+        "name": "SunSeriesIX1.Sanity.check_ixOsc_ne",
+        "statement": "Arxiv2009_04379.ixOsc 1 0 0 0 0 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Arxiv2009_04379.ixE"
+        ],
+        "name": "SunSeriesIX1.Sanity.check_ixE_zero_ne",
+        "statement": "Arxiv2009_04379.ixE 0 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "SunSeriesIX1.Sanity.sat_ix_rotate",
+        "statement": "∃ (a : ℝ) (r : ℝ) (q : ℝ) (_ : 0 < r) (_ : 2 * r < a) (_ : |q| < 1 / 4), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv2009_04379.ixPencil"
+        ],
+        "name": "SunSeriesIX1.Sanity.check_ixPencil_unit",
+        "statement": "Arxiv2009_04379.ixPencil 1 0 0 = Real.pi ^ 2 / 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Arxiv2009_04379.ixMean"
+        ],
+        "name": "SunSeriesIX1.Sanity.check_ixMean_zero_ne",
+        "statement": "Arxiv2009_04379.ixMean 0 0 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv2009_04379.ixZ"
+        ],
+        "name": "SunSeriesIX1.Sanity.check_ixZ_product_point",
+        "statement": "Arxiv2009_04379.ixZ 1 (5 / 13) 0 0 0 = 32 / 13"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv2009_04379.ixKernel"
+        ],
+        "name": "SunSeriesIX1.Sanity.check_ixKernel_zero",
+        "statement": "Arxiv2009_04379.ixKernel 0 = 367"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Arxiv2009_04379.ixPeriod"
+        ],
+        "name": "SunSeriesIX1.Sanity.check_ixPeriod_const_one_ne",
+        "statement": "(Arxiv2009_04379.ixPeriod fun (x : ℝ) => 1) ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv2009_04379.ixA"
+        ],
+        "name": "SunSeriesIX1.Sanity.check_ixA_zero",
+        "statement": "∀ (x : ℝ), Arxiv2009_04379.ixA 0 x = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv2009_04379.ixE"
+        ],
+        "name": "SunSeriesIX1.Sanity.check_ixE_zero",
+        "statement": "Arxiv2009_04379.ixE 0 = Real.pi / 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv2009_04379.ixOsc"
+        ],
+        "name": "SunSeriesIX1.Sanity.check_ixOsc_unit",
+        "statement": "Arxiv2009_04379.ixOsc 1 0 0 0 0 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Arxiv2009_04379.ixPull"
+        ],
+        "name": "SunSeriesIX1.Sanity.check_ixPull_not_r_zero",
+        "statement": "¬Arxiv2009_04379.ixPull 0 0 0 1 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv2009_04379.ixPull"
+        ],
+        "name": "SunSeriesIX1.Sanity.sat_ix_transport",
+        "statement": "∃ (m : ℝ) (n : ℝ) (r : ℝ) (b : ℝ) (c : ℝ) (_ : Arxiv2009_04379.ixPull m n r b c) (_ : m < 1) (_ : n < 1), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Arxiv2009_04379.ixKernel"
+        ],
+        "name": "SunSeriesIX1.Sanity.check_ixKernel_ne_zero",
+        "statement": "Arxiv2009_04379.ixKernel 0 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv2009_04379.ixArg"
+        ],
+        "name": "SunSeriesIX1.Sanity.check_ixArg_zero",
+        "statement": "Arxiv2009_04379.ixArg 0 0 = 25 / 49"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv2009_04379.ixMixed"
+        ],
+        "name": "SunSeriesIX1.Sanity.check_ixMixed_pos",
+        "statement": "0 < Arxiv2009_04379.ixMixed"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Arxiv2009_04379.T"
+        ],
+        "name": "SunSeriesIX1.Sanity.check_T_zero_ne",
+        "statement": "Arxiv2009_04379.T 0 14 1 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv2009_04379.term"
+        ],
+        "name": "SunSeriesIX1.Sanity.check_term_zero",
+        "statement": "Arxiv2009_04379.term 0 = 367"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv2009_04379.ixPull"
+        ],
+        "name": "SunSeriesIX1.Sanity.check_ixPull_id",
+        "statement": "Arxiv2009_04379.ixPull 0 0 1 1 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv2009_04379.ixPeriod"
+        ],
+        "name": "SunSeriesIX1.Sanity.check_ixPeriod_const_one",
+        "statement": "(Arxiv2009_04379.ixPeriod fun (x : ℝ) => 1) = Real.pi ^ 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "SunSeriesIX1.Sanity.sat_ix_deriv_ode",
+        "statement": "∃ (m : ℝ) (_ : m < 1), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "SunSeriesIX1.Sanity.sat_ix_product",
+        "statement": "∃ (a : ℝ) (r : ℝ) (m : ℝ) (s : ℝ) (_ : 0 < r) (_ : 2 * r < a) (_ : 0 < m) (_ : 0 < s) (_ : m + s < 1) (_ : m + s - 2 * m * s = 1 - a ^ 2 + r ^ 2 / 2) (_ : 2 * √(m * (1 - m) * s * (1 - s)) = r ^ 2 / 2), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Arxiv2009_04379.ixMixed"
+        ],
+        "name": "SunSeriesIX1.Sanity.check_ixMixed_ne_zero",
+        "statement": "Arxiv2009_04379.ixMixed ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Arxiv2009_04379.term"
+        ],
+        "name": "SunSeriesIX1.Sanity.check_term_zero_ne",
+        "statement": "Arxiv2009_04379.term 0 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv2009_04379.ixA"
+        ],
+        "name": "SunSeriesIX1.Sanity.check_ixA_quarter_pi_half",
+        "statement": "Arxiv2009_04379.ixA (3 / 4) (Real.pi / 2) = 1 / 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv2009_04379.ixG"
+        ],
+        "name": "SunSeriesIX1.Sanity.check_ixG_zero_nonneg",
+        "statement": "0 ≤ Arxiv2009_04379.ixG 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv2009_04379.ixK"
+        ],
+        "name": "SunSeriesIX1.Sanity.check_ixK_zero",
+        "statement": "Arxiv2009_04379.ixK 0 = Real.pi / 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv2009_04379.ixDisc"
+        ],
+        "name": "SunSeriesIX1.Sanity.check_ixDisc_origin",
+        "statement": "Arxiv2009_04379.ixDisc 1 0 0 0 0 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv2009_04379.ixMean"
+        ],
+        "name": "SunSeriesIX1.Sanity.check_ixMean_zero",
+        "statement": "Arxiv2009_04379.ixMean 0 0 = Real.pi * (Real.pi / 2)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "SunSeriesIX1.Sanity.sat_ix_legendre",
+        "statement": "∃ (m : ℝ) (_ : 0 < m) (_ : m < 1), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv2009_04379.ixM"
+        ],
+        "name": "SunSeriesIX1.Sanity.check_ixM_bounds",
+        "statement": "0 < Arxiv2009_04379.ixM ∧ Arxiv2009_04379.ixM < 1 / 200"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Arxiv2009_04379.ixM"
+        ],
+        "name": "SunSeriesIX1.Sanity.check_ixM_ne_zero",
+        "statement": "Arxiv2009_04379.ixM ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv2009_04379.T"
+        ],
+        "name": "SunSeriesIX1.Sanity.check_T_zero",
+        "statement": "Arxiv2009_04379.T 0 14 1 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Arxiv2009_04379.ixA"
+        ],
+        "name": "SunSeriesIX1.Sanity.check_ixA_distinguishes",
+        "statement": "Arxiv2009_04379.ixA 0 (Real.pi / 2) ≠ Arxiv2009_04379.ixA (3 / 4) (Real.pi / 2)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Arxiv2009_04379.ixDisc"
+        ],
+        "name": "SunSeriesIX1.Sanity.check_ixDisc_ne",
+        "statement": "Arxiv2009_04379.ixDisc 1 0 0 0 0 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Arxiv2009_04379.ixArg"
+        ],
+        "name": "SunSeriesIX1.Sanity.check_ixArg_distinguishes",
+        "statement": "Arxiv2009_04379.ixArg 0 0 ≠ Arxiv2009_04379.ixArg Real.pi Real.pi"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv2009_04379.ixOsc"
+        ],
+        "name": "SunSeriesIX1.Sanity.check_ixOsc_landen_point",
+        "statement": "Arxiv2009_04379.ixOsc 2 1 2 2 0 = 1 / √5"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Arxiv2009_04379.ixG"
+        ],
+        "name": "SunSeriesIX1.Sanity.check_ixG_zero_ne_neg_one",
+        "statement": "Arxiv2009_04379.ixG 0 ≠ -1"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "SunSeriesIX1.Sanity.check_T_zero",
+        "SunSeriesIX1.Sanity.check_ixA_quarter_pi_half",
+        "SunSeriesIX1.Sanity.check_ixA_zero",
+        "SunSeriesIX1.Sanity.check_ixArg_pi",
+        "SunSeriesIX1.Sanity.check_ixArg_zero",
+        "SunSeriesIX1.Sanity.check_ixDisc_origin",
+        "SunSeriesIX1.Sanity.check_ixE_zero",
+        "SunSeriesIX1.Sanity.check_ixG_zero_nonneg",
+        "SunSeriesIX1.Sanity.check_ixJ_zero_nonneg",
+        "SunSeriesIX1.Sanity.check_ixK_zero",
+        "SunSeriesIX1.Sanity.check_ixKernel_zero",
+        "SunSeriesIX1.Sanity.check_ixM_bounds",
+        "SunSeriesIX1.Sanity.check_ixM_pos",
+        "SunSeriesIX1.Sanity.check_ixMean_zero",
+        "SunSeriesIX1.Sanity.check_ixMixed_pos",
+        "SunSeriesIX1.Sanity.check_ixOsc_landen_point",
+        "SunSeriesIX1.Sanity.check_ixOsc_unit",
+        "SunSeriesIX1.Sanity.check_ixPencil_unit",
+        "SunSeriesIX1.Sanity.check_ixPeriod_const_one",
+        "SunSeriesIX1.Sanity.check_ixPull_id",
+        "SunSeriesIX1.Sanity.check_ixZ_origin",
+        "SunSeriesIX1.Sanity.check_ixZ_product_point",
+        "SunSeriesIX1.Sanity.check_term_zero"
+      ],
+      "negative": [
+        "SunSeriesIX1.Sanity.check_T_zero_ne",
+        "SunSeriesIX1.Sanity.check_ixA_distinguishes",
+        "SunSeriesIX1.Sanity.check_ixArg_distinguishes",
+        "SunSeriesIX1.Sanity.check_ixDisc_ne",
+        "SunSeriesIX1.Sanity.check_ixE_zero_ne",
+        "SunSeriesIX1.Sanity.check_ixG_zero_ne_neg_one",
+        "SunSeriesIX1.Sanity.check_ixJ_zero_ne_neg_one",
+        "SunSeriesIX1.Sanity.check_ixK_zero_ne",
+        "SunSeriesIX1.Sanity.check_ixKernel_ne_zero",
+        "SunSeriesIX1.Sanity.check_ixM_ne_zero",
+        "SunSeriesIX1.Sanity.check_ixMean_zero_ne",
+        "SunSeriesIX1.Sanity.check_ixMixed_ne_zero",
+        "SunSeriesIX1.Sanity.check_ixOsc_ne",
+        "SunSeriesIX1.Sanity.check_ixPencil_unit_ne",
+        "SunSeriesIX1.Sanity.check_ixPeriod_const_one_ne",
+        "SunSeriesIX1.Sanity.check_ixPull_not_r_zero",
+        "SunSeriesIX1.Sanity.check_ixZ_ne",
+        "SunSeriesIX1.Sanity.check_term_zero_ne"
+      ]
+    }
+  }
+}

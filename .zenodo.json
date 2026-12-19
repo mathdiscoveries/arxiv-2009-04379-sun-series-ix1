@@ -1,0 +1,35 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "title": "Proof of Zhi-Wei Sun's Type-IX Series (IX1) for 1/pi: Lean 4 + Mathlib Formalization",
+  "description": "Unconditional Lean 4 + Mathlib formalization proving Zhi-Wei Sun's Conjecture 4.1 (IX1) (arXiv:2009.04379v4): Solution.lean and the SunSeriesIX1 implementation library prove all 17 compared theorems with zero sorry, zero native_decide, and standard axioms only (Challenge.lean carries 17 intentional Palomar Comparator specification sorry placeholders). Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/arxiv-2009-04379-sun-series-ix1",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "theorem proving",
+    "number theory",
+    "elliptic integrals",
+    "Ramanujan-type series"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/arxiv-2009-04379-sun-series-ix1",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2009.04379",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    }
+  ],
+  "notes": "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+}

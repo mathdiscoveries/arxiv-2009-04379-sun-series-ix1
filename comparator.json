@@ -1,0 +1,29 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Arxiv2009_04379.sun_series_IX1",
+    "Arxiv2009_04379.ix_series_period",
+    "Arxiv2009_04379.ix_addition",
+    "Arxiv2009_04379.ix_rotate",
+    "Arxiv2009_04379.ix_response",
+    "Arxiv2009_04379.ix_complement_K",
+    "Arxiv2009_04379.ix_complement_E",
+    "Arxiv2009_04379.ix_legendre",
+    "Arxiv2009_04379.T_eq_sum",
+    "Arxiv2009_04379.T_17_16_eq_sum_sq",
+    "Arxiv2009_04379.ix_cos_moment",
+    "Arxiv2009_04379.ix_dK",
+    "Arxiv2009_04379.ix_dG",
+    "Arxiv2009_04379.ix_K_ode",
+    "Arxiv2009_04379.ix_landen",
+    "Arxiv2009_04379.ix_product",
+    "Arxiv2009_04379.ix_transport"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
