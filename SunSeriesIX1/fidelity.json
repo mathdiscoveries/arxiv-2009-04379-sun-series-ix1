@@ -29,7 +29,7 @@
     },
     {
       "claim_id": "C03",
-      "informal_statement": "Bailey's elementary elliptic addition law holds for all real m > 0, s > 0 with m + s < 1: ixMean m s = 2 * ixK m * ixK s.",
+      "informal_statement": "The elliptic spherical-mean law (the elliptic specialization of Hobson's coupling formula, cf. Zhou, arXiv:1301.1735v4, Lemma 1.2) holds for all real m > 0, s > 0 with m + s < 1: ixMean m s = 2 * ixK m * ixK s.",
       "lean_theorem": "Arxiv2009_04379.ix_addition",
       "lean_statement_sha256": "d8f338cf26a93a8a3c4cd9217441c79ede6831385429d3568c6d9ec2222c4306",
       "is_main": true,

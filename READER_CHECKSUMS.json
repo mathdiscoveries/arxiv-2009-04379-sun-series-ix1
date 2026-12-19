@@ -363,16 +363,16 @@
     },
     {
       "path": "SunSeriesIX1/fidelity.json",
-      "source_sha256": "718abbce5e2b96425994d53231ab88dd723cbf0f9d4ae2bd69d787290f7cfebc",
+      "source_sha256": "8a83adc388848850b8f6c462d6e973427571bd8ea5b03df28bca991c76ea00c1",
       "source_lines": 642,
-      "reader_sha256": "23e7e5cb6bab5e0f63ab0a78dbab2f6bf1aa857754fa666771df5d6d2119f1ba",
+      "reader_sha256": "582e0d021edaf2ba48fc74d9abaf695ddd4372c0c29563ab70972c2ac528d69d",
       "reader_lines": 614,
       "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
     {
       "path": "SunSeriesIX1/receipt.json",
-      "source_sha256": "f43b91a10aa124a816ed4b51c61dcfc62765fc650209251c4228481c50edd9ed",
-      "source_lines": 3013,
+      "source_sha256": "d43e38eab7c5e03cb70c07fc23a8dd7f8f5eb32ea959698011a9ce3d30070f54",
+      "source_lines": 3015,
       "reader_sha256": "a03e9a53cfc6803661bb14953debf033adc64fb77a18555aaa3e79cabab2c3e7",
       "reader_lines": 2766,
       "summary": "standalone reader metadata export"
