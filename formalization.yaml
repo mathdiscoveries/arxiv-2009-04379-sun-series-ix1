@@ -169,11 +169,17 @@ automation:
       tool_setup: >-
         Human author Tyler B. Hughes oversaw problem selection, workflow
         operation, and release curation. AI systems constructed the Lean 4 +
-        Mathlib specification and proof library. Local mechanical checking ran
-        via lake build on Solution.lean, the SunSeriesIX1 library, and
-        SunSeriesIX1/Verify.lean (138 explicitly listed library theorem and
-        lemma axiom queries, distinct from independent Palomar Comparator
-        verification configured in .github/workflows/palomar-preflight.yml).
+        Mathlib specification and proof library. Local mechanical checking
+        recorded in SunSeriesIX1/receipt.json covers the SunSeriesIX1 library
+        (SunSeriesIX1.lean, Defs.lean, Prelims.lean, Proof.lean),
+        SunSeriesIX1/Sanity.lean, and SunSeriesIX1/Verify.lean (138 explicitly
+        listed library theorem and lemma axiom queries), plus local
+        specification comparison against Challenge.lean (17 theorems and 18
+        definitions checked, zero mismatches); the re-export wrapper
+        Solution.lean (which only runs public import SunSeriesIX1) is not
+        separately hashed or build-recorded in SunSeriesIX1/receipt.json.
+        Independent Palomar Comparator verification is configured in
+        .github/workflows/palomar-preflight.yml.
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
@@ -197,10 +203,14 @@ automation:
     (problem selection, workflow operation, and release curation); AI systems
     authored the Lean 4 + Mathlib formalization and performed the automated
     statement-fidelity assessment. Local mechanical kernel and specification
-    checks (lake build on Solution.lean, SunSeriesIX1, and SunSeriesIX1.Sanity,
-    plus SunSeriesIX1/Verify.lean) are recorded in SunSeriesIX1/receipt.json
-    (with subsequent comment-only edits recertified against the prior full
-    kernel build); the Palomar Comparator workflow is configured in
+    checks recorded in SunSeriesIX1/receipt.json cover the SunSeriesIX1 library
+    (SunSeriesIX1.lean, Defs.lean, Prelims.lean, Proof.lean),
+    SunSeriesIX1/Sanity.lean, and SunSeriesIX1/Verify.lean, together with local
+    specification comparison against Challenge.lean (17 theorems and 18
+    definitions checked, zero mismatches; subsequent comment-only Lean edits
+    keep the normalized Lean code hashes unchanged); the re-export wrapper
+    Solution.lean is not separately hashed or build-recorded in
+    SunSeriesIX1/receipt.json. The Palomar Comparator workflow is configured in
     .github/workflows/palomar-preflight.yml, and no completed Palomar workflow
     run receipt is bundled for the submitted head. Specific AI
     model identities and versions are unrecorded in the reader export snapshot.
@@ -230,14 +240,17 @@ review:
     hypothesis-satisfiability witnesses covering the 9 targets with substantive
     premises, plus 3 binder-inhabitation witnesses for T_eq_sum,
     T_17_16_eq_sum_sq, and ix_cos_moment),
-    and all 41 specification footgun signoffs. Local mechanical kernel checking
-    ran via lake build on Solution.lean, SunSeriesIX1, SunSeriesIX1.Sanity, and
-    SunSeriesIX1/Verify.lean (recorded in SunSeriesIX1/receipt.json, with
-    subsequent comment-only edits recertified against the prior full kernel
-    build; 138 explicit library axiom queries; zero sorry,
-    zero native_decide, standard axioms only in Solution.lean and the
-    implementation library; Challenge.lean intentionally holds 17 Palomar
-    Comparator specification sorry placeholders). Independent Palomar
+    and all 41 specification footgun signoffs. Local mechanical kernel and
+    specification checking recorded in SunSeriesIX1/receipt.json covers
+    SunSeriesIX1 (SunSeriesIX1.lean, Defs.lean, Prelims.lean, Proof.lean),
+    SunSeriesIX1/Sanity.lean, and SunSeriesIX1/Verify.lean against
+    Challenge.lean (138 explicit library axiom queries; 17 theorem and 18
+    definition comparison checks with zero mismatches; subsequent comment-only
+    Lean edits keep the normalized Lean code hashes unchanged; zero sorry, zero
+    native_decide, standard axioms only in the implementation library;
+    Challenge.lean intentionally holds 17 Palomar Comparator specification
+    sorry placeholders). The re-export wrapper Solution.lean is not separately
+    hashed or build-recorded in SunSeriesIX1/receipt.json. Independent Palomar
     Comparator replay is configured in .github/workflows/palomar-preflight.yml.
     No human mathematician has yet refereed the proof.
 
