@@ -355,9 +355,9 @@
     },
     {
       "path": "SunSeriesIX1/fidelity-packet-record.json",
-      "source_sha256": "5a11f3c0e05434214ce5ac237d27d5b65f6b02a18473f4b767d2f2fcc1031744",
+      "source_sha256": "3944ba6b39db21e652027f9c5c9e3b8665915a118d55edb926c5fe51d5bf578d",
       "source_lines": 378,
-      "reader_sha256": "506dd1207622e83f9dfb757571744b4f596a05a7f4ab24ceca93d399e111427a",
+      "reader_sha256": "b1ee34d347306ae795835d643c6e5433bd9c4872b10a8e11a7ed5859ba7e3100",
       "reader_lines": 373,
       "summary": "standalone reader metadata export"
     },
