@@ -384,14 +384,6 @@
       "reader_sha256": "4196f1d5a71b051b80fea35d084869c781e3547194beac4a8ed21750de6cb9a6",
       "reader_lines": 294,
       "summary": "standalone reader metadata export"
-    },
-    {
-      "path": "seat-receipts/sun-ix1-p2-r2-20261218T213908Z.json",
-      "source_sha256": "f0bacdca61b420888b99cbd170c3215dc6220c5afcbb3bf45f9a8e082168deda",
-      "source_lines": 36,
-      "reader_sha256": "c46421c22557944cbb43cbe54c2f3942c98666831c8273078528e5e0c05cabc8",
-      "reader_lines": 32,
-      "summary": "standalone reader metadata export; relative paths normalized"
     }
   ]
 }
