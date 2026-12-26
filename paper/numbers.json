@@ -1,0 +1,329 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "z_bounds_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "trinomial_direct_matches_recurrence",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t17_16_squared_binomial_identity",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "legendre_dictionary_t17_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "legendre_dictionary_t14_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "exact_z_pencil_identity",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "exact_weighted_directional_derivative_identity",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "m0_singular_modulus_15_eq",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "spherical_match_C",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "spherical_match_B_sq",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "tangent_velocity_C_prime",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "tangent_velocity_B_prime",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "degree_5_pullback_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "degree_3_pullback_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "conjugate_degree_3_pullback_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "degree_5_non_cancellation_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "degree_3_non_cancellation_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "pullback_composition_K",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "pullback_composition_E_coeff",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "pullback_composition_K_coeff",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ix_response_KE_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ix_response_KK_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "partial_sum_120_error_lt_1e32",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "laplace_asymptotic_accuracy",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "quad_q_evenness",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "quad_spherical_kk_slice",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "quad_singular_modulus_ladder",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "emitted_raw_reproduces_tex",
+      "ok": true
+    }
+  ],
+  "input_params": [
+    {
+      "key": "k_max",
+      "note": "input_param: maximum partial-sum index checked",
+      "raw": "120"
+    }
+  ],
+  "schema": "paper-numbers-v1",
+  "tables": {
+    "conv_table": "$0$ & $367.000000000000$ & $1.35 \\times 10^{3}$ & $-3.13$ & $\\text{---}$ \\\\\n$1$ & $1073.866071428571$ & $6.42 \\times 10^{2}$ & $-2.81$ & $0.6270$ \\\\\n$2$ & $1420.800022695622$ & $2.95 \\times 10^{2}$ & $-2.47$ & $0.7985$ \\\\\n$5$ & $1685.950139772355$ & $2.97 \\times 10^{1}$ & $-1.47$ & $0.9588$ \\\\\n$10$ & $1714.937509102435$ & $7.53 \\times 10^{-1}$ & $0.12$ & $0.9927$ \\\\\n$20$ & $1715.689652127401$ & $6.34 \\times 10^{-4}$ & $3.20$ & $0.9899$ \\\\\n$40$ & $1715.690286529990$ & $6.42 \\times 10^{-10}$ & $9.19$ & $0.9918$ \\\\\n$80$ & $1715.690286530632$ & $9.30 \\times 10^{-22}$ & $21.03$ & $0.9953$ \\\\\n$120$ & $1715.690286530632$ & $1.55 \\times 10^{-33}$ & $32.81$ & $0.9967$ \\\\",
+    "trinom_table": "$0$ & $1$ & $1$ & $1$ \\\\\n$1$ & $2$ & $14$ & $17$ \\\\\n$2$ & $6$ & $198$ & $321$ \\\\\n$3$ & $20$ & $2{,}828$ & $6{,}545$ \\\\\n$4$ & $70$ & $40{,}774$ & $140{,}545$ \\\\\n$5$ & $252$ & $593{,}124$ & $3{,}122{,}577$ \\\\"
+  },
+  "values": {
+    "asymp_tail_ratio_120": {
+      "auxiliary": false,
+      "key": "asymp_tail_ratio_120",
+      "note": "|S_120 - 5390/pi| / ((89375/8) * pi^(-3/2) * 120^(-1/2) * (25/49)^120)",
+      "ratio": null,
+      "raw": "0.9967472207847287855448972127232225923875758600441331601863002910071250",
+      "tex": "0.9967",
+      "word": null
+    },
+    "asymp_term_ratio_120": {
+      "auxiliary": false,
+      "key": "asymp_term_ratio_120",
+      "note": "term(120) / (10725 * pi^(-3/2) * 120^(-1/2) * (25/49)^120)",
+      "ratio": null,
+      "raw": "1.005228140175217202544050367978775832561513694289693496926384768316225",
+      "tex": "1.0052",
+      "word": null
+    },
+    "digits_per_term": {
+      "auxiliary": false,
+      "key": "digits_per_term",
+      "note": "-log10(25/49) asymptotic decimal digits per term",
+      "ratio": null,
+      "raw": "0.2922560713564760518519103066342584405035245555721478956281248296907232",
+      "tex": "0.292",
+      "word": null
+    },
+    "err_120_sci": {
+      "auxiliary": false,
+      "key": "err_120_sci",
+      "note": "|S_120 - 5390/pi| in scientific notation (full Decimal raw value)",
+      "ratio": null,
+      "raw": "1.551197536565616158623183031837838E-33",
+      "tex": "1.55 \\times 10^{-33}",
+      "word": null
+    },
+    "i_q05_val": {
+      "auxiliary": false,
+      "key": "i_q05_val",
+      "note": "I(1/2, 1/8, +-0.05) confirming q-evenness",
+      "ratio": null,
+      "raw": "6.82252725439151",
+      "tex": "6.822527",
+      "word": null
+    },
+    "i_slice_val": {
+      "auxiliary": false,
+      "key": "i_slice_val",
+      "note": "I(1/2, 1/8, 0) = 2 K(m_0) K(s_0)",
+      "ratio": null,
+      "raw": "6.8200124812342136",
+      "tex": "6.820012",
+      "word": null
+    },
+    "k_max": {
+      "auxiliary": false,
+      "key": "k_max",
+      "note": "input_param: maximum partial-sum index checked",
+      "ratio": null,
+      "raw": "120",
+      "tex": "120",
+      "word": "one hundred twenty"
+    },
+    "m0_dec": {
+      "auxiliary": false,
+      "key": "m0_dec",
+      "note": "m_0 numeric value (full 70-digit Decimal raw value)",
+      "ratio": null,
+      "raw": "0.0000831562753263143790190690523904318927325474386170242819305430538434",
+      "tex": "0.00008316",
+      "word": null
+    },
+    "m0_period_ratio": {
+      "auxiliary": false,
+      "key": "m0_period_ratio",
+      "note": "Quadrature K(1 - m_0) / K(m_0) matching sqrt(15)",
+      "ratio": null,
+      "raw": "3.872983346207558",
+      "tex": "3.872983",
+      "word": null
+    },
+    "num_checks": {
+      "auxiliary": false,
+      "key": "num_checks",
+      "note": "total hermetic assertions passed by compute.py",
+      "ratio": null,
+      "raw": "28",
+      "tex": "28",
+      "word": "twenty-eight"
+    },
+    "res3_dec": {
+      "auxiliary": false,
+      "key": "res3_dec",
+      "note": "Exact Q(sqrt(3),sqrt(5)) Sylvester resultant Res_t(P_3, D_3)",
+      "ratio": null,
+      "raw": "-6.515709943349262967990719720208802849607165174650839776795554667596280",
+      "tex": "-6.5157",
+      "word": null
+    },
+    "res5_sci": {
+      "auxiliary": false,
+      "key": "res5_sci",
+      "note": "Exact Q(sqrt(3),sqrt(5)) Sylvester resultant Res_t(P_5, D_5)",
+      "ratio": null,
+      "raw": "-0.00002212896684619614418355279016742987760596488332957451001673064431",
+      "tex": "-2.21 \\times 10^{-5}",
+      "word": null
+    },
+    "s0_dec": {
+      "auxiliary": false,
+      "key": "s0_dec",
+      "note": "s_0 numeric value (full 70-digit Decimal raw value)",
+      "ratio": null,
+      "raw": "0.7578553845867101302972768434612095924302098459806585490563460965640640",
+      "tex": "0.75785538",
+      "word": null
+    },
+    "s0_period_ratio": {
+      "auxiliary": false,
+      "key": "s0_period_ratio",
+      "note": "Quadrature K(1 - s_0) / K(s_0) matching sqrt(3/5)",
+      "ratio": null,
+      "raw": "0.7745966692414812",
+      "tex": "0.774597",
+      "word": null
+    },
+    "target_val_10": {
+      "auxiliary": false,
+      "key": "target_val_10",
+      "note": "5390 / pi to 10 decimal places (full 70-digit Decimal raw value)",
+      "ratio": null,
+      "raw": "1715.690286530631719588566969155704822731474981082120517500104694621591",
+      "tex": "1715.6902865306",
+      "word": null
+    },
+    "z_max_den": {
+      "auxiliary": false,
+      "key": "z_max_den",
+      "note": "",
+      "ratio": null,
+      "raw": "49",
+      "tex": "49",
+      "word": "forty-nine"
+    },
+    "z_max_num": {
+      "auxiliary": false,
+      "key": "z_max_num",
+      "note": "",
+      "ratio": null,
+      "raw": "25",
+      "tex": "25",
+      "word": "twenty-five"
+    },
+    "z_min_den": {
+      "auxiliary": false,
+      "key": "z_min_den",
+      "note": "",
+      "ratio": null,
+      "raw": "196",
+      "tex": "196",
+      "word": "one hundred ninety-six"
+    },
+    "z_min_num": {
+      "auxiliary": false,
+      "key": "z_min_num",
+      "note": "",
+      "ratio": null,
+      "raw": "27",
+      "tex": "27",
+      "word": "twenty-seven"
+    }
+  }
+}
