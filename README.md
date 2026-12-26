@@ -65,6 +65,9 @@ lake env lean SunSeriesIX1/Sanity.lean
 - **J. G. Wan (2014)**, *"Series for 1/π using Legendre's relation"*, *Integral Transforms Spec. Funct.* **25** (2014), 1–14 (`https://arxiv.org/abs/1302.5984`, `arXiv:1302.5984v1`) — Classical Legendre-relation evaluations of `1/π` series.
 - **S. Cooper, J. G. Wan, and W. Zudilin (2017)**, *"Holonomic alchemy and series for 1/π"*, *Springer Proc. Math. Stat.* **221** (2017), 179–205 (`https://arxiv.org/abs/1512.04608`, `arXiv:1512.04608v2`) — Holonomic methods for `1/π` series.
 - **M. van Hoeij, W.-L. Tsai, and D. Ye (2024)**, *"The modularity of Z.-W. Sun's conjectural formulas for 1/π"* (`https://arxiv.org/abs/2410.19289`, `arXiv:2410.19289v2`) — Modular parametrizations for related Sun conjectural `1/π` series.
+- **Zhi-Wei Sun**, *"On sums related to central binomial and trinomial coefficients"* (`https://arxiv.org/abs/1101.0600`, arXiv:1101.0600v25; Springer Proc. Math. Stat. (2014)) — Studies the generalized central trinomial coefficients T_n(b,c) that occur in (IX1) and proposes 62 series for 1/pi built from them. It predates Type IX and does not state (IX1). Abstract read.
+- **Zhi-Wei Sun**, *"New series for powers of pi and related congruences"* (`https://arxiv.org/abs/1911.05456`, Electron. Res. Arch. 28 (2020); arXiv:1911.05456v10) — Poses conjectural series for powers of pi with products of generalized central trinomial coefficients, one of them with T_k(14,1), the first trinomial factor of (IX1). It predates Type IX and does not state (IX1). Abstract read.
+- **Liuquan Wang and Yifan Yang**, *"Ramanujan-type 1/pi-series from bimodular forms"* (`https://arxiv.org/abs/2003.02572`, Ramanujan J. 59 (2022); arXiv:2003.02572) — Background method: proves 2-variable series for 1/pi from bimodular forms for the sequences of Zagier. The arXiv text contains neither (IX1) nor its constants; its method is not used here.
 
 ## Disclosure & License
 
