@@ -205,8 +205,10 @@ automation:
         (SunSeriesIX1.lean, Defs.lean, Prelims.lean, Proof.lean),
         SunSeriesIX1/Sanity.lean, and SunSeriesIX1/Verify.lean (138 explicitly
         listed library theorem and lemma axiom queries), plus local
-        specification comparison against Challenge.lean (17 theorems and 18
-        definitions checked, zero mismatches); the re-export wrapper
+        specification comparison against Challenge.lean (17 theorem checks and
+        34 definition checks, zero mismatches; the 34 are the 18 public
+        specification definitions and 16 proof entries that Lean generates
+        for them); the re-export wrapper
         Solution.lean (which only runs public import SunSeriesIX1) is not
         separately hashed or build-recorded in SunSeriesIX1/receipt.json.
         Independent Palomar Comparator verification is configured in
@@ -237,14 +239,16 @@ automation:
     checks recorded in SunSeriesIX1/receipt.json cover the SunSeriesIX1 library
     (SunSeriesIX1.lean, Defs.lean, Prelims.lean, Proof.lean),
     SunSeriesIX1/Sanity.lean, and SunSeriesIX1/Verify.lean, together with local
-    specification comparison against Challenge.lean (17 theorems and 18
-    definitions checked, zero mismatches; subsequent comment-only Lean edits
+    specification comparison against Challenge.lean (17 theorem checks and 34
+    definition checks, zero mismatches; the 34 are the 18 public specification
+    definitions and 16 proof entries that Lean generates for them; subsequent
+    comment-only Lean edits
     keep the normalized Lean code hashes unchanged); the re-export wrapper
     Solution.lean is not separately hashed or build-recorded in
     SunSeriesIX1/receipt.json. The Palomar Comparator workflow is configured in
     .github/workflows/palomar-preflight.yml, and no completed Palomar workflow
-    run receipt is bundled for the submitted head. The models fields above
-    identify the formalization and audit systems.
+    run receipt is bundled for the submitted head. The framework and
+    tool_setup fields above describe the formalization and audit roles.
     No human mathematician has yet refereed the proof.
 
 fidelity:
@@ -275,8 +279,10 @@ review:
     specification checking recorded in SunSeriesIX1/receipt.json covers
     SunSeriesIX1 (SunSeriesIX1.lean, Defs.lean, Prelims.lean, Proof.lean),
     SunSeriesIX1/Sanity.lean, and SunSeriesIX1/Verify.lean against
-    Challenge.lean (138 explicit library axiom queries; 17 theorem and 18
-    definition comparison checks with zero mismatches; subsequent comment-only
+    Challenge.lean (138 explicit library axiom queries; 17 theorem and 34
+    definition comparison checks with zero mismatches, the 34 being the 18
+    public definitions and 16 proof entries that Lean generates for them;
+    subsequent comment-only
     Lean edits keep the normalized Lean code hashes unchanged; zero sorry, zero
     native_decide, standard axioms only in the implementation library;
     Challenge.lean intentionally holds 17 Palomar Comparator specification

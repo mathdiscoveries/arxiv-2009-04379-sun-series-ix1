@@ -602,10 +602,10 @@
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "e4bf74cbc6f8a3e35fd3b35af1489ae025da51e5d95ce8ae0c29b94a84b006b5",
-      "source_lines": 323,
-      "reader_sha256": "4b564355bf0a75ffe57232ae1b693c5c8939c5ab7806ce9674950f2051744dd2",
-      "reader_lines": 324,
+      "source_sha256": "c51dd10d3a381409f8da4eeb1ca3f2953727dafdd645b357cb3fd21baa69b67f",
+      "source_lines": 329,
+      "reader_sha256": "3c7efc871de2354e6b92b0d904ac75ff689bfd739de13f52047a9c8ed04386d6",
+      "reader_lines": 330,
       "summary": "standalone reader metadata export"
     }
   ]
