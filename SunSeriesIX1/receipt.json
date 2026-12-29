@@ -1,7 +1,8 @@
 {
   "status": "PASS",
   "verify_file": "SunSeriesIX1/Verify.lean",
-  "print_axioms_statements": 138,
+  "declarations_verified": 138,
+  "axioms_stdout_sha256": "8ffc68a2874a4c78dc3f5a2e7d56f058f78312b4b4f23184d692bba9d4d0eec3",
   "kernel_bound": true,
   "spec_footguns": [
     {
@@ -634,551 +635,6 @@
     },
     "errors": []
   },
-  "target": "SunSeriesIX1",
-  "spec_file": "Challenge.lean",
-  "sanity_file": "SunSeriesIX1/Sanity.lean",
-  "source_files": 6,
-  "sources_sha256": "4f6f7713ca4f0a9082d7cb6ad6b06fd075f5e430eb9a988f00dcc052d3193c68",
-  "per_file_sha256": {
-    "SunSeriesIX1.lean": "f4f9110ebb7af29ceb874b35844f0cce0366dfdf0278accf66461a260d3aa4ac",
-    "SunSeriesIX1/Defs.lean": "1e9e5c846a598e73e3e5c91aaab15499538d99898580a8f284f6fecf8e31ff32",
-    "SunSeriesIX1/Prelims.lean": "573faaadaffe0a004617bed3a47c035e5f6a36125c9108d8148e37d7b25dba5d",
-    "SunSeriesIX1/Proof.lean": "2a70912a0566f5b3b2182d96651a4b6c36d19dbcc3966af66f56a50d34d36e08",
-    "SunSeriesIX1/Sanity.lean": "9c77034b022b659d9930550b37f6f6f98a3e202642fbb28c93999924dd3c8738",
-    "SunSeriesIX1/Verify.lean": "6e2a553bbcb3f7a21233c88e5fd90df33c3a4df3098fc5ac0e1d650077159c92"
-  },
-  "inputs_sha256": {
-    "SunSeriesIX1/Verify.lean": "6e2a553bbcb3f7a21233c88e5fd90df33c3a4df3098fc5ac0e1d650077159c92",
-    "SunSeriesIX1.lean": "f4f9110ebb7af29ceb874b35844f0cce0366dfdf0278accf66461a260d3aa4ac",
-    "SunSeriesIX1/Defs.lean": "1e9e5c846a598e73e3e5c91aaab15499538d99898580a8f284f6fecf8e31ff32",
-    "SunSeriesIX1/Prelims.lean": "573faaadaffe0a004617bed3a47c035e5f6a36125c9108d8148e37d7b25dba5d",
-    "SunSeriesIX1/Proof.lean": "2a70912a0566f5b3b2182d96651a4b6c36d19dbcc3966af66f56a50d34d36e08",
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "cb4e43276b76d3b9b7d871e92c4d9d2367269a8616ced122e3ce62e4cb1b8a3c"
-  },
-  "per_file_code_signatures": {
-    "SunSeriesIX1.lean": {
-      "code_sha256": "209deaa1d6a18beb7945ef0566f43eb2f7191aeb999ec6df7b30611a1f78005d",
-      "code_lines": 4,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "SunSeriesIX1/Defs.lean": {
-      "code_sha256": "fbe6dccbb5ed2b787e322ea225e1095f0611adadd45bf74132f5cb88007c64f0",
-      "code_lines": 56,
-      "doc_slots": [
-        [
-          8,
-          false,
-          "mod_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ],
-        [
-          14,
-          false,
-          "decl_doc"
-        ],
-        [
-          17,
-          false,
-          "decl_doc"
-        ],
-        [
-          19,
-          false,
-          "decl_doc"
-        ],
-        [
-          21,
-          false,
-          "decl_doc"
-        ],
-        [
-          23,
-          false,
-          "decl_doc"
-        ],
-        [
-          25,
-          false,
-          "decl_doc"
-        ],
-        [
-          27,
-          false,
-          "decl_doc"
-        ],
-        [
-          29,
-          false,
-          "decl_doc"
-        ],
-        [
-          32,
-          false,
-          "decl_doc"
-        ],
-        [
-          34,
-          false,
-          "decl_doc"
-        ],
-        [
-          36,
-          false,
-          "decl_doc"
-        ],
-        [
-          38,
-          false,
-          "decl_doc"
-        ],
-        [
-          42,
-          false,
-          "decl_doc"
-        ],
-        [
-          44,
-          false,
-          "decl_doc"
-        ],
-        [
-          47,
-          false,
-          "decl_doc"
-        ],
-        [
-          49,
-          false,
-          "decl_doc"
-        ],
-        [
-          52,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "SunSeriesIX1/Prelims.lean": {
-      "code_sha256": "5b9ef3486835a7f1ceac8a32c7766322ff4aa03d682dc502be0549150c740b95",
-      "code_lines": 384,
-      "doc_slots": [
-        [
-          15,
-          false,
-          "mod_doc"
-        ],
-        [
-          19,
-          false,
-          "decl_doc"
-        ],
-        [
-          21,
-          false,
-          "decl_doc"
-        ],
-        [
-          23,
-          false,
-          "mod_doc"
-        ],
-        [
-          23,
-          false,
-          "decl_doc"
-        ],
-        [
-          32,
-          false,
-          "decl_doc"
-        ],
-        [
-          46,
-          false,
-          "decl_doc"
-        ],
-        [
-          49,
-          false,
-          "decl_doc"
-        ],
-        [
-          53,
-          false,
-          "mod_doc"
-        ],
-        [
-          53,
-          false,
-          "decl_doc"
-        ],
-        [
-          64,
-          false,
-          "decl_doc"
-        ],
-        [
-          73,
-          false,
-          "decl_doc"
-        ],
-        [
-          76,
-          false,
-          "decl_doc"
-        ],
-        [
-          103,
-          false,
-          "decl_doc"
-        ],
-        [
-          108,
-          false,
-          "decl_doc"
-        ],
-        [
-          139,
-          false,
-          "decl_doc"
-        ],
-        [
-          151,
-          false,
-          "decl_doc"
-        ],
-        [
-          153,
-          false,
-          "decl_doc"
-        ],
-        [
-          156,
-          false,
-          "mod_doc"
-        ],
-        [
-          172,
-          false,
-          "mod_doc"
-        ],
-        [
-          172,
-          false,
-          "decl_doc"
-        ],
-        [
-          176,
-          false,
-          "decl_doc"
-        ],
-        [
-          191,
-          false,
-          "decl_doc"
-        ],
-        [
-          205,
-          false,
-          "decl_doc"
-        ],
-        [
-          213,
-          false,
-          "decl_doc"
-        ],
-        [
-          228,
-          false,
-          "decl_doc"
-        ],
-        [
-          247,
-          false,
-          "mod_doc"
-        ],
-        [
-          247,
-          false,
-          "decl_doc"
-        ],
-        [
-          248,
-          false,
-          "decl_doc"
-        ],
-        [
-          256,
-          false,
-          "decl_doc"
-        ],
-        [
-          266,
-          false,
-          "decl_doc"
-        ],
-        [
-          277,
-          false,
-          "decl_doc"
-        ],
-        [
-          307,
-          false,
-          "decl_doc"
-        ],
-        [
-          330,
-          false,
-          "mod_doc"
-        ],
-        [
-          330,
-          false,
-          "decl_doc"
-        ],
-        [
-          333,
-          false,
-          "decl_doc"
-        ],
-        [
-          338,
-          false,
-          "decl_doc"
-        ],
-        [
-          347,
-          false,
-          "decl_doc"
-        ],
-        [
-          356,
-          false,
-          "decl_doc"
-        ],
-        [
-          365,
-          false,
-          "decl_doc"
-        ],
-        [
-          373,
-          false,
-          "decl_doc"
-        ],
-        [
-          379,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "SunSeriesIX1/Proof.lean": {
-      "code_sha256": "5ae1f7f1cff1317c49b3b43fb8ece5d11d985600f4bb674aeaeea6e06dbcb13d",
-      "code_lines": 1535,
-      "doc_slots": [
-        [
-          29,
-          false,
-          "mod_doc"
-        ],
-        [
-          1530,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "SunSeriesIX1/Sanity.lean": {
-      "code_sha256": "3f8cdad7ae385f8966755921d4eae9c04ddb365926de771328b377a56fbc431e",
-      "code_lines": 280,
-      "doc_slots": [
-        [
-          12,
-          false,
-          "mod_doc"
-        ],
-        [
-          16,
-          false,
-          "mod_doc"
-        ],
-        [
-          225,
-          false,
-          "decl_doc"
-        ],
-        [
-          231,
-          false,
-          "decl_doc"
-        ],
-        [
-          243,
-          false,
-          "mod_doc"
-        ],
-        [
-          243,
-          false,
-          "decl_doc"
-        ],
-        [
-          245,
-          false,
-          "decl_doc"
-        ],
-        [
-          247,
-          false,
-          "decl_doc"
-        ],
-        [
-          249,
-          false,
-          "decl_doc"
-        ],
-        [
-          251,
-          false,
-          "decl_doc"
-        ],
-        [
-          254,
-          false,
-          "decl_doc"
-        ],
-        [
-          257,
-          false,
-          "decl_doc"
-        ],
-        [
-          260,
-          false,
-          "decl_doc"
-        ],
-        [
-          264,
-          false,
-          "decl_doc"
-        ],
-        [
-          275,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "SunSeriesIX1/Verify.lean": {
-      "code_sha256": "a6e4a32f07f286f0d7cbc2ccbd43f93b7b6263ca59985aefb7ffbd46be8b06ee",
-      "code_lines": 140,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    }
-  },
-  "config_sha256": {
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "cb4e43276b76d3b9b7d871e92c4d9d2367269a8616ced122e3ce62e4cb1b8a3c",
-    "lakefile.toml": "9cc7024029b711a981dafe8e09b62e5c65a2f45b9807208d1d8ed929a373cd81"
-  },
-  "allow_native_decide": false,
-  "audit": {
-    "ok": true
-  },
-  "sanity": {
-    "ok": true,
-    "file": "Sanity.lean",
-    "spec_file": "Challenge.lean",
-    "theorems": [
-      "SunSeriesIX1.Sanity.check_ixJ_zero_ne_neg_one",
-      "SunSeriesIX1.Sanity.check_ixZ_ne",
-      "SunSeriesIX1.Sanity.sat_ix_addition",
-      "SunSeriesIX1.Sanity.check_ixK_zero_ne",
-      "SunSeriesIX1.Sanity.check_ixJ_zero_nonneg",
-      "SunSeriesIX1.Sanity.check_ixZ_origin",
-      "SunSeriesIX1.Sanity.sat_ix_cos_moment",
-      "SunSeriesIX1.Sanity.check_ixM_pos",
-      "SunSeriesIX1.Sanity.sat_T_eq_sum",
-      "SunSeriesIX1.Sanity.check_ixArg_pi",
-      "SunSeriesIX1.Sanity.sat_ix_landen",
-      "SunSeriesIX1.Sanity.sat_T_17_16_eq_sum_sq",
-      "SunSeriesIX1.Sanity.check_ixPencil_unit_ne",
-      "SunSeriesIX1.Sanity.check_ixOsc_ne",
-      "SunSeriesIX1.Sanity.check_ixE_zero_ne",
-      "SunSeriesIX1.Sanity.sat_ix_rotate",
-      "SunSeriesIX1.Sanity.check_ixPencil_unit",
-      "SunSeriesIX1.Sanity.check_ixMean_zero_ne",
-      "SunSeriesIX1.Sanity.check_ixZ_product_point",
-      "SunSeriesIX1.Sanity.check_ixKernel_zero",
-      "SunSeriesIX1.Sanity.check_ixPeriod_const_one_ne",
-      "SunSeriesIX1.Sanity.check_ixA_zero",
-      "SunSeriesIX1.Sanity.check_ixE_zero",
-      "SunSeriesIX1.Sanity.check_ixOsc_unit",
-      "SunSeriesIX1.Sanity.check_ixPull_not_r_zero",
-      "SunSeriesIX1.Sanity.sat_ix_transport",
-      "SunSeriesIX1.Sanity.check_ixKernel_ne_zero",
-      "SunSeriesIX1.Sanity.check_ixArg_zero",
-      "SunSeriesIX1.Sanity.check_ixMixed_pos",
-      "SunSeriesIX1.Sanity.check_T_zero_ne",
-      "SunSeriesIX1.Sanity.check_term_zero",
-      "SunSeriesIX1.Sanity.check_ixPull_id",
-      "SunSeriesIX1.Sanity.check_ixPeriod_const_one",
-      "SunSeriesIX1.Sanity.sat_ix_deriv_ode",
-      "SunSeriesIX1.Sanity.sat_ix_product",
-      "SunSeriesIX1.Sanity.check_ixMixed_ne_zero",
-      "SunSeriesIX1.Sanity.check_term_zero_ne",
-      "SunSeriesIX1.Sanity.check_ixA_quarter_pi_half",
-      "SunSeriesIX1.Sanity.check_ixG_zero_nonneg",
-      "SunSeriesIX1.Sanity.check_ixK_zero",
-      "SunSeriesIX1.Sanity.check_ixDisc_origin",
-      "SunSeriesIX1.Sanity.check_ixMean_zero",
-      "SunSeriesIX1.Sanity.sat_ix_legendre",
-      "SunSeriesIX1.Sanity.check_ixM_bounds",
-      "SunSeriesIX1.Sanity.check_ixM_ne_zero",
-      "SunSeriesIX1.Sanity.check_T_zero",
-      "SunSeriesIX1.Sanity.check_ixA_distinguishes",
-      "SunSeriesIX1.Sanity.check_ixDisc_ne",
-      "SunSeriesIX1.Sanity.check_ixArg_distinguishes",
-      "SunSeriesIX1.Sanity.check_ixOsc_landen_point",
-      "SunSeriesIX1.Sanity.check_ixG_zero_ne_neg_one"
-    ],
-    "nonvacuous_witnesses": 7,
-    "positive_tests": 23,
-    "negative_tests": 18,
-    "errors": []
-  },
-  "declarations_verified": 138,
-  "axioms_stdout_sha256": "8ffc68a2874a4c78dc3f5a2e7d56f058f78312b4b4f23184d692bba9d4d0eec3",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -1407,9 +863,10 @@
       "Arxiv2009_04379.tq (SunSeriesIX1.Prelims)"
     ],
     "custom_definition_count": 82,
-    "spec_comparator_checked": 35,
+    "spec_comparator_checked": 51,
     "spec_comparator_theorems_checked": 17,
-    "spec_comparator_definitions_checked": 18,
+    "spec_comparator_definitions_checked": 34,
+    "spec_helpers_compared": [],
     "spec_mismatches": []
   },
   "kernel_fidelity": {
@@ -2762,5 +2219,548 @@
         "SunSeriesIX1.Sanity.check_term_zero_ne"
       ]
     }
+  },
+  "target": "SunSeriesIX1",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "SunSeriesIX1/Sanity.lean",
+  "source_files": 6,
+  "sources_sha256": "9b146537d5ad70e3f505eb447aee194873b5980c8fe54db32a7d1c4dbcbc37e4",
+  "per_file_sha256": {
+    "SunSeriesIX1.lean": "f4f9110ebb7af29ceb874b35844f0cce0366dfdf0278accf66461a260d3aa4ac",
+    "SunSeriesIX1/Defs.lean": "1e9e5c846a598e73e3e5c91aaab15499538d99898580a8f284f6fecf8e31ff32",
+    "SunSeriesIX1/Prelims.lean": "e32719e61bbc606c96779cd79e3c03e45d720a2211f5f82d5dae10d2c5104d30",
+    "SunSeriesIX1/Proof.lean": "2a70912a0566f5b3b2182d96651a4b6c36d19dbcc3966af66f56a50d34d36e08",
+    "SunSeriesIX1/Sanity.lean": "9c77034b022b659d9930550b37f6f6f98a3e202642fbb28c93999924dd3c8738",
+    "SunSeriesIX1/Verify.lean": "6e2a553bbcb3f7a21233c88e5fd90df33c3a4df3098fc5ac0e1d650077159c92"
+  },
+  "inputs_sha256": {
+    "SunSeriesIX1/Verify.lean": "6e2a553bbcb3f7a21233c88e5fd90df33c3a4df3098fc5ac0e1d650077159c92",
+    "SunSeriesIX1.lean": "f4f9110ebb7af29ceb874b35844f0cce0366dfdf0278accf66461a260d3aa4ac",
+    "SunSeriesIX1/Defs.lean": "1e9e5c846a598e73e3e5c91aaab15499538d99898580a8f284f6fecf8e31ff32",
+    "SunSeriesIX1/Prelims.lean": "e32719e61bbc606c96779cd79e3c03e45d720a2211f5f82d5dae10d2c5104d30",
+    "SunSeriesIX1/Proof.lean": "2a70912a0566f5b3b2182d96651a4b6c36d19dbcc3966af66f56a50d34d36e08",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "cb4e43276b76d3b9b7d871e92c4d9d2367269a8616ced122e3ce62e4cb1b8a3c"
+  },
+  "per_file_code_signatures": {
+    "SunSeriesIX1.lean": {
+      "code_sha256": "209deaa1d6a18beb7945ef0566f43eb2f7191aeb999ec6df7b30611a1f78005d",
+      "code_lines": 4,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SunSeriesIX1/Defs.lean": {
+      "code_sha256": "fbe6dccbb5ed2b787e322ea225e1095f0611adadd45bf74132f5cb88007c64f0",
+      "code_lines": 56,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SunSeriesIX1/Prelims.lean": {
+      "code_sha256": "5b9ef3486835a7f1ceac8a32c7766322ff4aa03d682dc502be0549150c740b95",
+      "code_lines": 384,
+      "doc_slots": [
+        [
+          15,
+          false,
+          "mod_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "mod_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "mod_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ],
+        [
+          76,
+          false,
+          "decl_doc"
+        ],
+        [
+          103,
+          false,
+          "decl_doc"
+        ],
+        [
+          108,
+          false,
+          "decl_doc"
+        ],
+        [
+          139,
+          false,
+          "decl_doc"
+        ],
+        [
+          151,
+          false,
+          "decl_doc"
+        ],
+        [
+          153,
+          false,
+          "decl_doc"
+        ],
+        [
+          156,
+          false,
+          "mod_doc"
+        ],
+        [
+          172,
+          false,
+          "mod_doc"
+        ],
+        [
+          172,
+          false,
+          "decl_doc"
+        ],
+        [
+          176,
+          false,
+          "decl_doc"
+        ],
+        [
+          191,
+          false,
+          "decl_doc"
+        ],
+        [
+          205,
+          false,
+          "decl_doc"
+        ],
+        [
+          213,
+          false,
+          "decl_doc"
+        ],
+        [
+          228,
+          false,
+          "decl_doc"
+        ],
+        [
+          247,
+          false,
+          "mod_doc"
+        ],
+        [
+          247,
+          false,
+          "decl_doc"
+        ],
+        [
+          248,
+          false,
+          "decl_doc"
+        ],
+        [
+          256,
+          false,
+          "decl_doc"
+        ],
+        [
+          266,
+          false,
+          "decl_doc"
+        ],
+        [
+          277,
+          false,
+          "decl_doc"
+        ],
+        [
+          307,
+          false,
+          "decl_doc"
+        ],
+        [
+          330,
+          false,
+          "mod_doc"
+        ],
+        [
+          330,
+          false,
+          "decl_doc"
+        ],
+        [
+          333,
+          false,
+          "decl_doc"
+        ],
+        [
+          338,
+          false,
+          "decl_doc"
+        ],
+        [
+          347,
+          false,
+          "decl_doc"
+        ],
+        [
+          356,
+          false,
+          "decl_doc"
+        ],
+        [
+          365,
+          false,
+          "decl_doc"
+        ],
+        [
+          373,
+          false,
+          "decl_doc"
+        ],
+        [
+          379,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SunSeriesIX1/Proof.lean": {
+      "code_sha256": "5ae1f7f1cff1317c49b3b43fb8ece5d11d985600f4bb674aeaeea6e06dbcb13d",
+      "code_lines": 1535,
+      "doc_slots": [
+        [
+          29,
+          false,
+          "mod_doc"
+        ],
+        [
+          1530,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SunSeriesIX1/Sanity.lean": {
+      "code_sha256": "3f8cdad7ae385f8966755921d4eae9c04ddb365926de771328b377a56fbc431e",
+      "code_lines": 280,
+      "doc_slots": [
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          16,
+          false,
+          "mod_doc"
+        ],
+        [
+          225,
+          false,
+          "decl_doc"
+        ],
+        [
+          231,
+          false,
+          "decl_doc"
+        ],
+        [
+          243,
+          false,
+          "mod_doc"
+        ],
+        [
+          243,
+          false,
+          "decl_doc"
+        ],
+        [
+          245,
+          false,
+          "decl_doc"
+        ],
+        [
+          247,
+          false,
+          "decl_doc"
+        ],
+        [
+          249,
+          false,
+          "decl_doc"
+        ],
+        [
+          251,
+          false,
+          "decl_doc"
+        ],
+        [
+          254,
+          false,
+          "decl_doc"
+        ],
+        [
+          257,
+          false,
+          "decl_doc"
+        ],
+        [
+          260,
+          false,
+          "decl_doc"
+        ],
+        [
+          264,
+          false,
+          "decl_doc"
+        ],
+        [
+          275,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SunSeriesIX1/Verify.lean": {
+      "code_sha256": "a6e4a32f07f286f0d7cbc2ccbd43f93b7b6263ca59985aefb7ffbd46be8b06ee",
+      "code_lines": 140,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "cb4e43276b76d3b9b7d871e92c4d9d2367269a8616ced122e3ce62e4cb1b8a3c",
+    "lakefile.toml": "9cc7024029b711a981dafe8e09b62e5c65a2f45b9807208d1d8ed929a373cd81"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "SunSeriesIX1.Sanity.check_ixJ_zero_ne_neg_one",
+      "SunSeriesIX1.Sanity.check_ixZ_ne",
+      "SunSeriesIX1.Sanity.sat_ix_addition",
+      "SunSeriesIX1.Sanity.check_ixK_zero_ne",
+      "SunSeriesIX1.Sanity.check_ixJ_zero_nonneg",
+      "SunSeriesIX1.Sanity.check_ixZ_origin",
+      "SunSeriesIX1.Sanity.sat_ix_cos_moment",
+      "SunSeriesIX1.Sanity.check_ixM_pos",
+      "SunSeriesIX1.Sanity.sat_T_eq_sum",
+      "SunSeriesIX1.Sanity.check_ixArg_pi",
+      "SunSeriesIX1.Sanity.sat_ix_landen",
+      "SunSeriesIX1.Sanity.sat_T_17_16_eq_sum_sq",
+      "SunSeriesIX1.Sanity.check_ixPencil_unit_ne",
+      "SunSeriesIX1.Sanity.check_ixOsc_ne",
+      "SunSeriesIX1.Sanity.check_ixE_zero_ne",
+      "SunSeriesIX1.Sanity.sat_ix_rotate",
+      "SunSeriesIX1.Sanity.check_ixPencil_unit",
+      "SunSeriesIX1.Sanity.check_ixMean_zero_ne",
+      "SunSeriesIX1.Sanity.check_ixZ_product_point",
+      "SunSeriesIX1.Sanity.check_ixKernel_zero",
+      "SunSeriesIX1.Sanity.check_ixPeriod_const_one_ne",
+      "SunSeriesIX1.Sanity.check_ixA_zero",
+      "SunSeriesIX1.Sanity.check_ixE_zero",
+      "SunSeriesIX1.Sanity.check_ixOsc_unit",
+      "SunSeriesIX1.Sanity.check_ixPull_not_r_zero",
+      "SunSeriesIX1.Sanity.sat_ix_transport",
+      "SunSeriesIX1.Sanity.check_ixKernel_ne_zero",
+      "SunSeriesIX1.Sanity.check_ixArg_zero",
+      "SunSeriesIX1.Sanity.check_ixMixed_pos",
+      "SunSeriesIX1.Sanity.check_T_zero_ne",
+      "SunSeriesIX1.Sanity.check_term_zero",
+      "SunSeriesIX1.Sanity.check_ixPull_id",
+      "SunSeriesIX1.Sanity.check_ixPeriod_const_one",
+      "SunSeriesIX1.Sanity.sat_ix_deriv_ode",
+      "SunSeriesIX1.Sanity.sat_ix_product",
+      "SunSeriesIX1.Sanity.check_ixMixed_ne_zero",
+      "SunSeriesIX1.Sanity.check_term_zero_ne",
+      "SunSeriesIX1.Sanity.check_ixA_quarter_pi_half",
+      "SunSeriesIX1.Sanity.check_ixG_zero_nonneg",
+      "SunSeriesIX1.Sanity.check_ixK_zero",
+      "SunSeriesIX1.Sanity.check_ixDisc_origin",
+      "SunSeriesIX1.Sanity.check_ixMean_zero",
+      "SunSeriesIX1.Sanity.sat_ix_legendre",
+      "SunSeriesIX1.Sanity.check_ixM_bounds",
+      "SunSeriesIX1.Sanity.check_ixM_ne_zero",
+      "SunSeriesIX1.Sanity.check_T_zero",
+      "SunSeriesIX1.Sanity.check_ixA_distinguishes",
+      "SunSeriesIX1.Sanity.check_ixDisc_ne",
+      "SunSeriesIX1.Sanity.check_ixArg_distinguishes",
+      "SunSeriesIX1.Sanity.check_ixOsc_landen_point",
+      "SunSeriesIX1.Sanity.check_ixG_zero_ne_neg_one"
+    ],
+    "nonvacuous_witnesses": 7,
+    "positive_tests": 23,
+    "negative_tests": 18,
+    "errors": []
   }
 }

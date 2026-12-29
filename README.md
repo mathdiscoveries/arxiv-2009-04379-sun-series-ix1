@@ -37,13 +37,13 @@ work and are not addressed here.
 ### Supporting Structural Theorems (`9` of `17`)
 9. `Arxiv2009_04379.T_eq_sum` — Explicit binomial-sum expansion of `T_k(b, c)`.
 10. `Arxiv2009_04379.T_17_16_eq_sum_sq` — Squared-binomial identity `T_k(17, 16) = ∑_{i=0}^k C(k,i)^2 16^i`.
-11. `Arxiv2009_04379.ix_cos_moment` — Cosine-moment identity `∫_0^π (b + 2r cos x)^k dx = π * T_k(b, r^2)`.
+11. `Arxiv2009_04379.ix_cos_moment` — Cosine-moment identity `∫_0^π (b + 2r cos x)^k dx = π * T_k(b, r^2)` (natural `k`, integers `b, r`).
 12. `Arxiv2009_04379.ix_dK` — First derivative `HasDerivAt ixK (ixG m) m` (`m < 1`).
 13. `Arxiv2009_04379.ix_dG` — Second derivative `HasDerivAt ixG (ixJ m) m` (`m < 1`).
 14. `Arxiv2009_04379.ix_K_ode` — Legendre ODE `m(1-m) K''(m) + (1-2m) K'(m) = K(m)/4` (`m < 1`).
 15. `Arxiv2009_04379.ix_landen` — Unified Landen / phase-shift integral transformation.
-16. `Arxiv2009_04379.ix_product` — `K · K` factorization of `ixPencil a r 0` on the `q = 0` slice.
-17. `Arxiv2009_04379.ix_transport` — General differential transport lifting any `ixPull m n r b c` witness (accepting arbitrary real functions satisfying the endpoint and derivative conditions, with no rationality requirement in `ixPull`) to exact `ixK` and `ixE` relations; the concrete degree-3 and degree-5 rational-map construction (`ix_maps`) and its transport instances (`ix_cubic`, `ix_quintic`) are in `SunSeriesIX1/Proof.lean`.
+16. `Arxiv2009_04379.ix_product` — `K · K` factorization `ixPencil a r 0 = 2 * ixK m * ixK s` of the `q = 0` slice (`0 < r`, `2r < a`, `0 < m`, `0 < s`, `m + s < 1`, `m + s - 2ms = 1 - a^2 + r^2/2`, `2√(m(1-m)s(1-s)) = r^2/2`).
+17. `Arxiv2009_04379.ix_transport` — General differential transport lifting any `ixPull m n r b c` witness with `m < 1` and `n < 1` (accepting arbitrary real functions satisfying the endpoint and derivative conditions, with no rationality requirement in `ixPull`) to exact `ixK` and `ixE` relations; the concrete degree-3 and degree-5 rational-map construction (`ix_maps`) and its transport instances (`ix_cubic`, `ix_quintic`) are in `SunSeriesIX1/Proof.lean`.
 
 ## Build & Verify
 

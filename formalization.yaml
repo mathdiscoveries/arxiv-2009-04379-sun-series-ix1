@@ -78,12 +78,14 @@ sources:
     id: "https://arxiv.org/abs/1301.1735"
     type: paper
     location: "arXiv:1301.1735v4 (2013), Lemma 1.2, Eqs. (11)-(12), Remark (1)"
-    relationship: background
+    relationship: independently-proves
     author_endorsement: not-contacted
     note: >-
-      Open-access preprint read directly. Establishes the spherical-mean
-      elliptic addition identity as the elliptic specialization of Hobson's
-      coupling formula, tracing the addition expansion to Hobson, Section 226.
+      Open-access preprint read directly. For real m > 0 and s > 0 with
+      m + s < 1, ix_addition reproves the elliptic case of Zhou's Lemma 1.2,
+      Eqs. (11)–(12), using the Legendre ODE and a Wronskian argument.
+      The proof of ix_product uses ix_addition. Zhou traces the addition
+      expansion to Hobson, Section 226.
   - title: "Lost in translation"
     authors:
       - "Wadim Zudilin"
@@ -241,8 +243,8 @@ automation:
     Solution.lean is not separately hashed or build-recorded in
     SunSeriesIX1/receipt.json. The Palomar Comparator workflow is configured in
     .github/workflows/palomar-preflight.yml, and no completed Palomar workflow
-    run receipt is bundled for the submitted head. Specific AI
-    model identities and versions are unrecorded in the reader export snapshot.
+    run receipt is bundled for the submitted head. The models fields above
+    identify the formalization and audit systems.
     No human mathematician has yet refereed the proof.
 
 fidelity:
@@ -307,7 +309,7 @@ alignment:
     - name: "T_17_16_eq_sum_sq"
       informal: "Squared-binomial identity T_k(17, 16) = sum_{i=0}^k C(k, i)^2 * 16^i."
     - name: "ix_cos_moment"
-      informal: "Cosine-moment identity int_0^pi (b + 2r cos x)^k dx = pi * T_k(b, r^2)."
+      informal: "Cosine-moment identity int_0^pi (b + 2r cos x)^k dx = pi * T_k(b, r^2) for natural k and integers b, r."
     - name: "ix_dK"
       informal: "First derivative HasDerivAt ixK (ixG m) m for m < 1."
     - name: "ix_dG"
@@ -317,6 +319,6 @@ alignment:
     - name: "ix_landen"
       informal: "Unified Landen / phase-shift integral transformation for 0 <= U < V, B^2 + C^2 = 4VU, n in {1, 2}."
     - name: "ix_product"
-      informal: "Exact K * K factorization ixPencil a r 0 = 2 * ixK m * ixK s on the matching q = 0 slice."
+      informal: "Exact K * K factorization ixPencil a r 0 = 2 * ixK m * ixK s of the q = 0 slice, for 0 < r, 2r < a, 0 < m, 0 < s, m + s < 1, m + s - 2ms = 1 - a^2 + r^2/2, and 2 * sqrt(m(1-m)s(1-s)) = r^2/2."
     - name: "ix_transport"
       informal: "General differential transport lifting any ixPull m n r b c witness (m < 1, n < 1, with no rationality requirement in ixPull) to exact ixK and ixE relations; the concrete degree-3 and degree-5 rational-map construction (ix_maps) and its transport instances (ix_cubic, ix_quintic) are in SunSeriesIX1/Proof.lean."

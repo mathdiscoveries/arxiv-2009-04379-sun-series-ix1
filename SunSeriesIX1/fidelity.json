@@ -1,614 +1,418 @@
 {
   "schema_version": 2,
   "discipline": "pure-math",
-  "target": "SunSeriesIX1",
-  "spec_module": "Challenge",
-  "sources_sha256": "4f6f7713ca4f0a9082d7cb6ad6b06fd075f5e430eb9a988f00dcc052d3193c68",
+  "sources_sha256": "9b146537d5ad70e3f505eb447aee194873b5980c8fe54db32a7d1c4dbcbc37e4",
+  "scope": {
+    "axiom_reports": 138,
+    "compared_theorems": 17,
+    "supporting": 121,
+    "note": "SunSeriesIX1/Verify.lean runs #print axioms on 138 declarations: the 17 library theorems that prove the statements compared in Challenge.lean and 121 other declarations. Verify.lean queries no other declaration, and a program wrote these counts from Lean's own list after the audit."
+  },
   "claims": [
     {
-      "claim_id": "C01",
+      "claim_id": "sun_series_IX1",
+      "is_main": true,
       "informal_statement": "Sun's Conjecture 4.1 (IX1) holds unconditionally: the series sum_{k=0}^∞ (4290k + 367)/3136^k * C(2k, k) * T_k(14, 1) * T_k(17, 16) converges with sum 5390/π, i.e. HasSum term (5390 / π).",
       "lean_theorem": "Arxiv2009_04379.sun_series_IX1",
       "lean_statement_sha256": "a824cca815746e1449c958988028b16ca8f618078a06ab84bd62c932561b77e7",
-      "is_main": true,
-      "counts_as_lean": true,
       "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "nonvacuous_witness": null
+      "justification": "T extracts the degree-k coefficient in the kth power over ℤ. The real term starts at k = 0 with value 367 and uses exactly the stated binomial factor, both T values and the denominator 3136^k. The premise-free HasSum asserts convergence to 5390/π. The reduction to tsum uses summable_term."
     },
     {
-      "claim_id": "C02",
+      "claim_id": "ix_series_period",
+      "is_main": true,
       "informal_statement": "The double-cosine period identity holds unconditionally: the summand term has infinite sum ixPeriod ixKernel / π^2, i.e. HasSum term (ixPeriod ixKernel / π^2).",
       "lean_theorem": "Arxiv2009_04379.ix_series_period",
       "lean_statement_sha256": "50112e78083cde58a5c007fb6b019aaca6df456b47487e8acde2742471390643",
-      "is_main": true,
-      "counts_as_lean": true,
       "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "nonvacuous_witness": null
+      "justification": "The same sequence has an unconditional HasSum. The two cosine moments in ix_separate contribute π² and the factors 4 and 784 give 3136. After dominated termwise integration, ix_series_period divides the unnormalized iterated integral by π²."
     },
     {
-      "claim_id": "C03",
+      "claim_id": "ix_addition",
+      "is_main": true,
       "informal_statement": "The elliptic spherical-mean law (the elliptic specialization of Hobson's coupling formula, cf. Zhou, arXiv:1301.1735v4, Lemma 1.2) holds for all real m > 0, s > 0 with m + s < 1: ixMean m s = 2 * ixK m * ixK s.",
       "lean_theorem": "Arxiv2009_04379.ix_addition",
       "lean_statement_sha256": "d8f338cf26a93a8a3c4cd9217441c79ede6831385429d3568c6d9ec2222c4306",
-      "is_main": true,
-      "counts_as_lean": true,
       "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
-      "nonvacuous_witness": "SunSeriesIX1.Sanity.sat_ix_addition"
+      "nonvacuous_witness": "SunSeriesIX1.Sanity.sat_ix_addition",
+      "justification": "The real parameters have precisely the three strict inequalities in the claim. The integral over [0,π] uses the center m+s−2ms and cosine coefficient 2√(m(1−m)s(1−s)). The proof obtains the factor 2 from ixK_zero via ix_mean_ode and ix_ratio. The attribution to Hobson and Zhou adds no premise."
     },
     {
-      "claim_id": "C04",
+      "claim_id": "ix_rotate",
+      "is_main": true,
       "informal_statement": "The double-Landen 3-parameter pencil rotation holds for all real a, r, q with r > 0, 2r < a, and |q| < 1/4: ixPencil a r q = (∫_0^π ∫_0^π (ixDisc a r q t y)^(-1/2) dy dt) / 2.",
       "lean_theorem": "Arxiv2009_04379.ix_rotate",
       "lean_statement_sha256": "8061a736e3a299d172025e0274031fd4fe7a54ef3d1448356222cd7763b2a924",
-      "is_main": true,
-      "counts_as_lean": true,
       "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
-      "nonvacuous_witness": "SunSeriesIX1.Sanity.sat_ix_rotate"
+      "nonvacuous_witness": "SunSeriesIX1.Sanity.sat_ix_rotate",
+      "justification": "Lean allows every real triple with r > 0, a > 2r and |q| < 1/4, including q = 0. The ellipse and circle identities give the reciprocal square root of ixDisc with y inside t over [0,π]². The factor 1/2 multiplies the entire integral."
     },
     {
-      "claim_id": "C05",
+      "claim_id": "ix_response",
+      "is_main": true,
       "informal_statement": "The tangent-vector period evaluation holds unconditionally: ixPeriod ixKernel = 5390 * ixMixed.",
       "lean_theorem": "Arxiv2009_04379.ix_response",
       "lean_statement_sha256": "a5390ed0586a7b8bd0ddb94b56e58484a9278a104f6d5da310e0595b3b1309e0",
-      "is_main": true,
-      "counts_as_lean": true,
       "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "nonvacuous_witness": null
+      "justification": "The differential of the weighted pencil gives the kernel integral by ix_numerator. Evenness removes the q component and ix_cm_value evaluates the remaining expression as 5390 times ixMixed. The resulting equality has no premises."
     },
     {
-      "claim_id": "C06",
+      "claim_id": "ix_complement_K",
+      "is_main": true,
       "informal_statement": "The singular-modulus-15 first-kind complementary period relation holds in parameter convention m = k^2: ixK (1 - ixM) = √15 * ixK ixM.",
       "lean_theorem": "Arxiv2009_04379.ix_complement_K",
       "lean_statement_sha256": "bc7981b0db934d1aadd32d45e4d7a6760a991193492ef9b176f6973130814d5c",
-      "is_main": true,
-      "counts_as_lean": true,
       "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "nonvacuous_witness": null
+      "justification": "At the explicit smaller root ixM the two pullbacks through ixS multiply the first-kind period by √15. The complementary parameter is 1−ixM in the integral with radicand 1−m sin²t. All bounds and both pullbacks are proved internally."
     },
     {
-      "claim_id": "C07",
+      "claim_id": "ix_complement_E",
+      "is_main": true,
       "informal_statement": "The singular-modulus-15 second-kind complementary period relation holds in parameter convention m = k^2: ixE (1 - ixM) = √15 * ixE ixM - (√5 + 1) * ixK ixM.",
       "lean_theorem": "Arxiv2009_04379.ix_complement_E",
       "lean_statement_sha256": "901367ef24cea3af86ac1778383202bf2639d12424b7a55065028b3e7e41b3ee",
-      "is_main": true,
-      "counts_as_lean": true,
       "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "nonvacuous_witness": null
+      "justification": "Applying ix_transport to ix_cubic and ix_quintic gives the second-kind period at 1−ixM. Its E coefficient is √15 and the K correction is subtracted with coefficient √5+1. No parameter or pullback assumptions remain."
     },
     {
-      "claim_id": "C08",
+      "claim_id": "ix_legendre",
+      "is_main": true,
       "informal_statement": "Legendre's relation holds for every real m with 0 < m < 1 in parameter convention m = k^2: ixK m * ixE (1 - m) + ixE m * ixK (1 - m) - ixK m * ixK (1 - m) = π / 2.",
       "lean_theorem": "Arxiv2009_04379.ix_legendre",
       "lean_statement_sha256": "a1a549f2e88aed3a701ee8fcd872a2b3102fae44727f180fdd2d456bcfe7a682",
-      "is_main": true,
-      "counts_as_lean": true,
       "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
-      "nonvacuous_witness": "SunSeriesIX1.Sanity.sat_ix_legendre"
+      "nonvacuous_witness": "SunSeriesIX1.Sanity.sat_ix_legendre",
+      "justification": "For arbitrary real 0 < m < 1, the two cross products use complementary parameters m and 1−m. Subtraction of their first-kind product gives π/2. The integrals use the parameter m directly on [0,π/2]."
     },
     {
-      "claim_id": "C09",
+      "claim_id": "T_eq_sum",
+      "is_main": false,
       "informal_statement": "For every natural k and integers b, c, the generalized central trinomial coefficient satisfies the explicit binomial-sum formula T k b c = ∑_{m=0}^k b^m * (if 2 ∣ (k - m) then c^((k - m) - (k - m)/2) * C(k - m, (k - m)/2) else 0) * C(k, m).",
       "lean_theorem": "Arxiv2009_04379.T_eq_sum",
       "lean_statement_sha256": "c2f7151e838cc8af04bad954702ab6de4e2c7c82d1a9bacef063e4ce495ab019",
-      "is_main": false,
-      "counts_as_lean": true,
       "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "nonvacuous_witness": null
+      "justification": "Finset.range (k+1) includes both endpoints. The parity test on k−m, the exponent (k−m)−⌊(k−m)/2⌋ and both integer-cast binomials match the source. The coefficient extraction works for arbitrary integers b,c and every natural k."
     },
     {
-      "claim_id": "C10",
+      "claim_id": "T_17_16_eq_sum_sq",
+      "is_main": false,
       "informal_statement": "For every natural k, T k 17 16 = ∑_{i=0}^k C(k, i)^2 * 16^i.",
       "lean_theorem": "Arxiv2009_04379.T_17_16_eq_sum_sq",
       "lean_statement_sha256": "721aca3d9e6c578718e5e321f4df7cb68773412d8b6e751e0d7a3d987b42384f",
-      "is_main": false,
-      "counts_as_lean": true,
       "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "nonvacuous_witness": null
+      "justification": "Factoring the defining quadratic as (X+1)(X+16) gives the convolution over i = 0 through k. Binomial symmetry gives the square in ℤ with weight 16^i, including the singleton sum at k = 0."
     },
     {
-      "claim_id": "C11",
+      "claim_id": "ix_cos_moment",
+      "is_main": false,
       "informal_statement": "For every natural k and integers b, r, the cosine-moment integral satisfies ∫_0^π (b + 2r cos x)^k dx = π * T k b (r^2).",
       "lean_theorem": "Arxiv2009_04379.ix_cos_moment",
       "lean_statement_sha256": "5f284064cced90b7cff25f39fba2b321e3d13f48352da6a6e120ac95af271016",
-      "is_main": false,
-      "counts_as_lean": true,
       "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "nonvacuous_witness": null
+      "justification": "Both b and r range over all integers. The left side takes a natural power after casting to ℝ and integrates over [0,π]. On the right r² is computed in ℤ before coefficient extraction and π multiplies the cast result."
     },
     {
-      "claim_id": "C12",
+      "claim_id": "ix_dK",
+      "is_main": false,
       "informal_statement": "For every real m < 1, the complete elliptic integral ixK has first derivative ixG m at m, i.e. HasDerivAt ixK (ixG m) m.",
       "lean_theorem": "Arxiv2009_04379.ix_dK",
       "lean_statement_sha256": "455fd8266e729093438d2e60a16d745d2bebaffedaa6e648cef06b8d2a9b3ff2",
-      "is_main": false,
-      "counts_as_lean": true,
       "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
-      "nonvacuous_witness": "SunSeriesIX1.Sanity.sat_ix_deriv_ode"
+      "nonvacuous_witness": "SunSeriesIX1.Sanity.sat_ix_deriv_ode",
+      "justification": "HasDerivAt gives the ordinary real derivative at every m < 1. Differentiating the reciprocal radical under the integral yields sin²t divided by 2 ixA(m,t)³, exactly the integrand of ixG. Zero and negative parameters are included."
     },
     {
-      "claim_id": "C13",
+      "claim_id": "ix_dG",
+      "is_main": false,
       "informal_statement": "For every real m < 1, the first-derivative integral ixG has derivative ixJ m at m, i.e. HasDerivAt ixG (ixJ m) m.",
       "lean_theorem": "Arxiv2009_04379.ix_dG",
       "lean_statement_sha256": "55dcd8f48464f91b2b171ef6089f060e47cbb1c159af5bf06cf1f87c2b3fa3bc",
-      "is_main": false,
-      "counts_as_lean": true,
       "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
-      "nonvacuous_witness": "SunSeriesIX1.Sanity.sat_ix_deriv_ode"
+      "nonvacuous_witness": "SunSeriesIX1.Sanity.sat_ix_deriv_ode",
+      "justification": "On the same open half-line m < 1, HasDerivAt identifies the derivative of ixG with ixJ. Its integrand has numerator 3 sin⁴t and denominator 4 ixA(m,t)⁵. Together with ix_dK this identifies the second derivative of ixK."
     },
     {
-      "claim_id": "C14",
+      "claim_id": "ix_K_ode",
+      "is_main": false,
       "informal_statement": "For every real m < 1, ixK satisfies Legendre's second-order ODE m * (1 - m) * ixJ m + (1 - 2 * m) * ixG m = ixK m / 4.",
       "lean_theorem": "Arxiv2009_04379.ix_K_ode",
       "lean_statement_sha256": "98d4d44f016f3e79abf831523d4122694abf585a06c044bf8c72067be925bb18",
-      "is_main": false,
-      "counts_as_lean": true,
       "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
-      "nonvacuous_witness": "SunSeriesIX1.Sanity.sat_ix_deriv_ode"
+      "nonvacuous_witness": "SunSeriesIX1.Sanity.sat_ix_deriv_ode",
+      "justification": "Integration of an exact derivative with zero boundary terms gives the stated coefficients m(1−m) and 1−2m on ixJ and ixG and the right side ixK m / 4. The sole bound m < 1 retains m = 0 and every negative m."
     },
     {
-      "claim_id": "C15",
+      "claim_id": "ix_landen",
+      "is_main": false,
       "informal_statement": "For all real V, U, B, C, n with 0 ≤ U < V, B^2 + C^2 = 4 * V * U, and n ∈ {1, 2}, the unified Landen / phase-shift integral transformation gives ∫_0^π ixOsc V U B C (n * t) dt = ∫_0^π (V - U * ((1 + cos x) / 2))^(-1/2) dx.",
       "lean_theorem": "Arxiv2009_04379.ix_landen",
       "lean_statement_sha256": "fb5e5834b323f99734528b96797bd5ad89af5eaefe7d08f6858027f82cf3bdb0",
-      "is_main": false,
-      "counts_as_lean": true,
       "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
-      "nonvacuous_witness": "SunSeriesIX1.Sanity.sat_ix_landen"
+      "nonvacuous_witness": "SunSeriesIX1.Sanity.sat_ix_landen",
+      "justification": "All five parameters are real. The hypotheses allow U = 0, require U < V and B²+C² = 4VU, and restrict n to 1 or 2. The symmetrized ixOsc at n t and the inverse root with weight (1+cos x)/2 have identical integration limits and the claimed normalization."
     },
     {
-      "claim_id": "C16",
+      "claim_id": "ix_product",
+      "is_main": false,
       "informal_statement": "For all real a, r, m, s with r > 0, 2r < a, m > 0, s > 0, m + s < 1, m + s - 2ms = 1 - a^2 + r^2/2, and 2 * √(m(1 - m)s(1 - s)) = r^2/2, the q = 0 slice of the elliptic pencil factorizes as ixPencil a r 0 = 2 * ixK m * ixK s.",
       "lean_theorem": "Arxiv2009_04379.ix_product",
       "lean_statement_sha256": "b8494694e2df2c5aaae4c9bc11e50fcc0fcaf05bb215bf7da767f88d6582d7ce",
-      "is_main": false,
-      "counts_as_lean": true,
       "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
-      "nonvacuous_witness": "SunSeriesIX1.Sanity.sat_ix_product"
+      "nonvacuous_witness": "SunSeriesIX1.Sanity.sat_ix_product",
+      "justification": "The type retains the five strict inequalities and both matching equations. At q = 0, rotation and reflection produce the mean with center 1−a²+r²/2 and amplitude r²/2. The two matches let ix_addition give 2 ixK m ixK s."
     },
     {
-      "claim_id": "C17",
+      "claim_id": "ix_transport",
+      "is_main": false,
       "informal_statement": "For all real m, n, r, b, c with m < 1 and n < 1, a pullback transport witness ixPull m n r b c implies ixK n = r * ixK m and ixE n = b * ixE m - c * ixK m.",
       "lean_theorem": "Arxiv2009_04379.ix_transport",
       "lean_statement_sha256": "8359756ffa8d776a6bbbaf7e8cc70dcf6d97259e71abbf315e719c88d8a8e74f",
-      "is_main": false,
+      "fidelity": "exact",
       "counts_as_lean": true,
-      "fidelity": "exact",
       "witness_coverage": "required",
-      "nonvacuous_witness": "SunSeriesIX1.Sanity.sat_ix_transport"
-    }
-  ],
-  "domain_model_checks": [
-    {
-      "decl": "Arxiv2009_04379.T",
-      "discipline": "pure-math",
-      "canonical_reference": "Central coefficient [Xᵏ](X²+bX+c)ᵏ in ℤ[X].",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "Natural k indexes both the power and coefficient. Signed b,c remain integral. At k=0 the coefficient is 1 even when both vanish."
-    },
-    {
-      "decl": "Arxiv2009_04379.ixA",
-      "discipline": "pure-math",
-      "canonical_reference": "Principal real radical A(m,x)=√(1−m sin²x).",
-      "restrictions": [
-        "m < 1 for a strictly positive radical"
-      ],
-      "stated_in": [
-        "theorem"
-      ],
-      "fidelity": "qualified",
-      "notes": "The parameter occurs once. A(3/4,π/2)=1/2 distinguishes m from m². The lower bound holds for every real angle, including f(x)."
-    },
-    {
-      "decl": "Arxiv2009_04379.ixArg",
-      "discipline": "pure-math",
-      "canonical_reference": "Cosine product (14+2 cos x)(17+8 cos y)/784.",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "Factors range over [12,16] and [9,25]. The exact extrema 27/196 and 25/49 occur at (π,π) and (0,0)."
-    },
-    {
-      "decl": "Arxiv2009_04379.ixDisc",
-      "discipline": "pure-math",
-      "canonical_reference": "Rotated form (1−q²w)cos²t+(a²−r²w)sin²t with w=(1+cos y)/2.",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "The q² and r² terms attach to different squares. This polynomial in trigonometric values needs no sign premise. C04 supplies positivity for the reciprocal."
-    },
-    {
-      "decl": "Arxiv2009_04379.ixE",
-      "discipline": "pure-math",
-      "canonical_reference": "Complete second-kind integral ∫₀^{π/2} A(m,t) dt.",
-      "restrictions": [
-        "m ≤ 1 for the classical real radical throughout"
-      ],
-      "stated_in": [
-        "theorem"
-      ],
-      "fidelity": "qualified",
-      "notes": "The real parameter is m=k² in modulus notation. E(0)=π/2 and E(1)=1. All claims use m<1. Beyond 1 the clipped integrand gives no complex continuation."
-    },
-    {
-      "decl": "Arxiv2009_04379.ixG",
-      "discipline": "pure-math",
-      "canonical_reference": "Parameter derivative integral ∫₀^{π/2} sin²t/(2A³) dt.",
-      "restrictions": [
-        "m < 1"
-      ],
-      "stated_in": [
-        "theorem"
-      ],
-      "fidelity": "qualified",
-      "notes": "Differentiating A⁻¹ gives the positive sign and factor 1/2. Direct evaluation gives G(0)=π/8, stronger than the nonnegative sanity test."
-    },
-    {
-      "decl": "Arxiv2009_04379.ixJ",
-      "discipline": "pure-math",
-      "canonical_reference": "Second parameter derivative integral ∫₀^{π/2} 3sin⁴t/(4A⁵) dt.",
-      "restrictions": [
-        "m < 1"
-      ],
-      "stated_in": [
-        "theorem"
-      ],
-      "fidelity": "qualified",
-      "notes": "Differentiating the G integrand gives 3/4 and the fifth power. J(0)=9π/64 by the fourth sine moment, again strictly positive."
-    },
-    {
-      "decl": "Arxiv2009_04379.ixK",
-      "discipline": "pure-math",
-      "canonical_reference": "Complete first-kind integral ∫₀^{π/2} A(m,t)⁻¹ dt.",
-      "restrictions": [
-        "m < 1"
-      ],
-      "stated_in": [
-        "theorem"
-      ],
-      "fidelity": "qualified",
-      "notes": "K(0)=π/2. Negative m is allowed. K(1) would have a nonintegrable secant singularity. Every compared use stays below 1."
-    },
-    {
-      "decl": "Arxiv2009_04379.ixKernel",
-      "discipline": "pure-math",
-      "canonical_reference": "Weighted central-binomial generating function (367+1778z)/(√(1−z))³.",
-      "restrictions": [
-        "z < 1 for the real inverse power, with the series used inside the unit disk"
-      ],
-      "stated_in": [
-        "definition",
-        "theorem"
-      ],
-      "fidelity": "qualified",
-      "notes": "For F=(1−z)⁻¹ᐟ², 367F+4290zF′ has coefficient 2145−367=1778 on z in the combined numerator. The series is used only at 0<z≤25/49."
-    },
-    {
-      "decl": "Arxiv2009_04379.ixM",
-      "discipline": "pure-math",
-      "canonical_reference": "Smaller root of 4M(1−M)=(28+12√5)⁻².",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "The radical sign selects the lower branch. Sanity bounds it by 0<M<1/200. The complementary K ratio in C06 identifies the parameter at 15."
-    },
-    {
-      "decl": "Arxiv2009_04379.ixMean",
-      "discipline": "pure-math",
-      "canonical_reference": "Spherical integral ∫₀^π K(m+s−2ms+2√(m(1−m)s(1−s)) cos x) dx.",
-      "restrictions": [
-        "m > 0, s > 0, m+s < 1 in the addition law"
-      ],
-      "stated_in": [
-        "theorem"
-      ],
-      "fidelity": "qualified",
-      "notes": "Full angular measure gives π²/2 at (0,0), a normalization check outside C03. The upper endpoint stays below 1 by the strict sum condition."
-    },
-    {
-      "decl": "Arxiv2009_04379.ixMixed",
-      "discipline": "pure-math",
-      "canonical_reference": "Twice Legendre’s left side after the two complementary substitutions.",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "Exactly 4K(M)[√15 E(M)−(√15+√5+1)K(M)/2]. The explicit expression contains no assumed evaluation. Sanity bounds its bracket strictly above zero."
-    },
-    {
-      "decl": "Arxiv2009_04379.ixOsc",
-      "discipline": "pure-math",
-      "canonical_reference": "Arithmetic mean of (V+U+B cos t±C sin t)⁻¹ᐟ² over the two signs.",
-      "restrictions": [
-        "0 ≤ U < V and B²+C²=4VU in the Landen identity"
-      ],
-      "stated_in": [
-        "theorem"
-      ],
-      "fidelity": "qualified",
-      "notes": "Only C changes sign. At (2,1,2,2,0) both roots are √5. At t=π/2 the radicands are 5 and 1, testing the two branches separately."
-    },
-    {
-      "decl": "Arxiv2009_04379.ixPencil",
-      "discipline": "pure-math",
-      "canonical_reference": "Unnormalized ∫₀^π ∫₀^π Z(a,r,q,x,y)⁻¹ᐟ² dy dx.",
-      "restrictions": [
-        "r > 0, 2r < a, abs(q) < 1/4 in the rotation"
-      ],
-      "stated_in": [
-        "theorem"
-      ],
-      "fidelity": "qualified",
-      "notes": "The y integration comes first. At (1,0,0) constant Z=4 gives π²/2. C04 and the q=0 specialization in C16 ensure uniform positivity."
-    },
-    {
-      "decl": "Arxiv2009_04379.ixPeriod",
-      "discipline": "pure-math",
-      "canonical_reference": "Iterated ∫₀^π ∫₀^π f(ixArg(x,y)) dy dx.",
-      "restrictions": [
-        "Classical use requires integrability at both stages, ensured here by f=ixKernel on the argument range"
-      ],
-      "stated_in": [
-        "definition",
-        "theorem"
-      ],
-      "fidelity": "qualified",
-      "notes": "Any real function is accepted by Lean. The constant 1 gives π². C02 and C05 use a jointly continuous composite, so both integrations are genuine."
-    },
-    {
-      "decl": "Arxiv2009_04379.ixPull",
-      "discipline": "pure-math",
-      "canonical_reference": "Endpoint-preserving differential pullback with an exact derivative correction.",
-      "restrictions": [
-        "m < 1 and n < 1 for the transport interpretation"
-      ],
-      "stated_in": [
-        "theorem"
-      ],
-      "fidelity": "qualified",
-      "notes": "Real functions f,g,d satisfy f(0)=0, f(π/2)=π/2, g(0)=g(π/2). Throughout the closed interval f′=d, d/A(n,f)=r/A(m,x), g′=A(n,f)d−bA(m,x)+c/A(m,x). Derivatives are two-sided even at endpoints. Rationality is absent from this predicate."
-    },
-    {
-      "decl": "Arxiv2009_04379.ixZ",
-      "discipline": "pure-math",
-      "canonical_reference": "Pencil denominator 4(a−ru+q(au−r))+[(1−a)²+(r+q)²+2(r+q)(1−a)u]h.",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "Here u=cos y and h=(1−cos x)/2. Only the bracket receives h. At (a,r,q,x,y)=(1,5/13,0,0,0) this gives 32/13."
-    },
-    {
-      "decl": "Arxiv2009_04379.term",
-      "discipline": "pure-math",
-      "canonical_reference": "Sun IX1 real summand (4290k+367) C(2k,k) Tₖ(14,1) Tₖ(17,16)/3136ᵏ.",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "Natural k starts at 0. The binomial is natural, both coefficients are integers and all are cast to reals. The first term is 367."
+      "nonvacuous_witness": "SunSeriesIX1.Sanity.sat_ix_transport",
+      "justification": "For all five real parameters the premises are ixPull and the two upper bounds. The witness requires endpoint and pointwise differential identities for real functions on the closed interval. Composition with primitives gives both period identities, including the minus sign on c ixK m, without a rationality hypothesis."
     }
   ],
   "footgun_signoffs": [
     {
       "declaration": "Arxiv2009_04379.T_eq_sum",
       "kind": "division_operator",
-      "justification": "On the contributing branch k−m=2j. Both natural quotients by 2 equal j exactly. Odd differences contribute zero."
+      "justification": "Natural division by 2 takes the floor. On the contributing branch 2 divides k−m, so the quotient is the exact half used in the coefficient and binomial index. The other branch contributes zero."
     },
     {
       "declaration": "Arxiv2009_04379.T_eq_sum",
       "kind": "nat_truncating_sub",
-      "justification": "Membership in range(k+1) gives m≤k. For d=k−m, ⌊d/2⌋≤d. Neither subtraction underflows, including m=k."
+      "justification": "Membership in range (k+1) implies m ≤ k. Writing d = k−m gives d/2 ≤ d, so neither natural subtraction truncates a negative difference."
     },
     {
       "declaration": "Arxiv2009_04379.ixA",
       "kind": "junk_value_api",
-      "justification": "For m<1 the radicand is at least min(1,1−m)>0 since 0≤sin²x≤1. This includes negative parameters."
+      "justification": "For m < 1, 1−m sin²x ≥ min(1,1−m) > 0 for every real x. This covers negative m and ensures the ordinary positive root in ix_pos."
     },
     {
       "declaration": "Arxiv2009_04379.ixArg",
       "kind": "division_operator",
-      "justification": "The scale 784 is positive in ℝ and equals 3136/4, consistent with the 4⁻ᵏ in the central-binomial expansion."
+      "justification": "The divisor 784 is a positive real constant. The two factors lie in [12,16] and [9,25], so the quotient ranges from 27/196 to 25/49."
     },
     {
       "declaration": "Arxiv2009_04379.ixDisc",
       "kind": "division_operator",
-      "justification": "The real divisor 2 gives w=(1+cos y)/2 in [0,1] including both endpoints. No parameter occurs below the fraction bar."
+      "justification": "Division by the real constant 2 makes (1+cos y)/2 a weight in [0,1]. The formula requires no division by a variable parameter."
     },
     {
       "declaration": "Arxiv2009_04379.ixE",
       "kind": "division_operator",
-      "justification": "The upper limit π/2 uses a positive real divisor. The integrand has no reciprocal."
+      "justification": "The endpoint π/2 divides by the positive real constant 2. There is no reciprocal of the second-kind integrand."
     },
     {
       "declaration": "Arxiv2009_04379.ixE",
       "kind": "junk_value_api",
-      "justification": "At each used parameter p<1 the radical is at least √min(1,1−p)>0. It is continuous on the closed integration interval."
+      "justification": "For every parameter m < 1 in the identities the radical has positive argument. Its square root is continuous and integrable on the compact quarter interval, including both endpoints."
     },
     {
       "declaration": "Arxiv2009_04379.ixG",
       "kind": "division_operator",
-      "justification": "The endpoint uses 2 and the integrand uses 2A³. Since A≥√min(1,1−m)>0 for m<1, neither divisor vanishes."
+      "justification": "The endpoint uses 2 and the integrand divides by 2 ixA(m,t)³. Under m < 1 this denominator is strictly positive by ix_pos."
     },
     {
       "declaration": "Arxiv2009_04379.ixG",
       "kind": "junk_value_api",
-      "justification": "The quotient is continuous on [0,π/2] for each m<1 and positive on the interior. The singular case m=1 is excluded."
+      "justification": "The continuous quotient sin²t/(2 ixA(m,t)³) is integrable on [0,π/2] for m < 1. The differentiation in ix_dK uses a neighborhood inside that open half-line."
     },
     {
       "declaration": "Arxiv2009_04379.ixJ",
       "kind": "division_operator",
-      "justification": "Both the endpoint divisor 2 and 4A⁵ are positive, the latter bounded below by 4(√min(1,1−m))⁵ for m<1."
+      "justification": "The constant 2 in the endpoint is nonzero. The denominator 4 ixA(m,t)⁵ stays positive for every t when m < 1."
     },
     {
       "declaration": "Arxiv2009_04379.ixJ",
       "kind": "junk_value_api",
-      "justification": "The positive lower bound for A makes the fourth sine moment with weight 3/(4A⁵) continuous and integrable. It is positive inside the interval."
+      "justification": "With m < 1, the fourth power of sine and the reciprocal fifth power of the positive radical are continuous on [0,π/2]. Their scaled product is integrable, as used in ix_K_ode."
     },
     {
       "declaration": "Arxiv2009_04379.ixK",
       "kind": "division_operator",
-      "justification": "The bound π/2 is real. The reciprocal divides by at least √min(1,1−m)>0 on every regular parameter used."
+      "justification": "For m < 1 the real square root in the denominator is positive by ixK_integrand_pos and the endpoint divisor is 2. Complementary arguments satisfy the same bound."
     },
     {
       "declaration": "Arxiv2009_04379.ixK",
       "kind": "junk_value_api",
-      "justification": "For m<1 the reciprocal radical is continuous and positive on the compact interval. M and 1−M both qualify, as do the arguments of the mean. The default at m=1 is never invoked."
+      "justification": "The inequality 1−m sin²t ≥ min(1,1−m) > 0 for m < 1 ensures the ordinary root and a continuous reciprocal. ixK_integrand_continuous gives integrability on [0,π/2]."
     },
     {
       "declaration": "Arxiv2009_04379.ixKernel",
       "kind": "division_operator",
-      "justification": "Since z≤25/49 on the square, the denominator is at least (√(24/49))³>0."
+      "justification": "At z = ixArg x y one has z ≤ 25/49, so the cube of √(1−z) is strictly positive. The period never encounters a zero divisor."
     },
     {
       "declaration": "Arxiv2009_04379.ixKernel",
       "kind": "junk_value_api",
-      "justification": "The argument of the principal root stays in [24/49,169/196] on the image of ixArg. The clipped branch at z≥1 is unreachable."
+      "justification": "The cosine bounds give 1−z ≥ 24/49 throughout the square. The radical therefore represents the usual real square root on every input to the kernel in the claims."
     },
     {
       "declaration": "Arxiv2009_04379.ixM",
       "kind": "division_operator",
-      "justification": "With D=28+12√5>28 the divisors D² and 2 are strictly positive. The square includes the entire sum."
+      "justification": "The inner denominator is (28+12√5)² > 1 and the outer divisor is 2. Both divisions take place in ℝ."
     },
     {
       "declaration": "Arxiv2009_04379.ixM",
       "kind": "junk_value_api",
-      "justification": "The inner root uses 5>0. Then 0<1−D⁻²<1, so the outer principal root lies strictly between 0 and 1, giving 0<M<1/2."
+      "justification": "The inner root has argument 5. The squared reciprocal lies strictly between 0 and 1, so the outer radicand also lies in (0,1) and the formula selects 0 < ixM < 1/2."
     },
     {
       "declaration": "Arxiv2009_04379.ixMean",
       "kind": "junk_value_api",
-      "justification": "For m,s>0 and m+s<1 the product under the root is positive. The maximum argument is 1−(√((1−m)(1−s))−√(ms))²<1. This gives a uniform positive gap for the K integrand and continuity of the outer integrand."
+      "justification": "For the addition hypotheses the product under the root is positive. For center C and amplitude B, 1−C > 0 and (1−C)²−B² = (1−m−s)² > 0. Thus ix_lat_lt keeps the argument below 1. Continuity of ixK there makes the outer integral finite."
     },
     {
       "declaration": "Arxiv2009_04379.ixMixed",
       "kind": "division_operator",
-      "justification": "The divisor 2 acts on the full coefficient √15+√5+1 of the inner K. Multiplying out yields the required −2(√15+√5+1)K² term."
+      "justification": "The coefficient of ixK ixM inside the parentheses divides √15+√5+1 by the nonzero real constant 2."
     },
     {
       "declaration": "Arxiv2009_04379.ixMixed",
       "kind": "junk_value_api",
-      "justification": "Both constants 15 and 5 are positive. The principal roots are genuine and Sanity independently bounds the resulting difference away from zero."
+      "justification": "Both radical arguments 15 and 5 are positive constants. The periods are evaluated at ixM in (0,1) by ix_modulus."
     },
     {
       "declaration": "Arxiv2009_04379.ixOsc",
       "kind": "division_operator",
-      "justification": "By Cauchy–Schwarz, |B cos t±C sin t|≤2√(VU). Both denominator roots are at least √V−√U>0. The averaging divisor is 2."
+      "justification": "The two real denominators are at least √V−√U > 0 under the Landen hypotheses. The symmetrizing average divides their reciprocal sum by 2."
     },
     {
       "declaration": "Arxiv2009_04379.ixOsc",
       "kind": "junk_value_api",
-      "justification": "Each radicand is at least (√V−√U)²>0. At U=0 the amplitude equation forces B=C=0 and both roots equal √V."
+      "justification": "Each oscillatory term B cos t ± C sin t has magnitude at most √(B²+C²) = 2√V√U. Both radicands are therefore at least (√V−√U)² > 0, even for U = 0."
     },
     {
       "declaration": "Arxiv2009_04379.ixPencil",
       "kind": "division_operator",
-      "justification": "At u=cos y=±1 the first affine term is 4(a−r)(1+q) or 4(a+r)(1−q), both positive. The weighted bracket is nonnegative, so √Z is bounded away from zero."
+      "justification": "Under the rotation hypotheses ix_Z_pos proves ixZ > 0 everywhere. The matching slice satisfies these hypotheses at q = 0. Thus the reciprocal square root has a positive denominator."
     },
     {
       "declaration": "Arxiv2009_04379.ixPencil",
       "kind": "junk_value_api",
-      "justification": "The bracket interpolates between (1−a±(r+q))² and the weight is nonnegative. Together with the positive first term this gives a continuous reciprocal radical on the compact square, hence two integrable stages."
+      "justification": "The affine term in cos y has positive endpoint factors (1+q)(a−r) and (1−q)(a+r). The remaining term is a sum of squares times a nonnegative weight. The inverse root is jointly continuous on the integration square and ix_rotate justifies the interchange."
     },
     {
       "declaration": "Arxiv2009_04379.ixPeriod",
       "kind": "junk_value_api",
-      "justification": "For the compared f=ixKernel, ixArg stays in [27/196,25/49]. Joint continuity on the square gives integrable slices and a continuous inner integral as a function of x. No assertion is made for arbitrary f."
+      "justification": "An arbitrary input function carries no integrability assumption. For ixKernel the cosine argument stays below 1 and the composition is continuous on [0,π]². For the power expansion ix_integrate bounds both termwise integrations using summability at 3/4."
     },
     {
       "declaration": "Arxiv2009_04379.ixPull",
       "kind": "division_operator",
-      "justification": "All endpoint halves divide by 2. With m,n<1 the A factors at x and f(x) are strictly positive for every real angle. No bound on the image of f is needed."
+      "justification": "The endpoint uses the real divisor 2. Under the separate bounds m,n < 1 of ix_transport, ixA m x and ixA n (f x) are positive for all real x, with no need to bound the image of f."
     },
     {
       "declaration": "Arxiv2009_04379.ixZ",
       "kind": "division_operator",
-      "justification": "The only division forms h=(1−cos x)/2 in [0,1] using the real constant 2. In particular it cannot change the sign of the bracket to negative."
+      "justification": "The only division is by 2 in the weight (1−cos x)/2, which lies in [0,1] for every real x."
     },
     {
       "declaration": "Arxiv2009_04379.ix_K_ode",
       "kind": "division_operator",
-      "justification": "The sole divisor is 4. The equation retains m(1−m) as a multiplier, so m=0 genuinely requires G(0)=K(0)/4."
+      "justification": "The right side divides by the positive real constant 4. The undivided form retains the identity ixG 0 = ixK 0 / 4 at m = 0."
     },
     {
       "declaration": "Arxiv2009_04379.ix_complement_E",
       "kind": "junk_value_api",
-      "justification": "Both √15 and √5 are positive real constants. From 0<M<1/200 all integrals at M and its complement are regular, including the subtracted K term."
+      "justification": "The coefficients use positive square roots of 15 and 5. ix_modulus places ixM and its complement in (0,1), so the first- and second-kind integrands have positive radicands."
     },
     {
       "declaration": "Arxiv2009_04379.ix_complement_K",
       "kind": "junk_value_api",
-      "justification": "The principal root of 15 is strictly positive. K(M) and K(1−M) are finite and positive, so the equation specifies a genuine ratio."
+      "justification": "The multiplier is the real positive root of 15. Both parameters are strictly below 1 by ix_modulus, so the two reciprocal radicals define ordinary periods."
     },
     {
       "declaration": "Arxiv2009_04379.ix_cos_moment",
       "kind": "junk_value_api",
-      "justification": "A natural power of an affine cosine is continuous on [0,π] for all signed integer inputs. Zeros cause no singularity and k=0 integrates the constant 1."
+      "justification": "The natural power of b+2r cos x is continuous on [0,π] for arbitrary signed integers b,r. The finite binomial expansion is integrable term by term and k = 0 gives the constant one."
     },
     {
       "declaration": "Arxiv2009_04379.ix_landen",
       "kind": "division_operator",
-      "justification": "The right weight divides by 2. The right radical divisor is at least √(V−U)>0. The two left divisors have lower bound √V−√U>0."
+      "justification": "The weight divides by 2 and the right denominator is at least √(V−U) > 0. The two left denominators are bounded below by √V−√U."
     },
     {
       "declaration": "Arxiv2009_04379.ix_landen",
       "kind": "junk_value_api",
-      "justification": "The amplitude bound holds at every angle nt for either frequency. Both left radicands stay positive and the right one is at least V−U. All three integrands are continuous on the compact interval."
+      "justification": "Both oscillator radicands are at least (√V−√U)² and the right radicand is at least V−U. Continuity on [0,π] gives integrability for both frequencies, including the constant case U = 0."
     },
     {
       "declaration": "Arxiv2009_04379.ix_legendre",
       "kind": "division_operator",
-      "justification": "Only the real constant 2 divides π. Both complementary parameters are in (0,1), so all implicit reciprocals in K are regular."
+      "justification": "The right side is the real quotient π/2 with fixed nonzero divisor. Both parameters m and 1−m lie in (0,1) so the reciprocal periods are well defined."
     },
     {
       "declaration": "Arxiv2009_04379.ix_product",
       "kind": "division_operator",
-      "justification": "In both matching equations the real quotient r²/2 is positive. At the witness it equals 25/338, so neither match is a zero-amplitude artifact."
+      "justification": "Both matching equations use real division of r² by the nonzero constant 2. The factor 2 in the period product is preserved by folding the rotated integral."
     },
     {
       "declaration": "Arxiv2009_04379.ix_product",
       "kind": "junk_value_api",
-      "justification": "The strict triangle conditions give m,s,1−m,1−s>0. Their product has a positive principal root, equal to 25/676 at the witness."
+      "justification": "Positivity of m,s and m+s < 1 give m,1−m,s,1−s > 0. The amplitude uses the positive square root and the matching slice has q = 0 within the rotation domain."
     },
     {
       "declaration": "Arxiv2009_04379.ix_rotate",
       "kind": "division_operator",
-      "justification": "The bound uses 1/4 in ℝ. The outer divisor 2 halves the entire integral. With w∈[0,1], the divisor √Disc is at least √min(1−q²,a²−r²)>0."
+      "justification": "The bound 1/4 and final factor 1/2 have nonzero real divisors. The reciprocal uses a strictly positive square root since 1−q² and a²−r² are positive and cos²t+sin²t = 1."
     },
     {
       "declaration": "Arxiv2009_04379.ix_rotate",
       "kind": "junk_value_api",
-      "justification": "The discriminant is a weighted average of 1−q²w and a²−r²w with weights cos²t and sin²t. The strict bounds give a uniform positive minimum, so both integrations have continuous integrands."
+      "justification": "The discriminant is at least (1−q²)cos²t+(a²−r²)sin²t > 0. Its inverse root is continuous on [0,π]², giving finite inner and outer integrals. ix_Z_pos establishes positivity on the pencil side."
     },
     {
       "declaration": "Arxiv2009_04379.ix_series_period",
       "kind": "division_operator",
-      "justification": "The divisor π² is positive and equals the area of the angular square. HasSum asserts convergence as well as the normalized value."
+      "justification": "Real.pi_ne_zero implies π² ≠ 0. The proof divides the integrated HasSum by π² and cancels this factor from each summand using ix_separate."
     },
     {
       "declaration": "Arxiv2009_04379.sun_series_IX1",
       "kind": "division_operator",
-      "justification": "Real π is positive. Thus 5390/π is a nonzero real target, and HasSum cannot succeed by a default value for a divergent series."
+      "justification": "Real.pi_ne_zero justifies the reduction of (5390π)/π² to 5390/π. The sum is a real HasSum with no additional assumption on the denominator."
     },
     {
       "declaration": "Arxiv2009_04379.term",
       "kind": "division_operator",
-      "justification": "The denominator is a real power of the positive base 3136. At k=0 it equals 1. No integer division occurs."
+      "justification": "For every natural index k the real power 3136^k is positive. At zero it equals one and the full summand equals 367."
     }
   ],
-  "shipped_source_files": 6
+  "verdict": "PASS",
+  "blocking_reds": 0
 }

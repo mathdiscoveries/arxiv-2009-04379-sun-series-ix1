@@ -25,7 +25,7 @@ structural theorems):
   1. `sun_series_IX1` — Sun's Conjecture 4.1 `(IX1)`:
      `∑_{k=0}^∞ (4290k+367)/3136^k * C(2k,k) * T_k(14,1) * T_k(17,16) = 5390/π`
   2. `ix_series_period` — Double-cosine period identity `HasSum term (ixPeriod ixKernel / π^2)`
-  3. `ix_addition` — Spherical-mean elliptic addition law (antecedent: elliptic specialization of Hobson's coupling formula) `ixMean m s = 2 * ixK m * ixK s`
+  3. `ix_addition` — Spherical-mean elliptic addition law (antecedent: elliptic specialization of Hobson's coupling formula) `ixMean m s = 2 * ixK m * ixK s` for real `m, s` with `0 < m`, `0 < s`, `m + s < 1`
   4. `ix_rotate` — Double-Landen rotation identity for the 3-parameter pencil `ixPencil a r q`
   5. `ix_response` — Tangent-vector evaluation `ixPeriod ixKernel = 5390 * ixMixed`
   6. `ix_complement_K` — Singular-modulus-15 first-kind relation `ixK (1 - ixM) = √15 * ixK ixM`
@@ -36,13 +36,13 @@ structural theorems):
 - Supporting theorems (9 of 17):
   9. `T_eq_sum` — Binomial-sum expansion of `T_k(b, c)`
   10. `T_17_16_eq_sum_sq` — Squared-binomial identity `T_k(17, 16) = ∑_i C(k,i)^2 16^i`
-  11. `ix_cos_moment` — Cosine-moment identity `∫_0^π (b + 2r cos x)^k dx = π * T_k(b, r^2)`
-  12. `ix_dK` — First derivative `HasDerivAt ixK (ixG m) m`
-  13. `ix_dG` — Second derivative `HasDerivAt ixG (ixJ m) m`
-  14. `ix_K_ode` — Legendre ODE `m(1 - m) K''(m) + (1 - 2m) K'(m) = K(m) / 4`
+  11. `ix_cos_moment` — Cosine-moment identity `∫_0^π (b + 2r cos x)^k dx = π * T_k(b, r^2)` for natural `k` and integers `b, r`
+  12. `ix_dK` — First derivative `HasDerivAt ixK (ixG m) m` for real `m < 1`
+  13. `ix_dG` — Second derivative `HasDerivAt ixG (ixJ m) m` for real `m < 1`
+  14. `ix_K_ode` — Legendre ODE `m(1 - m) K''(m) + (1 - 2m) K'(m) = K(m) / 4` for real `m < 1`
   15. `ix_landen` — Unified Landen / phase-shift integral transformation
-  16. `ix_product` — `K · K` factorization of `ixPencil a r 0` on the `q = 0` slice
-  17. `ix_transport` — General differential transport for `ixK` and `ixE` (concrete degree-3 and degree-5 rational-map construction `ix_maps` and transport instances `ix_cubic`, `ix_quintic` are in `SunSeriesIX1/Proof.lean`)
+  16. `ix_product` — `K · K` factorization `ixPencil a r 0 = 2 * ixK m * ixK s` of the `q = 0` slice for real `a, r, m, s` with `0 < r`, `2r < a`, `0 < m`, `0 < s`, `m + s < 1`, `m + s - 2ms = 1 - a^2 + r^2/2` and `2√(m(1-m)s(1-s)) = r^2/2`
+  17. `ix_transport` — General differential transport for `ixK` and `ixE` from any `ixPull m n r b c` witness with `m < 1` and `n < 1` (concrete degree-3 and degree-5 rational-map construction `ix_maps` and transport instances `ix_cubic`, `ix_quintic` are in `SunSeriesIX1/Proof.lean`)
 
 Complete elliptic integrals `ixK` and `ixE` use the parameter convention `m = k^2`
 (`1 - m * sin^2 t`).
@@ -232,10 +232,10 @@ theorem ix_product {a r m s : ℝ} (hr : 0 < r) (ha : 2 * r < a) (hm : 0 < m)
     ixPencil a r 0 = 2 * ixK m * ixK s := by
   sorry
 
-/-- General differential transport lifting any `ixPull m n r b c` witness (with no rationality
-requirement in `ixPull`) to exact `ixK` and `ixE` identities; the concrete degree-3 and
-degree-5 rational-map construction (`ix_maps`) and its transport instances (`ix_cubic`,
-`ix_quintic`) are in `SunSeriesIX1/Proof.lean`. -/
+/-- General differential transport lifting any `ixPull m n r b c` witness with `m < 1` and `n < 1`
+(with no rationality requirement in `ixPull`) to exact `ixK` and `ixE` identities; the concrete
+degree-3 and degree-5 rational-map construction (`ix_maps`) and its transport instances
+(`ix_cubic`, `ix_quintic`) are in `SunSeriesIX1/Proof.lean`. -/
 theorem ix_transport {m n r b c : ℝ} (h : ixPull m n r b c) (hm' : m < 1) (hn' : n < 1) :
     ixK n = r * ixK m ∧ ixE n = b * ixE m - c * ixK m := by
   sorry

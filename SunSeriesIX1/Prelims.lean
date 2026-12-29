@@ -27,8 +27,8 @@ import Mathlib.Tactic.SplitIfs
 Self-contained algebraic identities for the generalized central trinomial
 coefficients `T_k(b, c)` (including `T_eq_sum`, `T_17_16_eq_sum_sq`, and the
 three-term recurrence `T_three_term`), geometric domination and unconditional
-summability of Sun's Type-IX series `(IX1)`, affine-cosine elliptic reductions,
-and positivity bounds for `ixM` and `ixK`.
+summability of Sun's Type-IX series `(IX1)`, affine-cosine elliptic reductions, the identity
+`4 ixM (1 - ixM) = 1 / (28 + 12 √5)^2`, the bound `ixM < 1/2`, and `0 < ixK m` for `m < 1`.
 -/
 
 @[expose] public section
