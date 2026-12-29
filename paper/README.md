@@ -18,7 +18,7 @@ Go to the folder of a program and start it there with `python3`. The programs wi
 The timed runs used Python 3.11.2.
 The Python import scan found matplotlib, numpy.
 
-These files belong to the edition 2026-12-29-v5 of the paper.
+These files belong to the edition 2026-12-29-v6 of the paper.
 
 ## Checksums
 
