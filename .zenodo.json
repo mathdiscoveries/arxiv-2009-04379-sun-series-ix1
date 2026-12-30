@@ -5,7 +5,7 @@
       "orcid": "0000-0001-6221-9014"
     }
   ],
-  "title": "Proof of Zhi-Wei Sun's Type-IX Series (IX1) for 1/pi: Lean 4 + Mathlib Formalization",
+  "title": "Proof of Sun's Type-IX Series (IX1) for 1/pi",
   "description": "Unconditional Lean 4 + Mathlib formalization proving Zhi-Wei Sun's Conjecture 4.1 (IX1) (arXiv:2009.04379v4): Solution.lean and the SunSeriesIX1 implementation library prove all 17 compared theorems with zero sorry, zero native_decide, and standard axioms only (Challenge.lean carries 17 intentional Palomar Comparator specification sorry placeholders). Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/arxiv-2009-04379-sun-series-ix1",
   "upload_type": "software",
   "access_right": "open",
@@ -32,6 +32,66 @@
     },
     {
       "identifier": "https://arxiv.org/abs/2009.04379",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1102.5649",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2603.29973",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1301.1735",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1210.0269",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1210.2373",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1210.2493",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1302.5984",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1512.04608",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2410.19289",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1101.0600",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1911.05456",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2003.02572",
       "relation": "references",
       "resource_type": "publication-preprint"
     }

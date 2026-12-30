@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "Proof of Zhi-Wei Sun's Type-IX Series (IX1) for 1/pi"
+  name: "Proof of Sun's Type-IX Series (IX1) for 1/pi"
   description: >-
     Unconditional Lean 4 + Mathlib formalization proving Zhi-Wei Sun's
     Conjecture 4.1 (IX1) (arXiv:2009.04379v4): the generalized central
@@ -29,7 +29,7 @@ classification:
   msc2020: ["11Y60", "33E05", "33C20"]
 
 sources:
-  - title: "An Elementary Proof of Zhi-Wei Sun's Type-IX Series (IX1) for 1/pi via Even-Pencil Rotation and Rational Pullbacks"
+  - title: "Proof of Sun's Type-IX Series (IX1) for 1/pi"
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.25408801"

@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Proof of Zhi-Wei Sun's Type-IX Series (IX1) for 1/pi (Lean 4 Formalization)"
+title: "Proof of Sun's Type-IX Series (IX1) for 1/pi"
 message: "If you use this formalization, please cite it using the metadata below."
 type: software
 authors:

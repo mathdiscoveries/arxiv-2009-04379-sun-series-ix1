@@ -1,4 +1,4 @@
-# Proof of Zhi-Wei Sun's Type-IX Series `(IX1)` for `1/π`: Lean 4 + Mathlib Formalization
+# Proof of Sun's Type-IX Series (IX1) for 1/pi: Lean 4 + Mathlib Formalization
 
 Unconditional pure-kernel Lean 4 (`v4.35.0`) + Mathlib (`v4.35.0`) formalization
 proving Conjecture 4.1 `(IX1)` of Zhi-Wei Sun (`arXiv:2009.04379v4`):
